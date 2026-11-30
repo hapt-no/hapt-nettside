@@ -81,7 +81,7 @@ ol.steg li { padding: 4px 0; }
         <h2 data-en="Build steps">Byggeoppskrift</h2>
         <ol class="steg" id="steg"></ol>
       </div>
-      <p class="note" data-en="Based on Stumpfl's standard sizes, manual and parts lists (Vario 32 elements: 30, 45, 60, 65, 70, 80, 85, 90, 100 and 110 cm). Vario 64 is calculated with the same lengths, but only the 100 cm element is confirmed for it, so check the labels. Stumpfl's 16:10 sizes (e.g. 282 × 180 and 708 × 450 cm) are not whole multiples of 5 cm. For those, the filler element is calculated from the frame size and marked ?, because its length is not confirmed. Weight is taken from Stumpfl for standard sizes and estimated for others.">Bygget på Stumpfls standardstørrelser, manual og delelister (Vario 32-elementer: 30, 45, 60, 65, 70, 80, 85, 90, 100 og 110 cm). Vario 64 er regnet med de samme lengdene, men der er bare 100 cm-elementet bekreftet, så sjekk etikettene. Stumpfls 16:10-størrelser (f.eks. 282 × 180 og 708 × 450 cm) går ikke opp i hele 5 cm. Der er tilpasningselementet regnet ut av rammemålet og merket ?, fordi lengden ikke er bekreftet. Vekt er hentet fra Stumpfl for standardstørrelser og anslått for andre.</p>
+      <p class="note" data-en="Based on Stumpfl's standard sizes, manual and parts lists (Vario 32 elements: 30, 35, 45, 60, 65, 70, 80, 85, 90, 100 and 110 cm). Vario 64 uses the same lengths plus 50 cm. 110, 100 and 50 cm are confirmed by two sources and the others appear in a dealer's parts list, so check the labels. Stumpfl's 16:10 sizes (e.g. 282 × 180 and 708 × 450 cm) are not whole multiples of 5 cm. For those, the filler element is calculated from the frame size and marked ?, because its length is not confirmed. Weight is taken from Stumpfl for standard sizes and estimated for others.">Bygget på Stumpfls standardstørrelser, manual og delelister (Vario 32-elementer: 30, 35, 45, 60, 65, 70, 80, 85, 90, 100 og 110 cm). Vario 64 har de samme lengdene pluss 50 cm. 110, 100 og 50 cm er bekreftet av to kilder, og de andre står i en forhandlers deleliste, så sjekk etikettene. Stumpfls 16:10-størrelser (f.eks. 282 × 180 og 708 × 450 cm) går ikke opp i hele 5 cm. Der er tilpasningselementet regnet ut av rammemålet og merket ?, fordi lengden ikke er bekreftet. Vekt er hentet fra Stumpfl for standardstørrelser og anslått for andre.</p>
     </div>
   </div>
 </div>
@@ -92,7 +92,7 @@ ol.steg li { padding: 4px 0; }
   var $ = function (id) { return document.getElementById(id); };
   var modus = 'bilde', sisteTekst = '', kopiert = false;
   var t = HaptSprak.t;
-  var farger = { 110: '#1a8fd1', 100: '#4cc38a', 90: '#e0a43a', 85: '#d9576b', 80: '#a678e0', 70: '#3fc1c9', 65: '#e07a3a', 60: '#c9c94c', 45: '#e078b8', 30: '#8ad14c' };
+  var farger = { 110: '#1a8fd1', 100: '#4cc38a', 90: '#e0a43a', 85: '#d9576b', 80: '#a678e0', 70: '#3fc1c9', 65: '#e07a3a', 60: '#c9c94c', 50: '#7d9be0', 45: '#e078b8', 35: '#c98a5a', 30: '#8ad14c' };
 
   HaptVario.duker.forEach(function (d, i) {
     var l = document.createElement('label');

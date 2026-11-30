@@ -39,7 +39,8 @@
     { id: 'absen-pl25pro-v2', navn: 'Absen PL2.5 Pro V2', b: 500, h: 500, px: 200, py: 200, kg: 7.8, maks: 170, snitt: 57.5, pitch: 2.5 },
     { id: 'absen-pl25pro-v10', navn: 'Absen PL2.5 Pro V10', b: 500, h: 500, px: 200, py: 200, kg: 8.8, maks: 170, snitt: 57.5, pitch: 2.5 },
     { id: 'absen-pl29-v10', navn: 'Absen PL2.9 V10', b: 500, h: 500, px: 168, py: 168, kg: 8, maks: 135, snitt: 45, pitch: 2.976 },
-    { id: 'absen-pl29pro-v2', navn: 'Absen PL2.9 Pro V2', b: 500, h: 500, px: 168, py: 168, kg: 8, maks: 152.5, snitt: 51, pitch: 2.976 },
+    // PL V2-håndboka (avsnitt 4.2, to kopier): maks 14 PL2.9 Pro V2 50 × 50 per strømkabel 3 × 2,5 mm² ved 220 V (maksKjede).
+    { id: 'absen-pl29pro-v2', navn: 'Absen PL2.9 Pro V2', b: 500, h: 500, px: 168, py: 168, kg: 8, maks: 152.5, snitt: 51, pitch: 2.976, maksKjede: 14 },
     // PL3.9 Pro: inne og ute. V3 kom i desember 2025; databladet sier 11,5 kg for 50 × 100, produktsiden 12 kg (brukt her).
     // Pro V2 fra Absens datablad V20240517. Noen utleieark sier 16 kg for 50 × 100 (trolig 2 × 8 kg ved en feil).
     { id: 'absen-pl39pro-v2-2h', navn: 'Absen PL3.9 Pro V2', fam: 'pl39pro-v2', b: 500, h: 1000, px: 128, py: 256, kg: 13, maks: 400, snitt: 133.5, pitch: 3.906 },

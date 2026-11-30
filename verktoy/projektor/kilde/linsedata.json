@@ -1197,7 +1197,8 @@
     "PA_D3LEW60",
     "PA_D3LET80",
     "PA_D3LES20",
-    "PA_D3LEW50"
+    "PA_D3LEW50",
+    "PA_D3LET40"
    ],
    "merknad": "31 000 lm senter (HIGH)",
    "linsefremspring_L1_m_per_linse": {
@@ -1214,7 +1215,8 @@
     "ET-D3LEW600": 0.202,
     "ET-D3LEW10": 0.18,
     "ET-D3LET30": 0.15,
-    "ET-D75LE95": -0.26
+    "ET-D75LE95": -0.26,
+    "ET-D3LET40": 0.105
    }
   },
   {
@@ -1530,12 +1532,12 @@
    "teknologi": "3-chip DLP laser",
    "linsefatning": "Barco TLD+",
    "linseforskyvning": {
-    "definisjon": "Barco-%; nøyaktig referanse ikke bekreftet",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_min_pct": -100,
-     "vertikal_maks_pct": 130,
-     "horisontal_pct": 40,
-     "merknad": "'avhengig av linse' - per-linse-tall ikke funnet hos Barco"
+     "vertikal_min_pct": -50,
+     "vertikal_maks_pct": 65,
+     "horisontal_pct": 20,
+     "merknad": "'avhengig av linse' - per-linse-tall ikke funnet hos Barco; Barco oppgir -100/+130 % V, ±40 % H"
     },
     "per_linse": null
    },
@@ -1544,7 +1546,9 @@
    "status": "bekreftet",
    "kilder": [
     "BA_UDX4K40",
-    "BA_UDX4K40_MAN"
+    "BA_UDX4K40_MAN",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": null
   },
@@ -1563,12 +1567,12 @@
    "teknologi": "3-chip DLP laser",
    "linsefatning": "Barco TLD+",
    "linseforskyvning": {
-    "definisjon": "Barco-%; nøyaktig referanse ikke bekreftet",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_min_pct": -100,
-     "vertikal_maks_pct": 130,
-     "horisontal_pct": 40,
-     "merknad": "'avhengig av linse' - per-linse-tall ikke funnet hos Barco"
+     "vertikal_min_pct": -50,
+     "vertikal_maks_pct": 65,
+     "horisontal_pct": 20,
+     "merknad": "'avhengig av linse' - per-linse-tall ikke funnet hos Barco; Barco oppgir -100/+130 % V, ±40 % H"
     },
     "per_linse": null
    },
@@ -1576,7 +1580,9 @@
    "vekt_merknad": null,
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K32"
+    "BA_UDX4K32",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": null
   },
@@ -1595,12 +1601,12 @@
    "teknologi": "3-chip DLP laser",
    "linsefatning": "Barco TLD+",
    "linseforskyvning": {
-    "definisjon": "Barco-%; nøyaktig referanse ikke bekreftet",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_min_pct": -100,
-     "vertikal_maks_pct": 130,
-     "horisontal_pct": 40,
-     "merknad": "'avhengig av linse' - per-linse-tall ikke funnet hos Barco"
+     "vertikal_min_pct": -50,
+     "vertikal_maks_pct": 65,
+     "horisontal_pct": 20,
+     "merknad": "'avhengig av linse' - per-linse-tall ikke funnet hos Barco; Barco oppgir -100/+130 % V, ±40 % H"
     },
     "per_linse": null
    },
@@ -1608,7 +1614,9 @@
    "vekt_merknad": null,
    "status": "bekreftet",
    "kilder": [
-    "BA_UDXW32"
+    "BA_UDXW32",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": null
   },
@@ -1627,12 +1635,12 @@
    "teknologi": "3-chip DLP laser",
    "linsefatning": "Barco TLD+",
    "linseforskyvning": {
-    "definisjon": "Barco-%",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_opp_pct": 160,
-     "vertikal_ned_pct": 150,
-     "horisontal_pct": 50,
-     "merknad": "avhengig av linse"
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
     },
     "per_linse": null
    },
@@ -1640,7 +1648,9 @@
    "vekt_merknad": null,
    "status": "bekreftet",
    "kilder": [
-    "BA_UDM4K22"
+    "BA_UDM4K22",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": "Eldre preliminært spec-ark oppga -100/+130 % V og ±40 % H, 50 kg - nåværende produktside brukt."
   },
@@ -1659,21 +1669,21 @@
    "teknologi": "3-chip DLP lampe",
    "linsefatning": "Barco TLD+",
    "linseforskyvning": {
-    "definisjon": "Barco-%",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_min_pct": -30,
-     "vertikal_maks_pct": 120,
-     "horisontal_pct": 40,
-     "merknad": "gjelder zoomlinser"
+     "vertikal_min_pct": -15,
+     "vertikal_maks_pct": 60,
+     "horisontal_pct": 20,
+     "merknad": "gjelder zoomlinser; Barco oppgir -30/+120 % V, ±40 % H"
     },
     "per_linse": [
      {
       "linser": [
        "TLD+ 0.73 (fast)"
       ],
-      "vertikal_pct": 35,
-      "horisontal_pct": 20,
-      "merknad": "forhandlerdata (Audio General), estimat"
+      "vertikal_pct": 17,
+      "horisontal_pct": 10,
+      "merknad": "forhandlerdata (Audio General: ±35 % V, ±20 % H), Barco-% antatt og delt på 2, estimat"
      }
     ]
    },
@@ -1682,7 +1692,9 @@
    "status": "bekreftet",
    "kilder": [
     "BA_HDXW20",
-    "AG_BARCO"
+    "AG_BARCO",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": "Spec-ark fra 2018 (via 4Wall)."
   },
@@ -1701,11 +1713,11 @@
    "teknologi": "1-chip DLP laser",
    "linsefatning": "Barco G-linse",
    "linseforskyvning": {
-    "definisjon": "Barco-%",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_pct": 100,
-     "horisontal_pct": 30,
-     "merknad": "'opptil', avhengig av linse"
+     "vertikal_pct": 50,
+     "horisontal_pct": 15,
+     "merknad": "'opptil', avhengig av linse; Barco oppgir ±100 % V, ±30 % H"
     },
     "per_linse": null
    },
@@ -1714,7 +1726,9 @@
    "status": "bekreftet",
    "kilder": [
     "BA_G62W14",
-    "BA_G62_LENSES"
+    "BA_G62_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": "DMD-størrelse ikke oppgitt. G62-W9/W11 bruker samme linser."
   },
@@ -1733,11 +1747,11 @@
    "teknologi": "1-chip DLP laser",
    "linsefatning": "Barco GC (+ FLDX UST)",
    "linseforskyvning": {
-    "definisjon": "Barco-%",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_pct": 120,
-     "horisontal_pct": 50,
-     "merknad": "'opptil', avhengig av linse"
+     "vertikal_pct": 60,
+     "horisontal_pct": 25,
+     "merknad": "'opptil', avhengig av linse; Barco oppgir ±120 % V, ±50 % H"
     },
     "per_linse": null
    },
@@ -1745,7 +1759,9 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "BA_G100W22"
+    "BA_G100W22",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": "G100-W16/W19/W25 bruker samme linser."
   },
@@ -1764,11 +1780,11 @@
    "teknologi": "1-chip DLP laser",
    "linsefatning": "Barco GLD / FLD(+) / FLDX (adapter kreves for FLD/FLDX)",
    "linseforskyvning": {
-    "definisjon": "Barco-%",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_pct": 125,
-     "horisontal_pct": 50,
-     "merknad": "'opptil', avhengig av linse"
+     "vertikal_pct": 62,
+     "horisontal_pct": 25,
+     "merknad": "'opptil', avhengig av linse; Barco oppgir ±125 % V, ±50 % H (125 % / 2 = 62,5, avrundet ned)"
     },
     "per_linse": null
    },
@@ -1777,7 +1793,9 @@
    "status": "bekreftet",
    "kilder": [
     "BA_F80",
-    "BA_F80_LENSES"
+    "BA_F80_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": null
   },
@@ -2084,12 +2102,12 @@
    "teknologi": "3-chip DLP laser",
    "linsefatning": "Barco TLD+",
    "linseforskyvning": {
-    "definisjon": "Barco-%",
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
     "generelt": {
-     "vertikal_opp_pct": 160,
-     "vertikal_ned_pct": 150,
-     "horisontal_pct": 50,
-     "merknad": "avhengig av linse"
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
     },
     "per_linse": null
    },
@@ -2099,9 +2117,458 @@
    "kilder": [
     "BA_UDMW22",
     "BA_UDMW22_MAN",
-    "BA_UDMW22_SPEC"
+    "BA_UDMW22_SPEC",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
    ],
    "merknad": "Produktsiden og nåværende brukermanual (R5911443) oppgir opp 160 % / ned 150 % V og ±50 % H; spec-arket (sist oppdatert 27.11.2025) og produktarket fra 2020 oppgir -100/+130 % V og ±40 % H. De nyeste tallene er brukt, som for UDM-4K22."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-RQ25K",
+   "familie": "Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,8\" WUXGA",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 20000,
+   "lumen_merknad": "21 000 lm senter; 4K via Quad Pixel Drive",
+   "panel_diagonal_tommer": 0.8,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 66,
+     "horisontal_pct": 24,
+     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600",
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 52,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 57,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 66,
+      "horisontal_pct": 25,
+      "merknad": "Panasonic: -25/+30 % sideveis; kalkulatoren regner 25 % begge veier."
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_opp_pct": 16,
+      "vertikal_ned_pct": 6,
+      "horisontal_pct": 14,
+      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Ikke oppgitt for 0,8\"-gruppen; satt til 0 som for de andre gruppene."
+     }
+    ]
+   },
+   "vekt_kg": 35.0,
+   "vekt_merknad": "uten linse; Panasonic: ca. 35 kg eller mindre (gjennomsnittsverdi)",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_RQ25K_SPEC",
+    "PA_RQ25K_WEB"
+   ],
+   "merknad": "DMD 0,8\" (Panasonic spec-fil)."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-RZ24K",
+   "familie": "Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,8\" WUXGA",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 20000,
+   "lumen_merknad": "21 000 lm senter",
+   "panel_diagonal_tommer": 0.8,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 66,
+     "horisontal_pct": 24,
+     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600",
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 52,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 57,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 66,
+      "horisontal_pct": 25,
+      "merknad": "Panasonic: -25/+30 % sideveis; kalkulatoren regner 25 % begge veier."
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_opp_pct": 16,
+      "vertikal_ned_pct": 6,
+      "horisontal_pct": 14,
+      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Ikke oppgitt for 0,8\"-gruppen; satt til 0 som for de andre gruppene."
+     }
+    ]
+   },
+   "vekt_kg": 35.0,
+   "vekt_merknad": "uten linse; Panasonic: ca. 35 kg eller mindre (gjennomsnittsverdi)",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_RZ24K_SPEC",
+    "PA_RZ24K_SPEC_EU",
+    "PA_RQ25K_WEB"
+   ],
+   "merknad": "DMD 0,8\" (Panasonic spec-fil)."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-RQ18K",
+   "familie": "Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,8\" WUXGA",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 16000,
+   "lumen_merknad": "16 800 lm senter; 4K via Quad Pixel Drive",
+   "panel_diagonal_tommer": 0.8,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 66,
+     "horisontal_pct": 24,
+     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600",
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 52,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 57,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 66,
+      "horisontal_pct": 25,
+      "merknad": "Panasonic: -25/+30 % sideveis; kalkulatoren regner 25 % begge veier."
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_opp_pct": 16,
+      "vertikal_ned_pct": 6,
+      "horisontal_pct": 14,
+      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Ikke oppgitt for 0,8\"-gruppen; satt til 0 som for de andre gruppene."
+     }
+    ]
+   },
+   "vekt_kg": 35.0,
+   "vekt_merknad": "uten linse; Panasonic: ca. 35 kg eller mindre (gjennomsnittsverdi)",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_RQ18K_SPEC",
+    "PA_RQ25K_WEB"
+   ],
+   "merknad": "DMD 0,8\" (Panasonic spec-fil)."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-RZ17K",
+   "familie": "Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,8\" WUXGA",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 16000,
+   "lumen_merknad": "16 800 lm senter",
+   "panel_diagonal_tommer": 0.8,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 66,
+     "horisontal_pct": 24,
+     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600",
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 52,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 57,
+      "horisontal_pct": 18
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 66,
+      "horisontal_pct": 25,
+      "merknad": "Panasonic: -25/+30 % sideveis; kalkulatoren regner 25 % begge veier."
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_opp_pct": 16,
+      "vertikal_ned_pct": 6,
+      "horisontal_pct": 14,
+      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Ikke oppgitt for 0,8\"-gruppen; satt til 0 som for de andre gruppene."
+     }
+    ]
+   },
+   "vekt_kg": 35.0,
+   "vekt_merknad": "uten linse; Panasonic: ca. 35 kg eller mindre (gjennomsnittsverdi)",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_RZ17K_SPEC",
+    "PA_RQ25K_WEB"
+   ],
+   "merknad": "DMD 0,8\" (Panasonic spec-fil)."
+  },
+  {
+   "merke": "Epson",
+   "modell": "EB-PQ2010B / EB-PQ2010W",
+   "familie": "Epson EB-PQ2000 (PQ2008/PQ2010)",
+   "opplosning_px": [
+    1920,
+    1080
+   ],
+   "aspekt": "16:9",
+   "lumen": 10000,
+   "lumen_merknad": "Normal; 7000 lm Quiet/Extended. Med ELPLM15. 1920x1080 per panel (4K via pikselskift).",
+   "panel_diagonal_tommer": 1.04,
+   "teknologi": "3LCD laser",
+   "linsefatning": "Epson ELPL-bajonett (PU/L-serien)",
+   "linseforskyvning": {
+    "definisjon": "% av bildehoyde (V)",
+    "generelt": {
+     "vertikal_pct": 58,
+     "horisontal_pct": 16
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ELPLU04",
+       "ELPLW08",
+       "ELPLW06",
+       "ELPLM09",
+       "ELPLM15",
+       "ELPLM10",
+       "ELPLM11",
+       "ELPLL08"
+      ],
+      "vertikal_maks_pct": 58,
+      "horisontal_pct": 16,
+      "vertikal_ved_maks_horisontal_pct": 33
+     },
+     {
+      "linser": [
+       "ELPLU03",
+       "ELPLU03S",
+       "ELPLW05",
+       "ELPLM08"
+      ],
+      "vertikal_maks_pct": 18,
+      "horisontal_pct": 16,
+      "vertikal_ved_maks_horisontal_pct": 0
+     },
+     {
+      "linser": [
+       "ELPLX02-familien"
+      ],
+      "vertikal_maks_pct": null,
+      "merknad": "kun figur"
+     }
+    ]
+   },
+   "vekt_kg": 18.8,
+   "vekt_merknad": "uten linse (Epson US 18,6 kg; Epson EU/AU/SG 18,8 kg, høyeste brukt)",
+   "status": "bekreftet",
+   "kilder": [
+    "EP_PQ2010",
+    "EP_PQ2010_EU",
+    "EP_QL3000",
+    "EP_PQ2220"
+   ],
+   "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
+  },
+  {
+   "merke": "Epson",
+   "modell": "EB-PQ2008B / EB-PQ2008W",
+   "familie": "Epson EB-PQ2000 (PQ2008/PQ2010)",
+   "opplosning_px": [
+    1920,
+    1080
+   ],
+   "aspekt": "16:9",
+   "lumen": 8000,
+   "lumen_merknad": "Normal; 5600 lm Quiet/Extended. Med ELPLM15. 1920x1080 per panel (4K via pikselskift).",
+   "panel_diagonal_tommer": 1.04,
+   "teknologi": "3LCD laser",
+   "linsefatning": "Epson ELPL-bajonett (PU/L-serien)",
+   "linseforskyvning": {
+    "definisjon": "% av bildehoyde (V)",
+    "generelt": {
+     "vertikal_pct": 58,
+     "horisontal_pct": 16
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ELPLU04",
+       "ELPLW08",
+       "ELPLW06",
+       "ELPLM09",
+       "ELPLM15",
+       "ELPLM10",
+       "ELPLM11",
+       "ELPLL08"
+      ],
+      "vertikal_maks_pct": 58,
+      "horisontal_pct": 16,
+      "vertikal_ved_maks_horisontal_pct": 33
+     },
+     {
+      "linser": [
+       "ELPLU03",
+       "ELPLU03S",
+       "ELPLW05",
+       "ELPLM08"
+      ],
+      "vertikal_maks_pct": 18,
+      "horisontal_pct": 16,
+      "vertikal_ved_maks_horisontal_pct": 0
+     },
+     {
+      "linser": [
+       "ELPLX02-familien"
+      ],
+      "vertikal_maks_pct": null,
+      "merknad": "kun figur"
+     }
+    ]
+   },
+   "vekt_kg": 18.6,
+   "vekt_merknad": "uten linse (Epson US 18,4 kg; Epson EU/SG 18,6 kg, høyeste brukt)",
+   "status": "bekreftet",
+   "kilder": [
+    "EP_PQ2010",
+    "EP_PQ2010_EU",
+    "EP_QL3000",
+    "EP_PQ2220"
+   ],
+   "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
   }
  ],
  "linser": [
@@ -3636,6 +4103,37 @@
       "PA_RQ32K_SPEC",
       "PA_D3LEW60"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "1.12-1.32",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 1.129,
+      "b_min_m": -0.0566,
+      "a_maks": 1.3527,
+      "b_maks_m": -0.0736,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.9574,
+        -0.0566
+       ],
+       "maks": [
+        1.1471,
+        -0.0736
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      1.129,
+      1.3527
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -3649,7 +4147,9 @@
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
     "PA_RQ32K_SPEC",
-    "PA_D3LEW60"
+    "PA_D3LEW60",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold.",
    "linsefremspring_L1_m": 0.212
@@ -3728,6 +4228,37 @@
       "PA_RQ22K_SPEC_BP",
       "PA_RQ32K_SPEC"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "1.56-2.01",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 1.5829,
+      "b_min_m": -0.0857,
+      "a_maks": 2.0459,
+      "b_maks_m": -0.1085,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        1.3423,
+        -0.0857
+       ],
+       "maks": [
+        1.7349,
+        -0.1085
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      1.5829,
+      2.0459
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -3739,7 +4270,9 @@
     "PA_LE10",
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
-    "PA_RQ32K_SPEC"
+    "PA_RQ32K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": "Ingen ET-D3LE-ekvivalent: ET-D3LEW10 har egen optikk (1,26-1,72:1, L1 0,210 m), se egen oppføring.",
    "linsefremspring_L1_m": 0.125
@@ -3818,6 +4351,38 @@
       "PA_D3LEW10"
      ],
      "merknad": "Formel bare fra linse-spec; kastforhold 1,35-1,84 også i RQ22K-spec."
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "1.52-2.07",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 1.5405,
+      "b_min_m": -0.0867,
+      "a_maks": 2.1052,
+      "b_maks_m": -0.1025,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        1.3063,
+        -0.0867
+       ],
+       "maks": [
+        1.7852,
+        -0.1025
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      1.5405,
+      2.1052
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC",
+      "PA_RQ18K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -3827,7 +4392,10 @@
     "PA_RQ35K2_SPEC",
     "PA_RZ34K_SPEC",
     "PA_RQ35K_MAN",
-    "PA_RQ45K_SPEC"
+    "PA_RQ45K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC",
+    "PA_RQ18K_SPEC"
    ],
    "merknad": "Egen optikk, ikke lik ET-D75LE10 (1,26-1,72 mot 1,30-1,67; L1 0,210 mot 0,125 m). L1 0,21 m iflg. RQ35K2-, RZ34K- og RQ22K-spec; 0,18 m på PT-RZ31K/RQ32K (linse-spec)."
   },
@@ -3902,6 +4470,38 @@
       "PA_RQ22K_SPEC_BP",
       "PA_RQ32K_SPEC"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "2.00-2.90",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 2.0252,
+      "b_min_m": -0.0832,
+      "a_maks": 2.9427,
+      "b_maks_m": -0.1162,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        1.7174,
+        -0.0832
+       ],
+       "maks": [
+        2.4954,
+        -0.1162
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      2.0252,
+      2.9427
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC",
+      "PA_RQ18K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -3913,7 +4513,10 @@
     "PA_LE10",
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
-    "PA_RQ32K_SPEC"
+    "PA_RQ32K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC",
+    "PA_RQ18K_SPEC"
    ],
    "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold.",
    "linsefremspring_L1_m": 0.121
@@ -3989,6 +4592,37 @@
       "PA_RQ22K_SPEC_BP",
       "PA_RQ32K_SPEC"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "2.89-5.61",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 2.9217,
+      "b_min_m": -0.1131,
+      "a_maks": 5.6663,
+      "b_maks_m": -0.1765,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        2.4776,
+        -0.1131
+       ],
+       "maks": [
+        4.805,
+        -0.1765
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      2.9217,
+      5.6663
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4000,7 +4634,9 @@
     "PA_LE10",
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
-    "PA_RQ32K_SPEC"
+    "PA_RQ32K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold. ET-D3LET30 har egen oppføring (nesten samme formel, men L1 0,180 m).",
    "linsefremspring_L1_m": 0.121
@@ -4078,6 +4714,38 @@
       "PA_D3LET30"
      ],
      "merknad": "Formel fra linse-spec (2022 og 2026); kastforhold 2,57-5,00 også i RQ22K-spec."
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "2.88-5.61",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 2.9163,
+      "b_min_m": -0.1261,
+      "a_maks": 5.6723,
+      "b_maks_m": -0.1892,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        2.473,
+        -0.1261
+       ],
+       "maks": [
+        4.8101,
+        -0.1892
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      2.9163,
+      5.6723
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC",
+      "PA_RQ18K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4086,7 +4754,10 @@
     "PA_D3LET30",
     "PA_RQ35K2_SPEC",
     "PA_RQ35K_MAN",
-    "PA_RQ45K_SPEC"
+    "PA_RQ45K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC",
+    "PA_RQ18K_SPEC"
    ],
    "merknad": "Egen optikk, nesten samme formel som ET-D75LE30. L1 0,180 m på RQ35K(2)/RZ34K(2)/RZ21K/RQ22K; ca. 0,15 m på PT-RZ31K."
   },
@@ -4161,6 +4832,37 @@
       "PA_RQ22K_SPEC_BP",
       "PA_RQ32K_SPEC"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "5.55-8.86",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 5.5942,
+      "b_min_m": -0.1577,
+      "a_maks": 8.9189,
+      "b_maks_m": -0.1615,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        4.7439,
+        -0.1577
+       ],
+       "maks": [
+        7.5632,
+        -0.1615
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      5.5942,
+      8.9189
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4174,10 +4876,133 @@
     "PA_RQ35K2_SPEC",
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
-    "PA_RQ32K_SPEC"
+    "PA_RQ32K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
-   "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold. ET-D3LET40: L1 0,130 m.",
+   "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold. ET-D3LET40 har egen oppføring (nesten samme formel, men L1 0,135 m).",
    "linsefremspring_L1_m": 0.124
+  },
+  {
+   "navn": "ET-D3LET40",
+   "delenummer": "ET-D3LET40",
+   "merke": "Panasonic",
+   "type": "zoom",
+   "fokallengde_mm": [
+    96.6,
+    154.9
+   ],
+   "vekt_kg": 5.0,
+   "linsefremspring_L1_m": 0.135,
+   "kompatibilitet": [
+    {
+     "projektorfamilie": "Panasonic PT-RQ35K/RZ34K/RZ31K/RZ21K (0,96\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "4.61-7.41",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 4.6566,
+      "b_min_m": -0.1673,
+      "a_maks": 7.4701,
+      "b_maks_m": -0.1846,
+      "original": {
+       "enhet": "m_per_tomme_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.1003,
+        -0.1673
+       ],
+       "maks": [
+        0.1609,
+        -0.1846
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      4.6566,
+      7.4701
+     ],
+     "kilde": [
+      "PA_D3LET40",
+      "PA_RQ35K2_SPEC",
+      "PA_RQ45K_SPEC"
+     ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ32K/RQ22K (WQXGA)",
+     "kastforhold_oppgitt": "4.94-7.94",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 4.9909,
+      "b_min_m": -0.1673,
+      "a_maks": 7.9994,
+      "b_maks_m": -0.1846,
+      "original": {
+       "enhet": "m_per_tomme_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.1075,
+        -0.1673
+       ],
+       "maks": [
+        0.1723,
+        -0.1846
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      4.9909,
+      7.9994
+     ],
+     "kilde": [
+      "PA_D3LET40"
+     ],
+     "merknad": "Formel fra linse-spec (2022 og 2026); kastforhold 4,94-7,94 også i RQ22K-spec."
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "5.54-8.90",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 5.59,
+      "b_min_m": -0.1673,
+      "a_maks": 8.9618,
+      "b_maks_m": -0.1846,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        4.7403,
+        -0.1673
+       ],
+       "maks": [
+        7.5996,
+        -0.1846
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      5.59,
+      8.9618
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC",
+      "PA_RZ24K_SPEC_EU"
+     ]
+    }
+   ],
+   "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_D3LET40",
+    "PA_RQ35K2_SPEC",
+    "PA_RQ45K_SPEC",
+    "PA_RQ22K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC",
+    "PA_RZ24K_SPEC_EU"
+   ],
+   "merknad": "Egen optikk, nesten samme formel som ET-D75LE40 (tele ca. 0,5 % lengre). L1 0,135 m iflg. linse-spec, RQ45K- og RQ25K-spec (RQ35K2-spec sier 0,130); 0,105 m på PT-RZ31K/RQ32K."
   },
   {
    "navn": "ET-D75LE8",
@@ -4254,6 +5079,37 @@
       "PA_RQ22K_SPEC_BP",
       "PA_RQ32K_SPEC"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "8.83-16.6",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 8.9425,
+      "b_min_m": -0.3862,
+      "a_maks": 16.7549,
+      "b_maks_m": -0.3598,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        7.5832,
+        -0.3862
+       ],
+       "maks": [
+        14.2081,
+        -0.3598
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      8.9425,
+      16.7549
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4266,7 +5122,9 @@
     "PA_LE10",
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
-    "PA_RQ32K_SPEC"
+    "PA_RQ32K_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold.",
    "linsefremspring_L1_m": 0.262
@@ -4337,6 +5195,34 @@
       "PA_RQ32K_SPEC",
       "PA_D3LEW50"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "0.838",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 0.8592,
+      "b_min_m": -0.0713,
+      "a_maks": 0.8592,
+      "b_maks_m": -0.0713,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.7286,
+        -0.0713
+       ],
+       "maks": null
+      }
+     },
+     "kastforhold_effektivt": [
+      0.8592,
+      0.8592
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4349,7 +5235,9 @@
     "PA_RQ22K_SPEC",
     "PA_RQ22K_SPEC_BP",
     "PA_RQ32K_SPEC",
-    "PA_D3LEW50"
+    "PA_D3LEW50",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": "ET-D3LE-ekvivalent (f.eks. D3LEW60, D3LES20, D3LET80) har oppgitt samme eller nesten samme kastforhold.",
    "linsefremspring_L1_m": 0.203
@@ -4419,6 +5307,34 @@
      "kilde": [
       "PA_LE95"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "0.436",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 0.4292,
+      "b_min_m": 0.02,
+      "a_maks": 0.4292,
+      "b_maks_m": 0.02,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.364,
+        0.02
+       ],
+       "maks": null
+      }
+     },
+     "kastforhold_effektivt": [
+      0.4292,
+      0.4292
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "L1 = fra speilets reflekterende flate til lerret. Panasonic oppgir: L2 (linsespiss) = L1 + 0,029 m; L3 (kabinettfront) = L1 - 0,292 m (PT-RZ31K: L1 - 0,26 m); L4 (kabinettbakkant) = L1 - 1,072 m.",
@@ -4428,7 +5344,9 @@
     "PA_LE95_OLD",
     "PA_RQ35K_MAN",
     "PA_RZ34K_SPEC",
-    "PA_RQ35K2_SPEC"
+    "PA_RQ35K2_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": null
   },
@@ -4522,6 +5440,34 @@
       "PA_D3LE_APP"
      ],
      "merknad": "Formel L = 0,3497 x SD (m) - 0,0664 (= 0,0089 x SD i tommer - 0,0664), 16:10, RQ32K/RQ22K/RQ13K. Oppgitt kastforhold 0,397 gjelder ved 200\"."
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "0.447",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 0.4619,
+      "b_min_m": -0.0664,
+      "a_maks": 0.4619,
+      "b_maks_m": -0.0664,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.3917,
+        -0.0664
+       ],
+       "maks": null
+      }
+     },
+     "kastforhold_effektivt": [
+      0.4619,
+      0.4619
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4530,7 +5476,9 @@
     "PA_D3LEU101",
     "PA_D3LEU100_WEB",
     "PA_RQ35K_MAN",
-    "PA_D3LE_APP"
+    "PA_D3LE_APP",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC"
    ],
    "merknad": "Fant ingen 'ET-D75LE100' hos Panasonic; antar at brukeren mener ET-D3LEU100/101.",
    "linsefremspring_L1_m": 0.285
@@ -4606,6 +5554,38 @@
       "PA_D3LEW201"
      ],
      "merknad": "Oppgitt kastforhold 0,693-0,913 gjelder ved 200\"."
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "0.779-1.02",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 0.8017,
+      "b_min_m": -0.1001,
+      "a_maks": 1.0507,
+      "b_maks_m": -0.1076,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.6798,
+        -0.1001
+       ],
+       "maks": [
+        0.891,
+        -0.1076
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      0.8017,
+      1.0507
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC",
+      "PA_RQ18K_SPEC"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4615,7 +5595,10 @@
     "PA_D3LEW200_WEB",
     "PA_RQ35K_MAN",
     "PA_D3LE_APP",
-    "PA_D3LEW201"
+    "PA_D3LEW201",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC",
+    "PA_RQ18K_SPEC"
    ],
    "merknad": null,
    "linsefremspring_L1_m": 0.351
@@ -4691,13 +5674,48 @@
      "kilde": [
       "PA_D3LEW300"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "0.924-1.12",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 0.9338,
+      "b_min_m": -0.0272,
+      "a_maks": 1.1303,
+      "b_maks_m": -0.0231,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.7919,
+        -0.0272
+       ],
+       "maks": [
+        0.9585,
+        -0.0231
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      0.9338,
+      1.1303
+     ],
+     "kilde": [
+      "PA_RQ25K_SPEC",
+      "PA_RZ24K_SPEC",
+      "PA_D3LEW300_08"
+     ]
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
    "status": "bekreftet",
    "kilder": [
     "PA_D3LEW300",
-    "PA_RQ35K2_SPEC"
+    "PA_RQ35K2_SPEC",
+    "PA_RQ25K_SPEC",
+    "PA_RZ24K_SPEC",
+    "PA_D3LEW300_08"
    ],
    "merknad": null
   },
@@ -4773,6 +5791,38 @@
      "kilde": [
       "PA_D3LEW600"
      ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "1.12-1.55",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 1.1412,
+      "b_min_m": -0.0835,
+      "a_maks": 1.5883,
+      "b_maks_m": -0.1185,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.9677,
+        -0.0835
+       ],
+       "maks": [
+        1.3469,
+        -0.1185
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      1.1412,
+      1.5883
+     ],
+     "kilde": [
+      "PA_RZ17K_SPEC",
+      "PA_RZ24K_SPEC_EU"
+     ],
+     "merknad": "Utledet fra Panasonics avstandstabell (RZ17K- og RZ24K-spec 02/2025, 70-1000\"); treffer alle rader innen avrunding."
     }
    ],
    "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
@@ -4781,7 +5831,9 @@
     "PA_RQ35K2_SPEC",
     "PA_D3LEW600",
     "PA_RQ35K_MAN",
-    "PA_RQ45K_SPEC"
+    "PA_RQ45K_SPEC",
+    "PA_RZ17K_SPEC",
+    "PA_RZ24K_SPEC_EU"
    ],
    "merknad": null
   },
@@ -5951,8 +7003,9 @@
    ],
    "merknad": "Listet i UDX-W32-spec ('0.73:1'). Delenummer fra forhandler. Kun WUXGA-modeller; 4K-UDX krever TLD+ zoomlinser.",
    "linseforskyvning": {
-    "vertikal_pct": 35,
-    "horisontal_pct": 20,
+    "vertikal_pct": 17,
+    "horisontal_pct": 10,
+    "merknad": "Audio General: ±35 % V, ±20 % H; Barco-% antatt og delt på 2",
     "status": "forhandlerdata"
    }
   },
@@ -7175,6 +8228,58 @@
   {
    "id": "BA_HDX_LENSES",
    "url": "https://www.barco.com/manuals/R5905032/cy8hwu1g03yd.html"
+  },
+  {
+   "id": "PA_D3LET40",
+   "url": "https://eu.connect.panasonic.com/sites/default/files/media/2024-04/et-d3let40_spec_en.pdf"
+  },
+  {
+   "id": "PA_RQ25K_SPEC",
+   "url": "https://bizpartner.panasonic.net/public/ppr/file_view/207323"
+  },
+  {
+   "id": "PA_RZ24K_SPEC",
+   "url": "https://bizpartner.panasonic.net/public/ppr/file_view/207784"
+  },
+  {
+   "id": "PA_RQ18K_SPEC",
+   "url": "https://bizpartner.panasonic.net/public/ppr/file_view/207780"
+  },
+  {
+   "id": "PA_RZ17K_SPEC",
+   "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/rz17kg_spec_en_1.pdf"
+  },
+  {
+   "id": "PA_RZ24K_SPEC_EU",
+   "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2024-04/rz24kg_spec_en_0.pdf"
+  },
+  {
+   "id": "PA_RQ25K_WEB",
+   "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
+  },
+  {
+   "id": "PA_D3LEW300_08",
+   "url": "https://bizpartner.panasonic.net/public/ppr/file_view/212139"
+  },
+  {
+   "id": "EP_PQ2010",
+   "url": "https://files.support.epson.com/docid/cpd6/cpd64101/source/specifications/reference/ebpq2008b_2010w/spex_general_ebpq2008b_2010w.html"
+  },
+  {
+   "id": "EP_PQ2010_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=40780&cc=XE&lc=en"
+  },
+  {
+   "id": "EP_QL3000",
+   "url": "https://download3.ebz.epson.net/dsc/f/03/00/16/09/83/8905646ca3f52458bbed9a76e24b23a2c04b7b65/Specifications_EHQL3000B_EN_Rev00.pdf"
+  },
+  {
+   "id": "BA_UDX_MAN_SHIFT",
+   "url": "https://www.manualslib.com/manual/1874641/Barco-Udx.html?page=28"
+  },
+  {
+   "id": "BA_G100_MAN_SHIFT",
+   "url": "https://www.manualslib.com/manual/2075469/Barco-G100.html?page=35"
   }
  ]
 }

@@ -21,7 +21,8 @@
   var system = {
     32: {
       navn: 'Vario 32', profil: '32 × 32 mm', kant: 5,
-      deler: [110, 100, 90, 85, 80, 70, 65, 60, 45, 30],
+      // 35 cm: Graeske utleiesett 320 × 245 (2 × 35 på grunnramme 210 × 210) og etha.de (BVS-X035)
+      deler: [110, 100, 90, 85, 80, 70, 65, 60, 45, 35, 30],
       sikker: true,
       maks: [450, 335],
       midtstotte: 500, midtbein: 600,
@@ -30,7 +31,8 @@
     },
     64: {
       navn: 'Vario 64', profil: '64 × 32 mm', kant: 10,
-      deler: [110, 100, 90, 85, 80, 70, 65, 60, 45, 30],
+      // 50 cm: Graeske utleiesett 650 × 370 (4 × 110 + 2 × 50 på grunnramme 210 × 210) og etha.de (BVV-X050)
+      deler: [110, 100, 90, 85, 80, 70, 65, 60, 50, 45, 30],
       sikker: false,
       maks: [1200, 600],
       midtstotte: 700, midtbein: 700,

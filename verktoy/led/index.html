@@ -345,10 +345,10 @@ details[open] summary { margin-bottom: 14px; }
 
   var sisteTekst = '';
   var prosessorer = {
-    nova: { kap: 650000, ppp: 16, bit: { 8: 1, 10: 0.5, 12: 0.5 }, note: 'NovaStar: 650 000 px per port ved 60 Hz og 8 bit (nyere MX-serie: ca. 659 000). 10 og 12 bit halverer kapasiteten.', noteEn: 'NovaStar: 650,000 px per port at 60 Hz and 8 bit (newer MX series: approx. 659,000). 10 and 12 bit halve the capacity.' },
-    'nova-pro': { kap: 659722, ppp: 20, bit: { 8: 1, 10: 0.75, 12: 0.5 }, note: 'NovaStar MX med A10s/A8s Pro-kort: 659 722 px ved 8 bit og 494 792 px ved 10 bit (60 Hz). 12 bit er regnet som halv kapasitet.', noteEn: 'NovaStar MX with A10s/A8s Pro cards: 659,722 px at 8 bit and 494,792 px at 10 bit (60 Hz). 12 bit is counted as half capacity.' },
-    colorlight: { kap: 650000, ppp: 16, hoyFaktor: 64 / 65, bit: { 8: 1, 10: 0.5, 12: 0.5 }, note: 'Colorlight: ca. 650 000 px per 1G-port ved 60 Hz og 8 bit, 320 000 ved 120 Hz (X- og Z-serien; 100 Hz regnet som 384 000). Porter per prosessor: X8 = 8, X16 = 16. 10 og 12 bit er regnet som halv kapasitet; sjekk i LEDVISION.', noteEn: 'Colorlight: approx. 650,000 px per 1G port at 60 Hz and 8 bit, 320,000 at 120 Hz (X and Z series; 100 Hz counted as 384,000). Ports per processor: X8 = 8, X16 = 16. 10 and 12 bit are counted as half capacity; check in LEDVISION.' },
-    brompton: { kap: 525000, ppp: 8, maksPx: 4500000, bit: { 8: 1, 10: 0.8, 12: 2 / 3 }, note: 'Brompton Tessera: ca. 525 000 px per 1G-port ved 60 Hz og 8 bit, 420 000 ved 10 bit og 350 000 ved 12 bit. Tessera S8: 8 porter, maks 4,5 mill. px per prosessor.', noteEn: 'Brompton Tessera: approx. 525,000 px per 1G port at 60 Hz and 8 bit, 420,000 at 10 bit and 350,000 at 12 bit. Tessera S8: 8 ports, max 4.5 million px per processor.' },
+    nova: { kap: 650000, ppp: 16, min128: true, bit: { 8: 1, 10: 0.5, 12: 0.5 }, note: 'NovaStar: 650 000 px per port ved 60 Hz og 8 bit (nyere MX-serie: ca. 659 000). 10 og 12 bit halverer kapasiteten. MX-serien: et lastområde smalere enn 128 px på en port gir mindre kapasitet (regnet som 128 px bredt).', noteEn: 'NovaStar: 650,000 px per port at 60 Hz and 8 bit (newer MX series: approx. 659,000). 10 and 12 bit halve the capacity. MX series: a load area narrower than 128 px on a port reduces the capacity (counted as 128 px wide).' },
+    'nova-pro': { kap: 659722, ppp: 20, maksPx: { 20: 9000000, 40: 9000000 }, min128: true, bit: { 8: 1, 10: 0.75, 12: 0.5 }, note: 'NovaStar MX med A10s/A8s Pro-kort: 659 722 px ved 8 bit og 494 792 px ved 10 bit (60 Hz). 12 bit er regnet som halv kapasitet. MX40 Pro: 20 porter (40 i 40-portmodus), maks 9 mill. px per prosessor. Et lastområde smalere enn 128 px på en port gir mindre kapasitet (regnet som 128 px bredt).', noteEn: 'NovaStar MX with A10s/A8s Pro cards: 659,722 px at 8 bit and 494,792 px at 10 bit (60 Hz). 12 bit is counted as half capacity. MX40 Pro: 20 ports (40 in 40-port mode), max 9 million px per processor. A load area narrower than 128 px on a port reduces the capacity (counted as 128 px wide).' },
+    colorlight: { kap: 650000, ppp: 16, maksPx: { 16: 8300000 }, hoyFaktor: 64 / 65, bit: { 8: 1, 10: 0.5, 12: 0.5 }, note: 'Colorlight: ca. 650 000 px per 1G-port ved 60 Hz og 8 bit, 320 000 ved 120 Hz (X- og Z-serien; 100 Hz regnet som 384 000). Porter per prosessor: X8 = 8, X16 = 16. Maks per prosessor med 16 porter: Z6 8,3 mill., X16 8,88 mill. og X16E 10,48 mill. px (regnet med 8,3 mill.). 10 og 12 bit er regnet som halv kapasitet; sjekk i LEDVISION.', noteEn: 'Colorlight: approx. 650,000 px per 1G port at 60 Hz and 8 bit, 320,000 at 120 Hz (X and Z series; 100 Hz counted as 384,000). Ports per processor: X8 = 8, X16 = 16. Max per processor with 16 ports: Z6 8.3 million, X16 8.88 million and X16E 10.48 million px (8.3 million is used). 10 and 12 bit are counted as half capacity; check in LEDVISION.' },
+    brompton: { kap: 525000, ppp: 8, maksPx: { 8: 4500000, 10: 9000000, 20: 9000000, 30: 9000000, 40: 9000000 }, bit: { 8: 1, 10: 0.8, 12: 2 / 3 }, note: 'Brompton Tessera: ca. 525 000 px per 1G-port ved 60 Hz og 8 bit, 420 000 ved 10 bit og 350 000 ved 12 bit. Tessera S8: 8 porter, maks 4,5 mill. px per prosessor. SX40 med XD (10 porter per XD, opptil 40): maks 9 mill. px per prosessor.', noteEn: 'Brompton Tessera: approx. 525,000 px per 1G port at 60 Hz and 8 bit, 420,000 at 10 bit and 350,000 at 12 bit. Tessera S8: 8 ports, max 4.5 million px per processor. SX40 with XD (10 ports per XD, up to 40): max 9 million px per processor.' },
     egen: { note: 'Skriv inn kapasitet per port ved 60 Hz og 8 bit. 10 og 12 bit er regnet som halv kapasitet.', noteEn: 'Enter the capacity per port at 60 Hz and 8 bit. 10 and 12 bit are counted as half capacity.' , bit: { 8: 1, 10: 0.5, 12: 0.5 } }
   };
 
@@ -360,6 +360,11 @@ details[open] summary { margin-bottom: 14px; }
     var pxPanel = p.px * p.py;
     var perPort = Math.floor(kap / pxPanel);
     var kabling = $('kabling').value;
+    // NovaStar MX: hvert rektangulære lastområde på en port må være minst 128 px bredt for full kapasitet; et smalere
+    // koster (128 − bredde) × høyde. Med smale paneler rammer det porter som får færre hele kolonner enn ceil(128 / px),
+    // og da regnes hvert panel som 128 px bredt.
+    var smal = !!pr.min128 && perPort > 0 && p.px < 128 && kabling !== 'rad' && Math.floor(perPort / r) < Math.ceil(128 / p.px);
+    if (smal) perPort = Math.floor(kap / (128 * p.py));
     if (kabling === 'kol' && perPort >= r) perPort = Math.floor(perPort / r) * r;
     if (kabling === 'rad' && perPort >= c) perPort = Math.floor(perPort / c) * c;
     // Porter telles fra selve kablingsplanen: får ikke en hel kolonne (eller rad) plass på én port, deles hver kolonne
@@ -370,13 +375,15 @@ details[open] summary { margin-bottom: 14px; }
     var ppp = Math.max(1, +$('ppp').value || 1);
     var backupPorter = backup === 'ingen' ? 0 : porter;
     var antProsessorer = backup === 'port' ? Math.ceil((porter * 2) / ppp) : Math.ceil(porter / ppp) * (backup === 'prosessor' ? 2 : 1);
-    // Tessera S8 tar maks 4,5 mill. px totalt. En port kan ikke deles på to prosessorer, så portene pakkes (største først)
-    // på prosessorer med høyst så mange hovedporter og piksler. Gjelder bare med 8 porter per prosessor (SX40 med XD-er har høyere grense).
-    if (pr.maksPx && perPort && ppp === pr.ppp) {
+    // Noen prosessorer har en grense for piksler totalt (Tessera S8 4,5 mill., SX40 med XD 9 mill., MX40 Pro 9 mill.,
+    // Colorlight med 16 porter 8,3 mill.). Grensen velges etter porter per prosessor. En port kan ikke deles på to
+    // prosessorer, så portene pakkes (største først) på prosessorer med høyst så mange hovedporter og piksler.
+    var maksPx = pr.maksPx && perPort ? pr.maksPx[ppp] || 0 : 0;
+    if (maksPx) {
       var maksPorter = backup === 'port' ? Math.max(1, Math.floor(ppp / 2)) : ppp;
       var bokser = [];
       plan.map(function (kj) { return kj.length * pxPanel; }).sort(function (a, b) { return b - a; }).forEach(function (last) {
-        var boks = bokser.filter(function (bx) { return bx.porter < maksPorter && bx.px + last <= pr.maksPx; })[0];
+        var boks = bokser.filter(function (bx) { return bx.porter < maksPorter && bx.px + last <= maksPx; })[0];
         if (!boks) { boks = { porter: 0, px: 0 }; bokser.push(boks); }
         boks.porter++; boks.px += last;
       });
@@ -385,7 +392,7 @@ details[open] summary { margin-bottom: 14px; }
     $('data-note').textContent = T_(pr.note, pr.noteEn);
     // Får ikke ett panel plass på en port, finnes det ikke noe fornuftig antall porter: vis strek i stedet for ∞
     if (!perPort) { porter = '–'; backupPorter = backup === 'ingen' ? 0 : '–'; antProsessorer = '–'; }
-    return { hz: hz, bit: bit, kap: kap, perPort: perPort, porter: porter, backup: backup, backupPorter: backupPorter, prosessorer: antProsessorer };
+    return { hz: hz, bit: bit, kap: kap, perPort: perPort, smal: smal && !!perPort, porter: porter, backup: backup, backupPorter: backupPorter, prosessorer: antProsessorer };
   }
 
   // ---------- Lager og blanding av store og små paneler ----------
@@ -499,7 +506,7 @@ details[open] summary { margin-bottom: 14px; }
       [T_('Kurser à ' + kurs + ' A', kurs + ' A circuits'), kurser],
       [T_('Datamengde', 'Data rate'), nf(W * H * d.hz * d.bit * 3 / 1e9, 2) + ' Gbit/s'],
       [T_('Kapasitet per port', 'Capacity per port'), nf(d.kap, 0) + ' px  (' + d.hz + ' Hz, ' + d.bit + ' bit)'],
-      [T_('Paneler per port', 'Panels per port'), d.perPort + (d.perPort ? '  (' + nf(d.perPort * p.px * p.py / d.kap * 100, 0) + T_(' % last)', ' % load)') : '')],
+      [T_('Paneler per port', 'Panels per port'), d.perPort + (d.perPort ? '  (' + nf(d.perPort * (d.smal ? 128 : p.px) * p.py / d.kap * 100, 0) + T_(' % last)', ' % load)') : '')],
       [T_('Hovedporter', 'Main ports'), d.porter],
       [T_('Backup-porter', 'Backup ports'), d.backupPorter],
       [T_('Prosessorer', 'Processors'), d.prosessorer + (d.backup === 'prosessor' ? T_('  (halvparten backup)', '  (half of them backup)') : '')],
@@ -518,6 +525,7 @@ details[open] summary { margin-bottom: 14px; }
     else if (W > 3840 || H > 2160) adv.push(T_('Oppløsningen er større enn UHD (3840 × 2160). Sjekk at kilden og prosessoren klarer det.', 'The resolution is larger than UHD (3840 × 2160). Check that the source and processor can handle it.'));
     if (W > 1920 && W * H > 1920 * 1200 && W * H <= 3840 * 2160) adv.push(T_('Mer enn Full HD: kilden må sende over 1080p, eller bildet skaleres.', 'More than Full HD: the source must output above 1080p, or the image will be scaled.'));
     if (!d.perPort) adv.push(T_('Ett panel har flere piksler enn én port klarer ved denne frekvensen og bitdybden.', 'One panel has more pixels than a single port can drive at this frame rate and bit depth.'));
+    if (d.smal) adv.push(T_('NovaStar MX: hver port får et lastområde smalere enn 128 px, så panelene er regnet som 128 px brede (NovaStars regel).', 'NovaStar MX: each port gets a load area narrower than 128 px, so the panels are counted as 128 px wide (NovaStar\'s rule).'));
     if (mangler.length) adv.push(T_('Du har ikke nok paneler: mangler ', 'Not enough panels: short of ') + mangler.join(og) + ' cm.');
     if (kuttet) adv.push(T_('Veggen er begrenset til 200 paneler i hver retning.', 'The wall is limited to 200 panels in each direction.') + (modus === 'antall' ? '' : T_(' Sjekk at målene er skrevet i meter.', ' Check that the sizes are entered in metres.')));
     if (blandet) adv.push(T_('Med små paneler blandet inn regnes porter og kurser som om alle var store, så de er på den sikre siden.', 'With small panels mixed in, ports and circuits are calculated as if all panels were large, so they are on the safe side.'));

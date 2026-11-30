@@ -6,8 +6,10 @@ GR={
  'Epson EB-L1000 (L17xx/L15xx)':'Epson EB-PU2100/PU2200, EB-PU2010, EB-L1000 (L17xx/L15xx)',
  'Epson EB-PU1000 (0,76")':'Epson EB-PU1000 (PU1007/PU1008, 0,76")',
  'Epson EB-PQ2200 (4K-forbedring)':'Epson EB-PQ2200',
+ 'Epson EB-PQ2000 (PQ2008/PQ2010)':'Epson EB-PQ2200',
  'Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,96" WUXGA':'Panasonic PT-RQ35K/RZ34K/RZ31K/RZ21K (0,96" WUXGA, 16:10)',
  'Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), WQXGA':'Panasonic PT-RQ32K/RQ22K (WQXGA)',
+ 'Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,8" WUXGA':'Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8" WUXGA, 16:10)',
  'Barco G62 (G-linser)':'Barco G62 / G60 / G50 (WUXGA)',
  'Barco G100 (GC-linser)':'Barco G100 (WUXGA 0,96")',
  'Barco F80 (GLD/FLD/FLDX)':'Barco F80 (0,67" WQXGA+)',
@@ -28,6 +30,7 @@ def frem(p):
     m=p['modell']
     if 'PU22' in m or 'PU21' in m: return 'PU2200'
     if 'PQ22' in m: return 'PU2200'   # samme kabinett og samme fremspringstabell i Epsons PQ2220-spec
+    if 'PQ20' in m: return 'PU2010'   # samme 545x164x436-kabinett som PU2010 (utledet)
     if 'PU2010' in m: return 'PU2010'
     if 'PU100' in m: return 'PU1000'
     if 'EB-L1' in m: return 'L17xx'
