@@ -359,17 +359,37 @@ details[open] summary { margin-bottom: 14px; }
     var kap = Math.floor(Math.max(0, +$('kap').value || 650000) * (60 / hz) * (hz > 60 && pr.hoyFaktor ? pr.hoyFaktor : 1) * pr.bit[bit]);
     var pxPanel = p.px * p.py;
     var perPort = Math.floor(kap / pxPanel);
-    var kabling = $('kabling').value;
+    var kabling = $('kabling').value, fraBunn = $('start').value === 'nede';
+    var rund = function (s) { return kabling === 'kol' && s >= r ? Math.floor(s / r) * r : kabling === 'rad' && s >= c ? Math.floor(s / c) * c : s; };
+    perPort = rund(perPort);
     // NovaStar MX: hvert rektangulære lastområde på en port må være minst 128 px bredt for full kapasitet; et smalere
-    // koster (128 − bredde) × høyde. Med smale paneler rammer det porter som får færre hele kolonner enn ceil(128 / px),
-    // og da regnes hvert panel som 128 px bredt.
-    var smal = !!pr.min128 && perPort > 0 && p.px < 128 && kabling !== 'rad' && Math.floor(perPort / r) < Math.ceil(128 / p.px);
-    if (smal) perPort = Math.floor(kap / (128 * p.py));
-    if (kabling === 'kol' && perPort >= r) perPort = Math.floor(perPort / r) * r;
-    if (kabling === 'rad' && perPort >= c) perPort = Math.floor(perPort / c) * c;
+    // koster (128 − bredde) × høyde. Lasten regnes per kjede i kablingsplanen, med panelene som ligger ved siden av
+    // hverandre i samme rad som ett lastområde. Blir en kjede for tung, får hver port færre paneler (binærsøk). Ingen
+    // kjede kan koste mer enn 128 px per panel, så kap / (128 × panelhøyde) går alltid.
+    var last = function (kj) {
+      if (!pr.min128 || p.px >= 128) return kj.length * pxPanel;
+      var rader = {}, sum = kj.length * pxPanel;
+      kj.forEach(function (pn) { (rader[pn[1]] = rader[pn[1]] || []).push(pn[0]); });
+      Object.keys(rader).forEach(function (y) {
+        var k = rader[y].sort(function (a, b) { return a - b; }), lop = 1;
+        for (var i = 1; i <= k.length; i++) {
+          if (i < k.length && k[i] === k[i - 1] + 1) { lop++; continue; }
+          if (lop * p.px < 128) sum += (128 - lop * p.px) * p.py;
+          lop = 1;
+        }
+      });
+      return sum;
+    };
+    var tyngst = function (s) { return s ? kjeder(c, r, s, kabling, fraBunn).reduce(function (m, kj) { return Math.max(m, last(kj)); }, 0) : 0; };
+    var smal = false, maksLast = tyngst(perPort);
+    if (pr.min128 && p.px < 128 && maksLast > kap) {
+      var lo = Math.floor(kap / (128 * p.py)), hi = perPort;   // lo går alltid, hi går ikke
+      while (hi - lo > 1) { var mid = Math.floor((lo + hi) / 2); if (tyngst(rund(mid)) <= kap) lo = mid; else hi = mid; }
+      perPort = rund(lo); smal = true; maksLast = tyngst(perPort);
+    }
     // Porter telles fra selve kablingsplanen: får ikke en hel kolonne (eller rad) plass på én port, deles hver kolonne
     // for seg, og da blir det flere porter enn panelene delt på kapasiteten.
-    var plan = perPort ? kjeder(c, r, perPort, kabling, $('start').value === 'nede') : [];
+    var plan = perPort ? kjeder(c, r, perPort, kabling, fraBunn) : [];
     var porter = perPort ? plan.length : Infinity;
     var backup = $('backup').value;
     var ppp = Math.max(1, +$('ppp').value || 1);
@@ -392,7 +412,9 @@ details[open] summary { margin-bottom: 14px; }
     $('data-note').textContent = T_(pr.note, pr.noteEn);
     // Får ikke ett panel plass på en port, finnes det ikke noe fornuftig antall porter: vis strek i stedet for ∞
     if (!perPort) { porter = '–'; backupPorter = backup === 'ingen' ? 0 : '–'; antProsessorer = '–'; }
-    return { hz: hz, bit: bit, kap: kap, perPort: perPort, smal: smal && !!perPort, porter: porter, backup: backup, backupPorter: backupPorter, prosessorer: antProsessorer };
+    // Last: for NovaStar MX den tyngste kjeden med 128 px-regelen, ellers en full port
+    var lastPst = perPort ? (pr.min128 ? maksLast : perPort * pxPanel) / kap * 100 : 0;
+    return { hz: hz, bit: bit, kap: kap, perPort: perPort, lastPst: lastPst, smal: smal && !!perPort, porter: porter, backup: backup, backupPorter: backupPorter, prosessorer: antProsessorer };
   }
 
   // ---------- Lager og blanding av store og små paneler ----------
@@ -506,7 +528,7 @@ details[open] summary { margin-bottom: 14px; }
       [T_('Kurser à ' + kurs + ' A', kurs + ' A circuits'), kurser],
       [T_('Datamengde', 'Data rate'), nf(W * H * d.hz * d.bit * 3 / 1e9, 2) + ' Gbit/s'],
       [T_('Kapasitet per port', 'Capacity per port'), nf(d.kap, 0) + ' px  (' + d.hz + ' Hz, ' + d.bit + ' bit)'],
-      [T_('Paneler per port', 'Panels per port'), d.perPort + (d.perPort ? '  (' + nf(d.perPort * (d.smal ? 128 : p.px) * p.py / d.kap * 100, 0) + T_(' % last)', ' % load)') : '')],
+      [T_('Paneler per port', 'Panels per port'), d.perPort + (d.perPort ? '  (' + nf(d.lastPst, 0) + T_(' % last)', ' % load)') : '')],
       [T_('Hovedporter', 'Main ports'), d.porter],
       [T_('Backup-porter', 'Backup ports'), d.backupPorter],
       [T_('Prosessorer', 'Processors'), d.prosessorer + (d.backup === 'prosessor' ? T_('  (halvparten backup)', '  (half of them backup)') : '')],
@@ -525,7 +547,7 @@ details[open] summary { margin-bottom: 14px; }
     else if (W > 3840 || H > 2160) adv.push(T_('Oppløsningen er større enn UHD (3840 × 2160). Sjekk at kilden og prosessoren klarer det.', 'The resolution is larger than UHD (3840 × 2160). Check that the source and processor can handle it.'));
     if (W > 1920 && W * H > 1920 * 1200 && W * H <= 3840 * 2160) adv.push(T_('Mer enn Full HD: kilden må sende over 1080p, eller bildet skaleres.', 'More than Full HD: the source must output above 1080p, or the image will be scaled.'));
     if (!d.perPort) adv.push(T_('Ett panel har flere piksler enn én port klarer ved denne frekvensen og bitdybden.', 'One panel has more pixels than a single port can drive at this frame rate and bit depth.'));
-    if (d.smal) adv.push(T_('NovaStar MX: hver port får et lastområde smalere enn 128 px, så panelene er regnet som 128 px brede (NovaStars regel).', 'NovaStar MX: each port gets a load area narrower than 128 px, so the panels are counted as 128 px wide (NovaStar\'s rule).'));
+    if (d.smal) adv.push(T_('NovaStar MX: lastområder smalere enn 128 px koster kapasitet (NovaStars regel), så hver port får færre paneler.', 'NovaStar MX: load areas narrower than 128 px cost capacity (NovaStar\'s rule), so each port takes fewer panels.'));
     if (mangler.length) adv.push(T_('Du har ikke nok paneler: mangler ', 'Not enough panels: short of ') + mangler.join(og) + ' cm.');
     if (kuttet) adv.push(T_('Veggen er begrenset til 200 paneler i hver retning.', 'The wall is limited to 200 panels in each direction.') + (modus === 'antall' ? '' : T_(' Sjekk at målene er skrevet i meter.', ' Check that the sizes are entered in metres.')));
     if (blandet) adv.push(T_('Med små paneler blandet inn regnes porter og kurser som om alle var store, så de er på den sikre siden.', 'With small panels mixed in, ports and circuits are calculated as if all panels were large, so they are on the safe side.'));
