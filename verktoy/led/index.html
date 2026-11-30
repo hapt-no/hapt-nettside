@@ -384,8 +384,18 @@ details[open] summary { margin-bottom: 14px; }
     var smal = false, maksLast = tyngst(perPort);
     if (pr.min128 && p.px < 128 && maksLast > kap) {
       var lo = Math.floor(kap / (128 * p.py)), hi = perPort;   // lo går alltid, hi går ikke
-      while (hi - lo > 1) { var mid = Math.floor((lo + hi) / 2); if (tyngst(rund(mid)) <= kap) lo = mid; else hi = mid; }
-      perPort = rund(lo); smal = true; maksLast = tyngst(perPort);
+      if (kabling === 'fri') {
+        // Fritt: planen avhenger bare av antall kjeder, og lasten øker ikke jevnt med kjedelengden (kjeder som går opp i
+        // hele kolonner kan være lettere enn litt kortere). Prøv derfor hver kjedelengde som gir en ny plan, lengst først.
+        var N = c * r, s = Math.ceil(N / Math.ceil(N / hi));
+        while (s > lo && tyngst(s) > kap) s = Math.ceil(N / Math.ceil(N / (s - 1)));
+        perPort = s;
+      } else {
+        // Hele kolonner/rader: lasten øker med kjedelengden, så binærsøk holder
+        while (hi - lo > 1) { var mid = Math.floor((lo + hi) / 2); if (tyngst(rund(mid)) <= kap) lo = mid; else hi = mid; }
+        perPort = rund(lo);
+      }
+      smal = true; maksLast = tyngst(perPort);
     }
     // Porter telles fra selve kablingsplanen: får ikke en hel kolonne (eller rad) plass på én port, deles hver kolonne
     // for seg, og da blir det flere porter enn panelene delt på kapasiteten.
@@ -412,8 +422,9 @@ details[open] summary { margin-bottom: 14px; }
     $('data-note').textContent = T_(pr.note, pr.noteEn);
     // Får ikke ett panel plass på en port, finnes det ikke noe fornuftig antall porter: vis strek i stedet for ∞
     if (!perPort) { porter = '–'; backupPorter = backup === 'ingen' ? 0 : '–'; antProsessorer = '–'; }
-    // Last: for NovaStar MX den tyngste kjeden med 128 px-regelen, ellers en full port
-    var lastPst = perPort ? (pr.min128 ? maksLast : perPort * pxPanel) / kap * 100 : 0;
+    // Last for en full port. Har 128 px-regelen gitt færre paneler, vises den lengste og den tyngste kjeden i planen i stedet.
+    if (smal && plan.length) perPort = plan.reduce(function (m, kj) { return Math.max(m, kj.length); }, 0);
+    var lastPst = perPort ? (smal ? maksLast : perPort * pxPanel) / kap * 100 : 0;
     return { hz: hz, bit: bit, kap: kap, perPort: perPort, lastPst: lastPst, smal: smal && !!perPort, porter: porter, backup: backup, backupPorter: backupPorter, prosessorer: antProsessorer };
   }
 

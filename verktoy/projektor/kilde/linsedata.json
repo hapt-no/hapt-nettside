@@ -7052,7 +7052,7 @@
    ],
    "merknad": "Utgått hos Barco, men står i linselista for UDX-W32 og HDX ('1.2:1'). Kun WUXGA-modeller; 4K-UDX-spec lister den ikke. Barcos HDX-manual skriver delenummer R9840776; Barcos supportside og forhandlere skriver R9840775.",
    "linseforskyvning": {
-    "merknad": "Ikke publisert for UDX/HDX (Barco oppgir HDX-forskyvning bare for zoomlinser, maks ±40 % H). Barcos linse-spec (2016) gjelder SLM: G5/G8 ±64 % H, +100/−20 % V; R6/R8 ±59 % H, +84/−20 % V. Audio General: ±52 % H, −10/+110 % V (over prosjektorens ±40 % H). Audio General-tallene delt på 2 som de andre Barco-tallene: ca. ±26 % H, −5/+55 % V (prosjektoren ±20 % H)."
+    "merknad": "Ikke publisert for UDX/HDX (Barco oppgir HDX-forskyvning bare for zoomlinser, maks ±40 % H). Barcos linse-spec (2016) gjelder SLM: G5/G8 ±64 % H, +100/−20 % V; R6/R8 ±59 % H, +84/−20 % V. Audio General: ±52 % H, −10/+110 % V (over ±40 % H for UDX-W32/HDX). Audio General-tallene delt på 2 som de andre Barco-tallene: ca. ±26 % H, −5/+55 % V."
    }
   },
   {
