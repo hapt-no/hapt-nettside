@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Generelle vilkår for oppdrag og utleie – HAPT AS</title>
 <meta name="description" content="Generelle vilkår for oppdrag og utleie fra HAPT AS: pris, avbestilling, ansvar, betaling, sikkerhet og tørrleie av utstyr.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0c0d0f">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -16,16 +16,16 @@
 @font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/barlow-latin-400-normal.woff2) format('woff2');}
 @font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/barlow-latin-500-normal.woff2) format('woff2');}
 
-/* Vilkårssiden: lys, smal tekstspalte som er lett å lese og skrive ut. */
+/* Vilkårssiden: mørk som forsiden på skjerm, hvit ved utskrift. Smal tekstspalte. */
 :root {
-  --bg: #ffffff;
-  --fg: #0c0d0f;
-  --soft: #3a3d42;
-  --muted: #6b7078;
-  --line: #e2e4e6;
+  --bg: #0c0d0f;
+  --fg: #ecedee;
+  --soft: #b4b8bd;
+  --muted: #7d828a;
+  --line: #1f2226;
   --accent: #1a8fd1;
   --font: "Barlow", "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -41,6 +41,7 @@ a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 
 header.site { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-block: 32px 8px; }
 header.site img { height: 24px; width: auto; display: block; }
+.logo-print { display: none !important; }
 header.site .back { color: var(--muted); font-size: 15px; }
 
 main { padding-block: 40px 64px; }
@@ -68,6 +69,9 @@ footer.site a:hover { color: var(--accent); }
 
 @media print {
   @page { margin: 18mm 16mm; }
+  :root { --bg: #ffffff; --fg: #0c0d0f; --soft: #3a3d42; --muted: #6b7078; --line: #d5d8db; color-scheme: light; }
+  .logo-screen { display: none !important; }
+  .logo-print { display: block !important; }
   body { font-size: 10.5pt; line-height: 1.5; padding: 0; }
   .wrap { max-width: none; }
   header.site { padding-block: 0 4mm; }
@@ -85,7 +89,7 @@ footer.site a:hover { color: var(--accent); }
 <body>
 <div class="wrap">
   <header class="site">
-    <a href="/" aria-label="HAPT AS – til forsiden"><img src="hapt-ordmerke-svart.svg" alt="HAPT" width="67" height="24"></a>
+    <a href="/" aria-label="HAPT AS – til forsiden"><img class="logo-screen" src="hapt-ordmerke-hvit.svg" alt="HAPT" width="67" height="24"><img class="logo-print" src="hapt-ordmerke-svart.svg" alt="HAPT" width="67" height="24"></a>
     <a class="back" href="/">← hapt.no</a>
   </header>
 
