@@ -111,7 +111,7 @@
 
   // Nærmeste side på 5 cm-rutenettet. Ved lik avstand: den lengste.
   // Går målet nøyaktig opp med ett 106-element og ikke flere elementer enn den, brukes målet slik det er (f.eks. 426 = 105 + 110 + 106 + 105).
-  function nermesteSide(L, deler, ben) {
+  function nermesteSide(L, deler, ben, utenEkstra) {
     if (ben == null) ben = HJORNE;
     L = Math.round(L);
     var rute = null;
@@ -119,7 +119,7 @@
       if (paaRutenett(L - d, deler, ben)) rute = paaRutenett(L + d, deler, ben) ? L + d : L - d;
       else if (paaRutenett(L + d, deler, ben)) rute = L + d;
     }
-    if (rute !== L && byggbar(L, deler, ben)) {
+    if (!utenEkstra && rute !== L && byggbar(L, deler, ben)) {
       var f = fyll(L - 2 * ben, deler);
       var ekstra = f.filter(function (x) { return x % 5; }).length;
       if (ekstra <= 1 && (rute === null || f.length <= fyll(rute - 2 * ben, deler).length)) return L;
@@ -183,15 +183,31 @@
     var r = tilRamme(p);
     var naerStd = nermesteStandard(r, p);
     // Nærmeste ramme av kjente elementer, for hvert hjørnesett. Nærmest vinner; ved lik avstand færrest elementer, så 210 × 210.
-    var kand = hjorneKandidater(r, p), nb = null, nh = null, bestAvst = Infinity, bestAnt = Infinity;
-    kand.forEach(function (c) {
-      var b = nermesteSide(r[0], s.deler, c.b), h = nermesteSide(r[1], s.deler, c.h);
-      if (!b || !h) return;
-      var avst = Math.abs(b - r[0]) + Math.abs(h - r[1]), ant = fyll(b - 2 * c.b, s.deler).length + fyll(h - 2 * c.h, s.deler).length;
-      if (avst < bestAvst - 1e-9 || (Math.abs(avst - bestAvst) < 1e-9 && ant < bestAnt)) { nb = b; nh = h; bestAvst = avst; bestAnt = ant; }
-    });
-    // Standardstørrelsen brukes bare når den ligger minst like nær som nærmeste størrelse av kjente elementer
-    if (naerStd && nb && nh && Math.abs(naerStd[0] - r[0]) + Math.abs(naerStd[1] - r[1]) > bestAvst) naerStd = null;
+    var kand = hjorneKandidater(r, p);
+    var velg = function (utenEkstra) {
+      var v = { b: null, h: null, avst: Infinity, ant: Infinity };
+      kand.forEach(function (c) {
+        var b = nermesteSide(r[0], s.deler, c.b, utenEkstra), h = nermesteSide(r[1], s.deler, c.h, utenEkstra);
+        if (!b || !h) return;
+        var avst = Math.abs(b - r[0]) + Math.abs(h - r[1]), ant = fyll(b - 2 * c.b, s.deler).length + fyll(h - 2 * c.h, s.deler).length;
+        if (avst < v.avst - 1e-9 || (Math.abs(avst - v.avst) < 1e-9 && ant < v.ant)) v = { b: b, h: h, avst: avst, ant: ant };
+      });
+      return v;
+    };
+    // Færrest elementer rammen kan bygges med (samme valg som hjørnesettløkka under)
+    var minstAnt = function (v) {
+      var m = Infinity;
+      kand.forEach(function (c) { var fb = fyll(v.b - 2 * c.b, s.deler), fh = fyll(v.h - 2 * c.h, s.deler); if (fb && fh) m = Math.min(m, fb.length + fh.length); });
+      return m;
+    };
+    // 106-elementet brukes bare når rammen ikke trenger flere elementer enn nærmeste ramme på 5 cm-rutenettet
+    var rute = velg(true), med = velg(false);
+    var valgt = med.b && med.h && (!rute.b || !rute.h || minstAnt(med) <= minstAnt(rute)) ? med : rute;
+    var nb = valgt.b, nh = valgt.h, bestAvst = valgt.avst;
+    // Standardstørrelsen brukes bare når den ligger minst like nær som nærmeste størrelse av kjente elementer.
+    // 106-elementet fortrenger ikke en standardstørrelse: da sammenlignes den med nærmeste ramme på 5 cm-rutenettet.
+    var stdGrense = rute.b && rute.h ? rute.avst : bestAvst;
+    if (naerStd && nb && nh && Math.abs(naerStd[0] - r[0]) + Math.abs(naerStd[1] - r[1]) > stdGrense) naerStd = null;
     if (naerStd) { ob = naerStd[0]; oh = naerStd[1]; }
     else { ob = nb; oh = nh; }
     if (!ob || !oh) { res.feil = t('Klarer ikke å bygge den størrelsen.', 'Cannot build that size.'); return res; }

@@ -2312,11 +2312,12 @@
    "status": "bekreftet",
    "kilder": [
     "BA_UDMW22",
+    "BA_UDMW22_MAN",
     "BA_UDMW22_SPEC",
     "BA_UDX_MAN_SHIFT",
     "BA_G100_MAN_SHIFT"
    ],
-   "merknad": "Produktsiden og brukermanualen (R5911443) oppgir opp 160 % / ned 150 % V og ±50 % H; spec-arket (sist oppdatert 27.11.2025) og produktarket fra 2020 oppgir -100/+130 % V og ±40 % H. De nyeste tallene er brukt, som for UDM-4K22."
+   "merknad": "Produktsiden og nåværende brukermanual (R5911443) oppgir opp 160 % / ned 150 % V og ±50 % H; spec-arket (sist oppdatert 27.11.2025) og produktarket fra 2020 oppgir -100/+130 % V og ±40 % H. De nyeste tallene er brukt, som for UDM-4K22."
   },
   {
    "merke": "Panasonic",
@@ -7532,7 +7533,10 @@
       "BA_UDXW32",
       "CN_R9862000"
      ],
-     "merknad": "'0.73' er SXGA+-navnet; Barco oppgir 0,67:1 på WUXGA ('TLD+ lens (0.67:1 WUXGA) (0.73:1 SXGA+)'). Kun kastforhold publisert; b ukjent."
+     "merknad": "'0.73' er SXGA+-navnet; Barco oppgir 0,67:1 på WUXGA ('TLD+ lens (0.67:1 WUXGA) (0.73:1 SXGA+)'). Kun kastforhold publisert; b ukjent.",
+     "ikke_for_familie": [
+      "Barco QDX (TLD+)"
+     ]
     }
    ],
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
@@ -7578,7 +7582,10 @@
       "BA_TLD114_SPEC",
       "RX_R9840775"
      ],
-     "merknad": "'1.2' er SXGA+-navnet (1,23:1); Barco oppgir 1,14:1 på WUXGA ('TLD+ lens (1.14:1 WUXGA) (1.23:1 SXGA+)'). Kun kastforhold publisert; b ukjent."
+     "merknad": "'1.2' er SXGA+-navnet (1,23:1); Barco oppgir 1,14:1 på WUXGA ('TLD+ lens (1.14:1 WUXGA) (1.23:1 SXGA+)'). Kun kastforhold publisert; b ukjent.",
+     "ikke_for_familie": [
+      "Barco QDX (TLD+)"
+     ]
     }
    ],
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
@@ -8744,6 +8751,10 @@
   {
    "id": "BA_UDMW22",
    "url": "https://www.barco.com/en/product/udm-w22"
+  },
+  {
+   "id": "BA_UDMW22_MAN",
+   "url": "https://www.barco.com/manuals/R5911443/js44o2adwy2a.html"
   },
   {
    "id": "BA_UDMW22_SPEC",

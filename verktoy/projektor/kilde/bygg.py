@@ -14,6 +14,7 @@ GR={
  'Barco G62 (G-linser)':'Barco G62 / G60 / G50 (WUXGA)',
  'Barco G100 (GC-linser)':'Barco G100 (WUXGA 0,96")',
  'Barco F80 (GLD/FLD/FLDX)':'Barco F80 (0,67" WQXGA+)',
+ 'Barco QDX (TLD+)':'Barco UDX-W / HDX (WUXGA 0,96")',   # egen gruppe: de faste TLD+-linsene passer ikke på QDX
 }
 alle=set(c['projektorfamilie'] for l in d['linser'] for c in l['kompatibilitet'])
 # Projektorfamilier som deler formler med en gruppe, men der enkelte linser ikke passer (kompatibilitet[].ikke_for_familie,
