@@ -121,7 +121,7 @@
       <div class="card">
         <h2 data-en="Write speed">Skrivehastighet</h2>
         <table class="res" id="o-medier"></table>
-        <p class="note" data-en="Minimum sustained write speed, typical figures. Always check that the recorder supports the card; many require specific models.">Minste vedvarende skrivehastighet, typiske tall. Sjekk alltid at opptakeren godkjenner kortet; mange krever bestemte modeller.</p>
+        <p class="note" data-en="Minimum sustained write speed: for cards the class printed on the card (V30/V60/V90, VPG), for disks typical figures. Always check that the recorder supports the card; many require specific models.">Minste vedvarende skrivehastighet: for kort klassen som står på kortet (V30/V60/V90, VPG), for disker typiske tall. Sjekk alltid at opptakeren godkjenner kortet; mange krever bestemte modeller.</p>
       </div>
       <div class="btns" style="margin-top:16px"><button class="btn ghost" type="button" id="o-kopier">Kopier oppsummering</button></div>
     </div>
@@ -199,16 +199,21 @@
   });
 
   // Mbit/s ved 1920 × 1080 og 29,97 bilder/s. Apple ProRes White Paper og Avid DNxHR-tabell; skaleres med piksler og bildetakt.
+  // Unntak: ProRes 1280 × 720 er halvparten av 1080-raten (Apples tabell), ikke 0,444, og ProRes 2048 × 1080 har sin
+  // egen rad i Apples tabell (30p: 52/116/168/251/377/566 Mbit/s), ca. 8/7 av 1080-raten, ikke 1,067.
+  var PR_2K = { 'pr-proxy': 52, 'pr-lt': 116, 'pr-422': 168, 'pr-hq': 251, 'pr-4444': 377, 'pr-xq': 566 };
   var KODEK = {
     'pr-proxy': ['ProRes 422 Proxy', 45], 'pr-lt': ['ProRes 422 LT', 102], 'pr-422': ['ProRes 422', 147],
     'pr-hq': ['ProRes 422 HQ', 220], 'pr-4444': ['ProRes 4444', 330], 'pr-xq': ['ProRes 4444 XQ', 500],
     'dn-lb': ['DNxHR LB', 45], 'dn-sq': ['DNxHR SQ', 145], 'dn-hq': ['DNxHR HQ', 220], 'dn-hqx': ['DNxHR HQX', 220], 'dn-444': ['DNxHR 444', 440]
   };
   var MEDIER = [
-    ['SD UHS-I V30', 30], ['SD V60', 60], ['SD V90', 90], ['CFast 2.0', 350], ['CFexpress type B', 800],
+    // Kort: klassen som er garantert minste vedvarende skrivehastighet (SD V-klasse, CFA VPG). Disker: typiske tall.
+    ['SD UHS-I V30', 30], ['SD V60', 60], ['SD V90', 90], ['CFast 2.0 (VPG-130)', 130],
+    ['CFexpress A/B (VPG200)', 200], ['CFexpress A/B (VPG400)', 400], ['CFexpress type B (VPG800)', 800],
     ['SSD SATA (2,5")', 400], ['NVMe SSD', 1500], ['Harddisk 7200 rpm', 120]
   ];
-  var MEDIER_EN = { 'SSD SATA (2,5")': 'SSD SATA (2.5")', 'Harddisk 7200 rpm': 'Hard disk 7200 rpm' };
+  var MEDIER_EN = { 'CFexpress type B (VPG800)': 'CFexpress Type B (VPG800)', 'SSD SATA (2,5")': 'SSD SATA (2.5")', 'Harddisk 7200 rpm': 'Hard disk 7200 rpm' };
 
   function opptak() {
     var f = $('o-format').value, W, H;
@@ -217,8 +222,13 @@
     var fps = +$('o-fps').value, k = $('o-kodek').value;
     $('o-bitrate-felt').hidden = k !== 'egen';
     var video, navn;
-    if (KODEK[k]) { navn = KODEK[k][0]; video = KODEK[k][1] * (W * H) / (1920 * 1080) * fps / 29.97; }
-    else if (k === 'ukomp10') { navn = T('Ukomprimert 10 bit 4:2:2', 'Uncompressed 10-bit 4:2:2'); video = W * H * 20 * fps / 1e6; }
+    if (KODEK[k]) {
+      navn = KODEK[k][0];
+      var pr = k.indexOf('pr-') === 0;
+      video = (pr && W === 2048 && H === 1080 ? PR_2K[k] : KODEK[k][1] * ((pr && W === 1280 && H === 720) ? 0.5 : (W * H) / (1920 * 1080))) * fps / 29.97;
+    }
+    // v210 (slik QuickTime og Blackmagic lagrer 10 bit 4:2:2): 6 piksler i 16 byte, hver linje fylt opp til hele 128 byte (Apple TN2162, DeckLink SDK)
+    else if (k === 'ukomp10') { navn = T('Ukomprimert 10 bit 4:2:2', 'Uncompressed 10-bit 4:2:2'); video = Math.ceil(W / 48) * 1024 * H * fps / 1e6; }
     else if (k === 'ukomp8') { navn = T('Ukomprimert 8 bit 4:2:2', 'Uncompressed 8-bit 4:2:2'); video = W * H * 16 * fps / 1e6; }
     else { navn = T('Egen bitrate', 'Custom bitrate'); video = Math.max(0.1, +$('o-bitrate').value || 0); }
     var kan = Math.max(0, +$('o-kanaler').value || 0), lyd = kan * 48000 * (+$('o-bit').value) / 1e6;
