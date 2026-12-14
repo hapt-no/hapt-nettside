@@ -121,7 +121,7 @@
       <div class="card">
         <h2 data-en="Write speed">Skrivehastighet</h2>
         <table class="res" id="o-medier"></table>
-        <p class="note" data-en="Minimum sustained write speed, typical figures. Always check that the recorder supports the card; many require specific models.">Minste vedvarende skrivehastighet, typiske tall. Sjekk alltid at opptakeren godkjenner kortet; mange krever bestemte modeller.</p>
+        <p class="note" data-en="Minimum sustained write speed: for cards the class printed on the card (V30/V60/V90, VPG), for disks typical figures. Always check that the recorder supports the card; many require specific models.">Minste vedvarende skrivehastighet: for kort klassen som står på kortet (V30/V60/V90, VPG), for disker typiske tall. Sjekk alltid at opptakeren godkjenner kortet; mange krever bestemte modeller.</p>
       </div>
       <div class="btns" style="margin-top:16px"><button class="btn ghost" type="button" id="o-kopier">Kopier oppsummering</button></div>
     </div>
@@ -208,10 +208,12 @@
     'dn-lb': ['DNxHR LB', 45], 'dn-sq': ['DNxHR SQ', 145], 'dn-hq': ['DNxHR HQ', 220], 'dn-hqx': ['DNxHR HQX', 220], 'dn-444': ['DNxHR 444', 440]
   };
   var MEDIER = [
-    ['SD UHS-I V30', 30], ['SD V60', 60], ['SD V90', 90], ['CFast 2.0', 350], ['CFexpress type B', 800],
+    // Kort: klassen som er garantert minste vedvarende skrivehastighet (SD V-klasse, CFA VPG). Disker: typiske tall.
+    ['SD UHS-I V30', 30], ['SD V60', 60], ['SD V90', 90], ['CFast 2.0 (VPG-130)', 130],
+    ['CFexpress A/B (VPG200)', 200], ['CFexpress A/B (VPG400)', 400], ['CFexpress type B (VPG800)', 800],
     ['SSD SATA (2,5")', 400], ['NVMe SSD', 1500], ['Harddisk 7200 rpm', 120]
   ];
-  var MEDIER_EN = { 'SSD SATA (2,5")': 'SSD SATA (2.5")', 'Harddisk 7200 rpm': 'Hard disk 7200 rpm' };
+  var MEDIER_EN = { 'CFexpress type B (VPG800)': 'CFexpress Type B (VPG800)', 'SSD SATA (2,5")': 'SSD SATA (2.5")', 'Harddisk 7200 rpm': 'Hard disk 7200 rpm' };
 
   function opptak() {
     var f = $('o-format').value, W, H;

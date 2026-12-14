@@ -60,8 +60,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ca. ±10 % (Epson Europas PU2220B-datablad; Epson US ELPLU03S: ±24 % V / ±10 % H). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -70,8 +71,11 @@
        "ELPLX02W",
        "ELPLX02WS"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "Kun figur i spec-arket, ingen tall. Fra lens-center-til-bunn-tabellen: bunnkant +0,27x til -0,07x cm (x = tommer)."
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -79,7 +83,10 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2220"
+    "EP_PU2220",
+    "EP_PU2220_EU",
+    "EP_ELPLX02_US",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 586x185x492 mm. Serie B (SDI)."
   },
@@ -128,8 +135,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ca. ±10 % (Epson Europas PU2220B-datablad; Epson US ELPLU03S: ±24 % V / ±10 % H). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -138,8 +146,11 @@
        "ELPLX02W",
        "ELPLX02WS"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "Kun figur i spec-arket, ingen tall. Fra lens-center-til-bunn-tabellen: bunnkant +0,27x til -0,07x cm (x = tommer)."
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -147,7 +158,10 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2220"
+    "EP_PU2220",
+    "EP_PU2220_EU",
+    "EP_ELPLX02_US",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 586x185x492 mm. Serie W."
   },
@@ -196,8 +210,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ca. ±10 % (Epson Europas PU2220B-datablad; Epson US ELPLU03S: ±24 % V / ±10 % H). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -206,8 +221,11 @@
        "ELPLX02W",
        "ELPLX02WS"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "Kun figur i spec-arket, ingen tall. Fra lens-center-til-bunn-tabellen: bunnkant +0,27x til -0,07x cm (x = tommer)."
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -215,7 +233,10 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2220"
+    "EP_PU2220",
+    "EP_PU2220_EU",
+    "EP_ELPLX02_US",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 586x185x492 mm. Serie B (SDI)."
   },
@@ -264,8 +285,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ca. ±10 % (Epson Europas PU2220B-datablad; Epson US ELPLU03S: ±24 % V / ±10 % H). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -274,8 +296,11 @@
        "ELPLX02W",
        "ELPLX02WS"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "Kun figur i spec-arket, ingen tall. Fra lens-center-til-bunn-tabellen: bunnkant +0,27x til -0,07x cm (x = tommer)."
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -283,7 +308,10 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2220"
+    "EP_PU2220",
+    "EP_PU2220_EU",
+    "EP_ELPLX02_US",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 586x185x492 mm. Serie W."
   },
@@ -332,8 +360,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ca. ±10 % (Epson Europas PU2220B-datablad; Epson US ELPLU03S: ±24 % V / ±10 % H). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -342,8 +371,11 @@
        "ELPLX02W",
        "ELPLX02WS"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "Kun figur i spec-arket, ingen tall. Fra lens-center-til-bunn-tabellen: bunnkant +0,27x til -0,07x cm (x = tommer)."
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -351,7 +383,10 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2220"
+    "EP_PU2220",
+    "EP_PU2220_EU",
+    "EP_ELPLX02_US",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 586x185x492 mm. Serie B (SDI)."
   },
@@ -400,8 +435,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ca. ±10 % (Epson Europas PU2220B-datablad; Epson US ELPLU03S: ±24 % V / ±10 % H). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -410,8 +446,11 @@
        "ELPLX02W",
        "ELPLX02WS"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "Kun figur i spec-arket, ingen tall. Fra lens-center-til-bunn-tabellen: bunnkant +0,27x til -0,07x cm (x = tommer)."
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -419,7 +458,10 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2220"
+    "EP_PU2220",
+    "EP_PU2220_EU",
+    "EP_ELPLX02_US",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 586x185x492 mm. Serie W."
   },
@@ -452,9 +494,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 24,
-      "horisontal_pct": 18,
+      "horisontal_pct": 10,
       "vertikal_ved_maks_horisontal_pct": 0,
-      "merknad": "Vertikalt fra Epsons formel for bunnkant (spec s. 28): 0,35x–1,00x cm under linsesenteret (x = tommer) = ±24 %. Sideveis og vertikalt ved maks sideveis antatt lik PU2200."
+      "merknad": "Vertikalt fra Epsons formel for bunnkant (spec s. 28): 0,35x–1,00x cm under linsesenteret (x = tommer) = ±24 %. Sideveis ca. ±10 % (Epson Europas PU2010B-datablad, Epson US ELPLU03S). Vertikalt ved maks sideveis antatt lik PU2200 (0 %). ELPLM08 antatt lik gruppen."
      },
      {
       "linser": [
@@ -478,7 +520,7 @@
       "merknad": "Linseforskyvning ikke støttet"
      }
     ],
-    "merknad": "Vertikalt per linse fra Epsons formler for linsesenter til bunnkant (spec s. 28, engelsk Rev.06 og japansk rev07): ELPLU03/U03S/W05/M08 ±24 %, standardlinsene ±60 %, ELPLX02-familien 45–70 % over linseaksen (godkjenningstegningene fra 2021 sier ca. 25 % opp / 5 % ned fra grunnstillingen, altså 45–75 %; det laveste tallet er brukt). ELPLR04 har ikke linseforskyvning. Sideveis og vertikalt ved maks sideveis er antatt lik PU2200 for ELPLU03/U03S/W05/M08; standardlinsene har ennå ingen grense for vertikalt ved maks sideveis (PU2200: 32 %), ikke bekreftet."
+    "merknad": "Vertikalt per linse fra Epsons formler for linsesenter til bunnkant (spec s. 28, engelsk Rev.06 og japansk rev07): ELPLU03/U03S/W05/M08 ±24 %, standardlinsene ±60 %, ELPLX02-familien 45–70 % over linseaksen (godkjenningstegningene fra 2021 sier ca. 25 % opp / 5 % ned fra grunnstillingen, altså 45–75 %; det laveste tallet er brukt). ELPLR04 har ikke linseforskyvning. Sideveis fra Epson Europas PU2010B-datablad (±18 % standardlinsene, ±10 % ELPLU03S/W05, ±15 % ELPLX02S). Vertikalt ved maks sideveis er antatt lik PU2200 for ELPLU03/U03S/W05/M08; standardlinsene har ennå ingen grense for vertikalt ved maks sideveis (PU2200: 32 %), ikke bekreftet."
    },
    "vekt_kg": 16.8,
    "vekt_merknad": "uten linse",
@@ -487,7 +529,9 @@
     "EP_PU2010",
     "EP_PU2010_JA",
     "EP_PU2010B_GODKJ",
-    "EP_L17XX_EN"
+    "EP_L17XX_EN",
+    "EP_PU2010_EU",
+    "EP_ELPLU03S_US"
    ],
    "merknad": null
   },
@@ -857,8 +901,9 @@
    "linseforskyvning": {
     "definisjon": "% av bildehoyde (V)",
     "generelt": {
-     "vertikal_pct": 58,
-     "horisontal_pct": 16
+     "vertikal_pct": 64,
+     "horisontal_pct": 16,
+     "merknad": "±64 % V / ±16 % H fra fastvare 1.60 (eldre fastvare ±58 % V)."
     },
     "per_linse": [
      {
@@ -872,9 +917,10 @@
        "ELPLM11",
        "ELPLL08"
       ],
-      "vertikal_maks_pct": 58,
+      "vertikal_maks_pct": 64,
       "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 33
+      "vertikal_ved_maks_horisontal_pct": 33,
+      "merknad": "±64 % V fra fastvare 1.60 (Epsons oppdateringsinfo, japansk spec Rev.04, Epson Europa); eldre fastvare ±58 %."
      },
      {
       "linser": [
@@ -883,24 +929,34 @@
        "ELPLW05",
        "ELPLM08"
       ],
-      "vertikal_maks_pct": 18,
-      "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "vertikal_maks_pct": 25,
+      "horisontal_pct": 6,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "±25 % V fra fastvare 1.60 (eldre: ±18 %). Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
        "ELPLX02-familien"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "kun figur"
+      "vertikal_maks_pct": 75,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–75 % av bildehøyden over linseaksen fra fastvare 1.60 (Epson: bunnkant +0,31x / −0,06x cm fra linsesenteret, x = tommer 16:9; eldre fastvare 45–68 %). Sideveis ±10 % (Epson US); Epson Europa oppgir ±13 %. Ved maks sideveis antatt ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
-   "vekt_kg": null,
-   "vekt_merknad": "Spec-arket oppgir ca. 29,2 kg og 28,8 kg uten linse, men koblingen til modell var ikke entydig",
+   "vekt_kg": 29.6,
+   "vekt_merknad": "uten linse (Epson US 29,6 kg; Epson EU/AU/JP/SG 29,2 kg, høyeste brukt)",
    "status": "bekreftet",
    "kilder": [
-    "EP_PQ2220"
+    "EP_PQ2220",
+    "EP_PQ2220_JA",
+    "EP_PQ2220_FW",
+    "EP_PQ2220_EU",
+    "EP_PQ22XX_US_DIM",
+    "EP_ELPLU03S_US",
+    "EP_ELPLX02_US"
    ],
    "merknad": "Formler oppgitt for 16:9. ELPLX02 kun for PQ2220B/2216B/2216W i følge kompatibilitetstabellen (usikker tolkning)."
   },
@@ -921,8 +977,9 @@
    "linseforskyvning": {
     "definisjon": "% av bildehoyde (V)",
     "generelt": {
-     "vertikal_pct": 58,
-     "horisontal_pct": 16
+     "vertikal_pct": 64,
+     "horisontal_pct": 16,
+     "merknad": "±64 % V / ±16 % H fra fastvare 1.60 (eldre fastvare ±58 % V)."
     },
     "per_linse": [
      {
@@ -936,9 +993,10 @@
        "ELPLM11",
        "ELPLL08"
       ],
-      "vertikal_maks_pct": 58,
+      "vertikal_maks_pct": 64,
       "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 33
+      "vertikal_ved_maks_horisontal_pct": 33,
+      "merknad": "±64 % V fra fastvare 1.60 (Epsons oppdateringsinfo, japansk spec Rev.04, Epson Europa); eldre fastvare ±58 %."
      },
      {
       "linser": [
@@ -947,24 +1005,34 @@
        "ELPLW05",
        "ELPLM08"
       ],
-      "vertikal_maks_pct": 18,
-      "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "vertikal_maks_pct": 25,
+      "horisontal_pct": 6,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "±25 % V fra fastvare 1.60 (eldre: ±18 %). Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
        "ELPLX02-familien"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "kun figur"
+      "vertikal_maks_pct": 75,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–75 % av bildehøyden over linseaksen fra fastvare 1.60 (Epson: bunnkant +0,31x / −0,06x cm fra linsesenteret, x = tommer 16:9; eldre fastvare 45–68 %). Sideveis ±10 % (Epson US); Epson Europa oppgir ±13 %. Ved maks sideveis antatt ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
-   "vekt_kg": null,
-   "vekt_merknad": "Spec-arket oppgir ca. 29,2 kg og 28,8 kg uten linse, men koblingen til modell var ikke entydig",
+   "vekt_kg": 29.6,
+   "vekt_merknad": "uten linse (Epson US 29,6 kg; Epson EU/AU/JP/SG 29,2 kg, høyeste brukt)",
    "status": "bekreftet",
    "kilder": [
-    "EP_PQ2220"
+    "EP_PQ2220",
+    "EP_PQ2220_JA",
+    "EP_PQ2220_FW",
+    "EP_PQ2216_EU",
+    "EP_PQ22XX_US_DIM",
+    "EP_ELPLU03S_US",
+    "EP_ELPLX02_US"
    ],
    "merknad": "Formler oppgitt for 16:9. ELPLX02 kun for PQ2220B/2216B/2216W i følge kompatibilitetstabellen (usikker tolkning)."
   },
@@ -985,8 +1053,9 @@
    "linseforskyvning": {
     "definisjon": "% av bildehoyde (V)",
     "generelt": {
-     "vertikal_pct": 58,
-     "horisontal_pct": 16
+     "vertikal_pct": 64,
+     "horisontal_pct": 16,
+     "merknad": "±64 % V / ±16 % H fra fastvare 1.60 (eldre fastvare ±58 % V)."
     },
     "per_linse": [
      {
@@ -1000,9 +1069,10 @@
        "ELPLM11",
        "ELPLL08"
       ],
-      "vertikal_maks_pct": 58,
+      "vertikal_maks_pct": 64,
       "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 33
+      "vertikal_ved_maks_horisontal_pct": 33,
+      "merknad": "±64 % V fra fastvare 1.60 (Epsons oppdateringsinfo, japansk spec Rev.04, Epson Europa); eldre fastvare ±58 %."
      },
      {
       "linser": [
@@ -1011,24 +1081,34 @@
        "ELPLW05",
        "ELPLM08"
       ],
-      "vertikal_maks_pct": 18,
-      "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "vertikal_maks_pct": 25,
+      "horisontal_pct": 6,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "±25 % V fra fastvare 1.60 (eldre: ±18 %). Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
        "ELPLX02-familien"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "kun figur"
+      "vertikal_maks_pct": 75,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–75 % av bildehøyden over linseaksen fra fastvare 1.60 (Epson: bunnkant +0,31x / −0,06x cm fra linsesenteret, x = tommer 16:9; eldre fastvare 45–68 %). Sideveis ±10 % (Epson US); Epson Europa oppgir ±13 %. Ved maks sideveis antatt ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
-   "vekt_kg": null,
-   "vekt_merknad": "Spec-arket oppgir ca. 29,2 kg og 28,8 kg uten linse, men koblingen til modell var ikke entydig",
+   "vekt_kg": 29.2,
+   "vekt_merknad": "uten linse (Epson US 29,2 kg; Epson EU/SG 28,8 kg, høyeste brukt)",
    "status": "bekreftet",
    "kilder": [
-    "EP_PQ2220"
+    "EP_PQ2220",
+    "EP_PQ2220_JA",
+    "EP_PQ2220_FW",
+    "EP_PQ2213_EU",
+    "EP_PQ22XX_US_DIM",
+    "EP_ELPLU03S_US",
+    "EP_ELPLX02_US"
    ],
    "merknad": "Formler oppgitt for 16:9. ELPLX02 kun for PQ2220B/2216B/2216W i følge kompatibilitetstabellen (usikker tolkning)."
   },
@@ -2232,12 +2312,11 @@
    "status": "bekreftet",
    "kilder": [
     "BA_UDMW22",
-    "BA_UDMW22_MAN",
     "BA_UDMW22_SPEC",
     "BA_UDX_MAN_SHIFT",
     "BA_G100_MAN_SHIFT"
    ],
-   "merknad": "Produktsiden og nåværende brukermanual (R5911443) oppgir opp 160 % / ned 150 % V og ±50 % H; spec-arket (sist oppdatert 27.11.2025) og produktarket fra 2020 oppgir -100/+130 % V og ±40 % H. De nyeste tallene er brukt, som for UDM-4K22."
+   "merknad": "Produktsiden og brukermanualen (R5911443) oppgir opp 160 % / ned 150 % V og ±50 % H; spec-arket (sist oppdatert 27.11.2025) og produktarket fra 2020 oppgir -100/+130 % V og ±40 % H. De nyeste tallene er brukt, som for UDM-4K22."
   },
   {
    "merke": "Panasonic",
@@ -2600,8 +2679,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 18,
-      "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 6,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
@@ -2619,7 +2699,8 @@
     "EP_PQ2010",
     "EP_PQ2010_EU",
     "EP_QL3000",
-    "EP_PQ2220"
+    "EP_PQ2220",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
   },
@@ -2667,8 +2748,9 @@
        "ELPLM08"
       ],
       "vertikal_maks_pct": 18,
-      "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 0
+      "horisontal_pct": 6,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
@@ -2686,7 +2768,8 @@
     "EP_PQ2010",
     "EP_PQ2010_EU",
     "EP_QL3000",
-    "EP_PQ2220"
+    "EP_PQ2220",
+    "EP_ELPLU03S_US"
    ],
    "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
   },
@@ -2863,6 +2946,42 @@
     "PA_LE95"
    ],
    "merknad": "Panasonic oppgir bare ET-D3LE-linsene og ET-D75LE95 for RQ45K/RZ44K (katalog: «Some projection lenses are not supported»). ET-D75LE10/LE30/LE40/LE90 vises derfor ikke. ET-D75LE6/LE8/LE20/LE50 står for D3-ekvivalentene D3LEW60/D3LET80/D3LES20/D3LEW50, som er oppført. Av W200/W201 og U100/U101 er bare W201 og U101 oppført."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-4K45",
+   "familie": "Barco QDX (TLD+)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 41000,
+   "lumen_merknad": "ANSI; 43 000 senter, 45 000 ISO. 4K UHD (3840 × 2400) via pikselskift.",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 77.5,
+   "vekt_merknad": null,
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDX4K45",
+    "BA_QDX4K45_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Etterfølger for UDX-4K40 FLEX (Barco). 0,96\" WUXGA-DMD med pikselskift til 3840 × 2400, derfor linsegruppen for UDX-W/HDX."
   }
  ],
  "linser": [
@@ -7456,7 +7575,6 @@
       1.14
      ],
      "kilde": [
-      "BA_TLD114",
       "BA_TLD114_SPEC",
       "RX_R9840775"
      ],
@@ -7466,14 +7584,13 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_TLD114",
     "BA_TLD114_SPEC",
     "BA_UDXW32",
     "BA_HDX_LENSES",
     "RX_R9840775",
     "AG_BARCO"
    ],
-   "merknad": "Utgått hos Barco, men står i linselista for UDX-W32 og HDX ('1.2:1'). Kun WUXGA-modeller; 4K-UDX-spec lister den ikke. Barcos HDX-manual skriver delenummer R9840776; Barcos supportside og forhandlere skriver R9840775.",
+   "merknad": "Utgått hos Barco, men står i linselista for UDX-W32 og HDX ('1.2:1'). Kun WUXGA-modeller; 4K-UDX-spec lister den ikke. Barcos HDX-manual skriver delenummer R9840776; forhandlere (bl.a. Rentex) skriver R9840775.",
    "linseforskyvning": {
     "merknad": "Ikke publisert for UDX/HDX (Barco oppgir HDX-forskyvning bare for zoomlinser, maks ±40 % H). Barcos linse-spec (2016) gjelder SLM: G5/G8 ±64 % H, +100/−20 % V; R6/R8 ±59 % H, +84/−20 % V. Audio General: ±52 % H, −10/+110 % V (over ±40 % H for UDX-W32/HDX). Audio General-tallene delt på 2 som de andre Barco-tallene: ca. ±26 % H, −5/+55 % V."
    }
@@ -8629,16 +8746,8 @@
    "url": "https://www.barco.com/en/product/udm-w22"
   },
   {
-   "id": "BA_UDMW22_MAN",
-   "url": "https://www.barco.com/manuals/R5911443/js44o2adwy2a.html"
-  },
-  {
    "id": "BA_UDMW22_SPEC",
    "url": "https://assets.barco.com/m/467da972b341cb32/original/UDM-W22-en-Spec-sheet.pdf"
-  },
-  {
-   "id": "BA_TLD114",
-   "url": "https://www.barco.com/en/support/tld-111"
   },
   {
    "id": "BA_TLD114_SPEC",
@@ -8747,6 +8856,50 @@
   {
    "id": "EP_ELPLX02_US",
    "url": "https://epson.com/Accessories/Projector-Accessories/ELPLX02-Ultra-Short-throw-Lens/p/V12H004X02"
+  },
+  {
+   "id": "EP_PU2220_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=34365&cc=XE&lc=en"
+  },
+  {
+   "id": "EP_PU2010_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=32087&cc=XE&lc=en"
+  },
+  {
+   "id": "EP_ELPLU03S_US",
+   "url": "https://epson.com/p/V12H004UA3"
+  },
+  {
+   "id": "EP_PQ2220_JA",
+   "url": "https://www2.epson.jp/support/manual/data/elp/setup/specifications_ebpq2220b_ebpq2216bw_ja_rev04.pdf"
+  },
+  {
+   "id": "EP_PQ2220_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=40768&cc=XE&lc=en"
+  },
+  {
+   "id": "EP_PQ2216_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=40771&cc=XE&lc=en"
+  },
+  {
+   "id": "EP_PQ2213_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=40777&cc=XE&lc=en"
+  },
+  {
+   "id": "EP_PQ2220_FW",
+   "url": "https://files.support.epson.com/pdf/firmware/updateinformation_ebpq2220b_en_rev02.pdf"
+  },
+  {
+   "id": "EP_PQ22XX_US_DIM",
+   "url": "https://files.support.epson.com/docid/cpd6/cpd64112/source/specifications/reference/ebpq2213b_2220b/spex_dimensions_ebpq2213b_2220b.html"
+  },
+  {
+   "id": "BA_QDX4K45",
+   "url": "https://www.barco.com/en/product/qdx-4k45"
+  },
+  {
+   "id": "BA_QDX4K45_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/vplnd3ze99kz.html"
   }
  ]
 }
