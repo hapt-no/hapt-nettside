@@ -101,27 +101,40 @@
   // Kan siden bygges nøyaktig av elementlista, med hjørneben ben (cm) i hver ende?
   function byggbar(L, deler, ben) {
     if (ben == null) ben = HJORNE;
-    return L >= 2 * ben && (L - 2 * ben) % 5 === 0 && !!fyll(L - 2 * ben, deler);
+    return L >= 2 * ben && !!fyll(L - 2 * ben, deler);
+  }
+  // Samme, men bare på 5 cm-rutenettet (uten 106-elementet). Avrundingen bruker dette.
+  function paaRutenett(L, deler, ben) {
+    if (ben == null) ben = HJORNE;
+    return (L - 2 * ben) % 5 === 0 && byggbar(L, deler, ben);
   }
 
-  // Nærmeste side som lar seg bygge. Ved lik avstand: den lengste.
+  // Nærmeste side på 5 cm-rutenettet. Ved lik avstand: den lengste.
+  // Går målet nøyaktig opp med ett 106-element og ikke flere elementer enn den, brukes målet slik det er (f.eks. 426 = 105 + 110 + 106 + 105).
   function nermesteSide(L, deler, ben) {
+    if (ben == null) ben = HJORNE;
     L = Math.round(L);
-    for (var d = 0; d < 200; d++) {
-      if (byggbar(L - d, deler, ben)) return d === 0 ? L : (byggbar(L + d, deler, ben) ? L + d : L - d);
-      if (byggbar(L + d, deler, ben)) return L + d;
+    var rute = null;
+    for (var d = 0; d < 200 && rute === null; d++) {
+      if (paaRutenett(L - d, deler, ben)) rute = paaRutenett(L + d, deler, ben) ? L + d : L - d;
+      else if (paaRutenett(L + d, deler, ben)) rute = L + d;
     }
-    return null;
+    if (rute !== L && byggbar(L, deler, ben)) {
+      var f = fyll(L - 2 * ben, deler);
+      var ekstra = f.filter(function (x) { return x % 5; }).length;
+      if (ekstra <= 1 && (rute === null || f.length <= fyll(rute - 2 * ben, deler).length)) return L;
+    }
+    return rute;
   }
 
   // Hjørnesettene som kan brukes for denne rammen (78 × 78 bare for små rammer)
   function hjorneKandidater(r, p) {
     return HJORNESETT[p].filter(function (c) { return !c.liten || r[0] < 210 || r[1] < 160; });
   }
-  // Går rammen opp nøyaktig med kjente elementer og et av hjørnesettene?
-  function byggbarRamme(b, h, p) {
+  // Går rammen opp med kjente elementer på 5 cm-rutenettet og et av hjørnesettene som kan brukes?
+  function rammePaaRutenett(b, h, p) {
     var deler = system[p].deler;
-    return HJORNESETT[p].some(function (c) { return byggbar(b, deler, c.b) && byggbar(h, deler, c.h); });
+    return hjorneKandidater([b, h], p).some(function (c) { return paaRutenett(b, deler, c.b) && paaRutenett(h, deler, c.h); });
   }
 
   // Stumpfls 16:10-størrelser kan ikke lages med 5 cm-avrundingen. Ligger ønsket ramme innen 3 cm fra en av dem
@@ -131,10 +144,10 @@
     standard[p].forEach(function (x) {
       var db = Math.abs(x[0] - r[0]), dh = Math.abs(x[1] - r[1]);
       if (db > 3 || dh > 3 || db + dh >= bestAvst) return;
-      if (byggbarRamme(x[0], x[1], p)) return; // de lager 5 cm-avrundingen allerede
+      if (rammePaaRutenett(x[0], x[1], p)) return; // de lager 5 cm-avrundingen allerede
       best = x; bestAvst = db + dh;
     });
-    if (best && byggbarRamme(Math.round(r[0]), Math.round(r[1]), p)) return null;
+    if (best && rammePaaRutenett(Math.round(r[0]), Math.round(r[1]), p)) return null;
     return best;
   }
 

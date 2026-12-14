@@ -478,7 +478,7 @@
       "merknad": "Linseforskyvning ikke støttet"
      }
     ],
-    "merknad": "Vertikalt per linse fra Epsons formler for linsesenter til bunnkant (spec s. 28, engelsk Rev.06 og japansk rev07): ELPLU03/U03S/W05/M08 ±24 %, standardlinsene ±60 %, ELPLX02-familien 45–70 % over linseaksen (også Epsons godkjenningstegninger). ELPLR04 har ikke linseforskyvning. Sideveis og vertikalt ved maks sideveis antatt lik PU2200, ikke bekreftet."
+    "merknad": "Vertikalt per linse fra Epsons formler for linsesenter til bunnkant (spec s. 28, engelsk Rev.06 og japansk rev07): ELPLU03/U03S/W05/M08 ±24 %, standardlinsene ±60 %, ELPLX02-familien 45–70 % over linseaksen (godkjenningstegningene fra 2021 sier ca. 25 % opp / 5 % ned fra grunnstillingen, altså 45–75 %; det laveste tallet er brukt). ELPLR04 har ikke linseforskyvning. Sideveis og vertikalt ved maks sideveis er antatt lik PU2200 for ELPLU03/U03S/W05/M08; standardlinsene har ennå ingen grense for vertikalt ved maks sideveis (PU2200: 32 %), ikke bekreftet."
    },
    "vekt_kg": 16.8,
    "vekt_merknad": "uten linse",
@@ -1091,10 +1091,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -1113,7 +1113,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RQ35K_MAN",
-    "PA_RQ35K_EXP"
+    "PA_RQ35K_EXP",
+    "PA_LE95"
    ],
    "merknad": "4K (3840x2400) via Quad Pixel Drive på WUXGA-DMD"
   },
@@ -1176,10 +1177,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -1198,7 +1199,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RZ34K",
-    "PDB_RZ34K"
+    "PDB_RZ34K",
+    "PA_LE95"
    ],
    "merknad": "Vekt og forskyvning fra Panasonics spec-side for PT-RQ35K/RZ34K; projector-database som tilleggskilde."
   },
@@ -1261,10 +1263,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -1293,7 +1295,8 @@
     "PA_D3LES20",
     "PA_D3LEW50",
     "PA_D3LET40",
-    "PA_D3LES250"
+    "PA_D3LES250",
+    "PA_LE95"
    ],
    "merknad": "31 000 lm senter (HIGH)",
    "linsefremspring_L1_m_per_linse": {
@@ -1374,10 +1377,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -1395,7 +1398,8 @@
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "PA_RZ21K"
+    "PA_RZ21K",
+    "PA_LE95"
    ],
    "merknad": "21 000 lm senter"
   },
@@ -1440,9 +1444,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 10,
-      "vertikal_ned_pct": 5,
-      "horisontal_pct": 21
+      "vertikal_maks_pct": 84,
+      "vertikal_min_pct": 69,
+      "horisontal_pct": 21,
+      "merknad": "Speillinse (UST): bildesenteret ligger 69–84 % av bildehøyden over linseaksen (Panasonic: +69 % til +84 %; LE95-spec: 10 % opp / 5 % ned fra grunnstillingen). Ca. ±21 % sideveis."
      },
      {
       "linser": [
@@ -1493,7 +1498,8 @@
     "PA_RQ22K_SPEC_BP",
     "PA_D3LE_APP",
     "PA_D3LEU100_EU",
-    "PA_D3LEW200"
+    "PA_D3LEW200",
+    "PA_LE95"
    ],
    "merknad": "WQXGA-DMD 0,9\" (Panasonic spec-fil)."
   },
@@ -1542,6 +1548,9 @@
       "linser": [
        "ET-C1U200"
       ],
+      "vertikal_maks_pct": 88,
+      "vertikal_min_pct": 78,
+      "horisontal_pct": 9,
       "merknad": "+78–88 % V, ±9 % H (bildet ligger helt over linseaksen; Panasonic oppgir et område, ikke ±)"
      }
     ]
@@ -1599,6 +1608,9 @@
       "linser": [
        "ET-C1U200"
       ],
+      "vertikal_maks_pct": 88,
+      "vertikal_min_pct": 78,
+      "horisontal_pct": 9,
       "merknad": "+78–88 % V, ±9 % H (bildet ligger helt over linseaksen; Panasonic oppgir et område, ikke ±)"
      }
     ]
@@ -1954,10 +1966,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -1976,7 +1988,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RQ35K2",
-    "PA_RQ35K2_KAT"
+    "PA_RQ35K2_KAT",
+    "PA_LE95"
    ],
    "merknad": "Revisjon av PT-RQ35K (samme 0,96\"-DMD, linser og forskyvning). 32 000 lm senter. 4K (3840x2400) via Quad Pixel Drive på WUXGA-DMD."
   },
@@ -2039,10 +2052,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -2061,7 +2074,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RQ35K2",
-    "PA_RQ35K2_KAT"
+    "PA_RQ35K2_KAT",
+    "PA_LE95"
    ],
    "merknad": "Revisjon av PT-RZ34K (samme 0,96\"-DMD, linser og forskyvning). 32 000 lm senter."
   },
@@ -2110,6 +2124,9 @@
       "linser": [
        "ET-C1U200"
       ],
+      "vertikal_maks_pct": 88,
+      "vertikal_min_pct": 78,
+      "horisontal_pct": 9,
       "merknad": "+78–88 % V, ±9 % H (bildet ligger helt over linseaksen; Panasonic oppgir et område, ikke ±)"
      }
     ]
@@ -2169,6 +2186,9 @@
       "linser": [
        "ET-C1U200"
       ],
+      "vertikal_maks_pct": 88,
+      "vertikal_min_pct": 78,
+      "horisontal_pct": 9,
       "merknad": "+78–88 % V, ±9 % H (bildet ligger helt over linseaksen; Panasonic oppgir et område, ikke ±)"
      }
     ]
@@ -2272,10 +2292,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 16,
-      "vertikal_ned_pct": 6,
+      "vertikal_maks_pct": 93,
+      "vertikal_min_pct": 71,
       "horisontal_pct": 14,
-      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 71–93 % av bildehøyden over linseaksen (Panasonic: +71 % til +93 %; LE95-spec: 16 % opp / 6 % ned fra grunnstillingen). Ca. ±14 % sideveis."
      },
      {
       "linser": [
@@ -2293,7 +2313,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RQ25K_SPEC",
-    "PA_RQ25K_WEB"
+    "PA_RQ25K_WEB",
+    "PA_LE95"
    ],
    "merknad": "DMD 0,8\" (Panasonic spec-fil)."
   },
@@ -2350,10 +2371,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 16,
-      "vertikal_ned_pct": 6,
+      "vertikal_maks_pct": 93,
+      "vertikal_min_pct": 71,
       "horisontal_pct": 14,
-      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 71–93 % av bildehøyden over linseaksen (Panasonic: +71 % til +93 %; LE95-spec: 16 % opp / 6 % ned fra grunnstillingen). Ca. ±14 % sideveis."
      },
      {
       "linser": [
@@ -2372,7 +2393,8 @@
    "kilder": [
     "PA_RZ24K_SPEC",
     "PA_RZ24K_SPEC_EU",
-    "PA_RQ25K_WEB"
+    "PA_RQ25K_WEB",
+    "PA_LE95"
    ],
    "merknad": "DMD 0,8\" (Panasonic spec-fil)."
   },
@@ -2429,10 +2451,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 16,
-      "vertikal_ned_pct": 6,
+      "vertikal_maks_pct": 93,
+      "vertikal_min_pct": 71,
       "horisontal_pct": 14,
-      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 71–93 % av bildehøyden over linseaksen (Panasonic: +71 % til +93 %; LE95-spec: 16 % opp / 6 % ned fra grunnstillingen). Ca. ±14 % sideveis."
      },
      {
       "linser": [
@@ -2450,7 +2472,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RQ18K_SPEC",
-    "PA_RQ25K_WEB"
+    "PA_RQ25K_WEB",
+    "PA_LE95"
    ],
    "merknad": "DMD 0,8\" (Panasonic spec-fil)."
   },
@@ -2507,10 +2530,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 16,
-      "vertikal_ned_pct": 6,
+      "vertikal_maks_pct": 93,
+      "vertikal_min_pct": 71,
       "horisontal_pct": 14,
-      "merknad": "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 71–93 % av bildehøyden over linseaksen (Panasonic: +71 % til +93 %; LE95-spec: 16 % opp / 6 % ned fra grunnstillingen). Ca. ±14 % sideveis."
      },
      {
       "linser": [
@@ -2528,7 +2551,8 @@
    "status": "bekreftet",
    "kilder": [
     "PA_RZ17K_SPEC",
-    "PA_RQ25K_WEB"
+    "PA_RQ25K_WEB",
+    "PA_LE95"
    ],
    "merknad": "DMD 0,8\" (Panasonic spec-fil)."
   },
@@ -2685,7 +2709,7 @@
     "generelt": {
      "vertikal_pct": 55,
      "horisontal_pct": 20,
-     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+     "merknad": "Med ET-D3LEW10/D3LES20/D3LES250/D3LET30/D3LET40/D3LET80 (Panasonic; ET-D75LE20 og LE8 i lista står for D3LES20 og D3LET80)"
     },
     "per_linse": [
      {
@@ -2725,10 +2749,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -2748,7 +2772,8 @@
    "kilder": [
     "PA_RQ45K_SPEC",
     "PA_RQ45K_WEB",
-    "PA_RQ45K_KAT"
+    "PA_RQ45K_KAT",
+    "PA_LE95"
    ],
    "merknad": "4K (3840x2400) via Quad Pixel Drive på WUXGA-DMD. Panasonic oppgir bare ET-D3LE-linsene og ET-D75LE95 for RQ45K/RZ44K (katalog: «Some projection lenses are not supported»). ET-D75LE10/LE30/LE40/LE90 vises derfor ikke. ET-D75LE6/LE8/LE20/LE50 står for D3-ekvivalentene D3LEW60/D3LET80/D3LES20/D3LEW50, som er oppført. Av W200/W201 og U100/U101 er bare W201 og U101 oppført."
   },
@@ -2771,7 +2796,7 @@
     "generelt": {
      "vertikal_pct": 55,
      "horisontal_pct": 20,
-     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+     "merknad": "Med ET-D3LEW10/D3LES20/D3LES250/D3LET30/D3LET40/D3LET80 (Panasonic; ET-D75LE20 og LE8 i lista står for D3LES20 og D3LET80)"
     },
     "per_linse": [
      {
@@ -2811,10 +2836,10 @@
       "linser": [
        "ET-D75LE95"
       ],
-      "vertikal_opp_pct": 5,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
       "horisontal_pct": 12,
-      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
      },
      {
       "linser": [
@@ -2834,7 +2859,8 @@
    "kilder": [
     "PA_RZ44K_SPEC",
     "PA_RZ44K_WEB",
-    "PA_RQ45K_KAT"
+    "PA_RQ45K_KAT",
+    "PA_LE95"
    ],
    "merknad": "Panasonic oppgir bare ET-D3LE-linsene og ET-D75LE95 for RQ45K/RZ44K (katalog: «Some projection lenses are not supported»). ET-D75LE10/LE30/LE40/LE90 vises derfor ikke. ET-D75LE6/LE8/LE20/LE50 står for D3-ekvivalentene D3LEW60/D3LET80/D3LES20/D3LEW50, som er oppført. Av W200/W201 og U100/U101 er bare W201 og U101 oppført."
   }

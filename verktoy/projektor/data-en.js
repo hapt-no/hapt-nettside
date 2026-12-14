@@ -21,7 +21,6 @@ window.HaptProjektorEN = {
   "Normal; 9100 lm Quiet. Spec-arket oppgir 1920x1080 per panel (4K via pikselskift).": "Normal; 9,100 lm Quiet. The spec sheet lists 1920x1080 per panel (4K via pixel shift).",
   "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)": "With ET-D75LE8/LE10/LE20/LE30/LE40 (and D3 equivalents)",
   "Linseforskyvning kan ikke brukes": "Lens shift cannot be used",
-  "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen).": "From the LE95 spec (2026). Other sources show '+78/+68%', which uses a different reference (image entirely above the lens axis).",
   "Sideveis +25 % til én side og 0 % til den andre (Panasonic). Kalkulatoren regner sideveis likt begge veier og sjekker derfor mot 0 %.": "Sideways +25% to one side and 0% to the other (Panasonic). The calculator treats sideways shift as equal both ways, so it checks against 0%.",
   "D3LEU101-spec, RZ21K-raden (A = sideveis, B = vertikalt): V 55 %, sideveis +25 % til én side og 0 % til den andre. Kalkulatoren regner sideveis likt begge veier og sjekker derfor mot 0 %. Usikker avlesning.": "D3LEU101 spec, RZ21K row (A = sideways, B = vertical): V 55%, sideways +25% to one side and 0% to the other. The calculator treats sideways shift as equal both ways, so it checks against 0%. Uncertain reading.",
   "D3LEU101-spec, RZ31K-raden (A = sideveis, B = vertikalt): V 24 %, sideveis +25 % til én side og 0 % til den andre. Kalkulatoren regner sideveis likt begge veier og sjekker derfor mot 0 %. Usikker avlesning.": "D3LEU101 spec, RZ31K row (A = sideways, B = vertical): V 24%, sideways +25% to one side and 0% to the other. The calculator treats sideways shift as equal both ways, so it checks against 0%. Uncertain reading.",
@@ -122,7 +121,6 @@ window.HaptProjektorEN = {
   "'opptil', avhengig av linse; Barco oppgir ±125 % V, ±50 % H (125 % / 2 = 62,5, avrundet ned)": "'up to', depends on lens; Barco states ±125% V, ±50% H (125% / 2 = 62.5, rounded down)",
   "21 000 lm senter; 4K via Quad Pixel Drive": "21,000 lm centre; 4K via Quad Pixel Drive",
   "Ikke oppgitt for 0,8\"-gruppen; satt til 0 som for de andre gruppene.": "Not stated for the 0.8\" group; set to 0 as for the other groups.",
-  "Fra LE95-spec (2026). Prosjektor-spec viser '+93/+71 %' - annen referanse (bildet ligger helt over aksen).": "From the LE95 spec (2026). The projector spec shows '+93/+71%' - a different reference (the image lies entirely above the axis).",
   "Panasonic: -25/+30 % sideveis; kalkulatoren regner 25 % begge veier.": "Panasonic: -25/+30% sideways; the calculator uses 25% both ways.",
   "16 800 lm senter; 4K via Quad Pixel Drive": "16,800 lm centre; 4K via Quad Pixel Drive",
   "16 800 lm senter": "16,800 lm centre",
@@ -137,5 +135,9 @@ window.HaptProjektorEN = {
   "UST: bildesenteret ligger 50–67 % av bildehøyden over linseaksen (bunnkant 0 til 0,24x cm over linsesenteret, x = tommer), altså ca. 17 % opp fra grunnstillingen og ikke ned. Ca. 10 % sideveis; ved maks sideveis ingen flytting opp.": "UST: the image centre sits 50–67% of the image height above the lens axis (bottom edge 0 to 0.24x cm above the lens centre, x = inches), i.e. approx. 17% up from the home position and not down. Approx. 10% sideways; at max sideways no upward shift.",
   "43 600 lm senter": "43,600 lm centre",
   "43 600 lm senter; 4K via Quad Pixel Drive": "43,600 lm centre; 4K via Quad Pixel Drive",
-  "zoom 1.67-2.41": "zoom 1.67-2.41"
+  "zoom 1.67-2.41": "zoom 1.67-2.41",
+  "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis.": "Mirror lens (UST): the image centre sits 68–78% of the image height above the lens axis (Panasonic: +68% to +78%; LE95 spec: ±5% from the home position). Approx. ±12% sideways.",
+  "Speillinse (UST): bildesenteret ligger 69–84 % av bildehøyden over linseaksen (Panasonic: +69 % til +84 %; LE95-spec: 10 % opp / 5 % ned fra grunnstillingen). Ca. ±21 % sideveis.": "Mirror lens (UST): the image centre sits 69–84% of the image height above the lens axis (Panasonic: +69% to +84%; LE95 spec: 10% up / 5% down from the home position). Approx. ±21% sideways.",
+  "Speillinse (UST): bildesenteret ligger 71–93 % av bildehøyden over linseaksen (Panasonic: +71 % til +93 %; LE95-spec: 16 % opp / 6 % ned fra grunnstillingen). Ca. ±14 % sideveis.": "Mirror lens (UST): the image centre sits 71–93% of the image height above the lens axis (Panasonic: +71% to +93%; LE95 spec: 16% up / 6% down from the home position). Approx. ±14% sideways.",
+  "Med ET-D3LEW10/D3LES20/D3LES250/D3LET30/D3LET40/D3LET80 (Panasonic; ET-D75LE20 og LE8 i lista står for D3LES20 og D3LET80)": "With ET-D3LEW10/D3LES20/D3LES250/D3LET30/D3LET40/D3LET80 (Panasonic; ET-D75LE20 and LE8 in the list stand for D3LES20 and D3LET80)"
 };
