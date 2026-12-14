@@ -325,15 +325,21 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     var sh = p.ls[li] || l.shift || p.shift || {}, barco = p.m === 'Barco';
     var tekstShift = (vReq >= 0 ? '+' : '−') + tall(Math.abs(vReq), 0) + pst() + ' V' + (hReq > 0.5 ? ', ' + tall(hReq, 0) + pst() + ' H' : '');
     $('k3').textContent = tekstShift;
+    // Negativ «ned» = UST-linse der bildesenteret alltid ligger over linseaksen (f.eks. 45–70 %), eller like langt under når projektoren henger opp ned i taket
+    var ust = sh.opp != null && sh.ned != null && sh.ned < 0;
     var tilgj = [];
-    if (sh.opp != null) tilgj.push(T('opp ', 'up ') + sh.opp + pst());
-    if (sh.ned != null) tilgj.push(T('ned ', 'down ') + sh.ned + pst());
+    if (ust) tilgj.push(T('bildesenter ', 'image centre ') + (-sh.ned) + '–' + sh.opp + pst() + T(' over linseaksen (under ved takmontering opp ned)', ' above the lens axis (below when ceiling-mounted upside down)'));
+    else {
+      if (sh.opp != null) tilgj.push(T('opp ', 'up ') + sh.opp + pst());
+      if (sh.ned != null) tilgj.push(T('ned ', 'down ') + sh.ned + pst());
+    }
     if (sh.h != null) tilgj.push(T('side ±', 'sideways ±') + sh.h + pst());
-    var ok = null;
+    var ok = null, eps = 1e-6;
     if (sh.opp != null && sh.ned != null) {
-      var vMaks = vReq >= 0 ? sh.opp : sh.ned;
-      if (hReq > 0.5 && sh.vh != null && sh.h != null && hReq >= sh.h * 0.9) vMaks = Math.min(vMaks, sh.vh);
-      ok = Math.abs(vReq) <= vMaks && (sh.h == null || hReq <= sh.h);
+      var fullSide = hReq > 0.5 && sh.vh != null && sh.h != null && hReq >= sh.h * 0.9;
+      var vMaks = ust ? sh.opp : vReq >= 0 ? sh.opp : sh.ned;
+      if (fullSide) vMaks = Math.min(vMaks, sh.vh);
+      ok = Math.abs(vReq) <= vMaks + eps && (!ust || Math.abs(vReq) >= -sh.ned - eps) && (sh.h == null || hReq <= sh.h + eps);
     }
     res.push([T('Linseforskyvning som trengs', 'Lens shift needed'), tekstShift + T(' (av bildehøyde/-bredde fra midtstilling)', ' (of image height/width from centre)')]);
     res.push([T('Linsen/projektoren klarer', 'Lens/projector range'), (tilgj.length ? tilgj.join(', ') : T('ikke oppgitt', 'not stated')) + (sh.vh != null ? T('; ved full sideforskyvning maks ', '; at full horizontal shift max ') + sh.vh + pst() + ' V' : '') + (sh.txt ? '. ' + dt(sh.txt) : '')]);

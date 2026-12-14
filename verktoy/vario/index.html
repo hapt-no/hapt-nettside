@@ -81,7 +81,7 @@ ol.steg li { padding: 4px 0; }
         <h2 data-en="Build steps">Byggeoppskrift</h2>
         <ol class="steg" id="steg"></ol>
       </div>
-      <p class="note" data-en="Based on Stumpfl's standard sizes, manual and parts lists (Vario 32 elements: 30, 35, 45, 60, 65, 70, 80, 85, 90, 100 and 110 cm). Vario 64 uses the same lengths, but 50 cm instead of 35 cm. 110, 100, 35 (Vario 32) and 50 cm (Vario 64) are confirmed by two sources and the others appear in a dealer's parts list, so check the labels. Stumpfl's 16:10 sizes (e.g. 282 × 180 and 708 × 450 cm) are not whole multiples of 5 cm. For those, the filler element is calculated from the frame size and marked ?, because its length is not confirmed. Weight is taken from Stumpfl for standard sizes and estimated for others.">Bygget på Stumpfls standardstørrelser, manual og delelister (Vario 32-elementer: 30, 35, 45, 60, 65, 70, 80, 85, 90, 100 og 110 cm). Vario 64 har de samme lengdene, men 50 cm i stedet for 35 cm. 110, 100, 35 (Vario 32) og 50 cm (Vario 64) er bekreftet av to kilder, og de andre står i en forhandlers deleliste, så sjekk etikettene. Stumpfls 16:10-størrelser (f.eks. 282 × 180 og 708 × 450 cm) går ikke opp i hele 5 cm. Der er tilpasningselementet regnet ut av rammemålet og merket ?, fordi lengden ikke er bekreftet. Vekt er hentet fra Stumpfl for standardstørrelser og anslått for andre.</p>
+      <p class="note" data-en="Based on Stumpfl's standard sizes, manual and parts lists (Vario 32 elements: 30, 35, 45, 60, 65, 70, 80, 85, 90, 100, 106 and 110 cm). Vario 64 uses the same lengths, but 50 cm instead of 35 cm. 110, 106, 100 and 35 cm (Vario 32) and 50 cm (Vario 64) are confirmed by two sources and the others appear in a dealer's parts list, so check the labels. Stumpfl's 16:10 sizes (e.g. 282 × 180 and 708 × 450 cm) are not whole multiples of 5 cm. For those, the filler element is calculated from the frame size and marked ?, because its length is not confirmed. Weight is taken from Stumpfl for standard sizes and estimated for others.">Bygget på Stumpfls standardstørrelser, manual og delelister (Vario 32-elementer: 30, 35, 45, 60, 65, 70, 80, 85, 90, 100, 106 og 110 cm). Vario 64 har de samme lengdene, men 50 cm i stedet for 35 cm. 110, 106, 100 og 35 cm (Vario 32) og 50 cm (Vario 64) er bekreftet av to kilder, og de andre står i en forhandlers deleliste, så sjekk etikettene. Stumpfls 16:10-størrelser (f.eks. 282 × 180 og 708 × 450 cm) går ikke opp i hele 5 cm. Der er tilpasningselementet regnet ut av rammemålet og merket ?, fordi lengden ikke er bekreftet. Vekt er hentet fra Stumpfl for standardstørrelser og anslått for andre.</p>
     </div>
   </div>
 </div>
@@ -92,7 +92,7 @@ ol.steg li { padding: 4px 0; }
   var $ = function (id) { return document.getElementById(id); };
   var modus = 'bilde', sisteTekst = '', kopiert = false;
   var t = HaptSprak.t;
-  var farger = { 110: '#1a8fd1', 100: '#4cc38a', 90: '#e0a43a', 85: '#d9576b', 80: '#a678e0', 70: '#3fc1c9', 65: '#e07a3a', 60: '#c9c94c', 50: '#7d9be0', 45: '#e078b8', 35: '#c98a5a', 30: '#8ad14c' };
+  var farger = { 110: '#1a8fd1', 106: '#5fb0a0', 100: '#4cc38a', 90: '#e0a43a', 85: '#d9576b', 80: '#a678e0', 70: '#3fc1c9', 65: '#e07a3a', 60: '#c9c94c', 50: '#7d9be0', 45: '#e078b8', 35: '#c98a5a', 30: '#8ad14c' };
 
   HaptVario.duker.forEach(function (d, i) {
     var l = document.createElement('label');
@@ -134,7 +134,9 @@ ol.steg li { padding: 4px 0; }
     // Utregnede tilpasningselementer (16:10-standardene) er ikke bekreftet og merkes med ?
     var ukjent = function (d) { return r.ubekreftet.indexOf(d) >= 0; };
     r.deler.forEach(function (d) { rader.push(['Element ' + d.lengde + ' cm' + (ukjent(d.lengde) ? t(' (utregnet, ikke bekreftet – sjekk etiketten)', ' (calculated, not confirmed – check the label)') : ''), d.antall, d.lengde]); });
-    if (r.midtstotte) rader.push([t('Midtstøtte (topp- og bunnstykke)', 'Centre support (top and bottom piece)'), r.midtstotter + t(' sett', r.midtstotter > 1 ? ' sets' : ' set')]);
+    // Midtstøtta er egne deler (ikke rammeelementer); lengdene er antatt som sidene
+    var midtEl = r.midt && r.midt.length ? r.midt.join(' + ') + ' cm' : '';
+    if (r.midtstotte) rader.push([t('Midtstøtte: topp- og bunnstykke' + (midtEl ? ' + element ' + midtEl + ' (lengder antatt som sidene, ikke bekreftet)' : '') + ', egne deler uten trykknapper', 'Centre support: top and bottom piece' + (midtEl ? ' + element(s) ' + midtEl + ' (lengths assumed to match the sides, not confirmed)' : '') + ', separate parts without snap fasteners'), r.midtstotter + t(' sett', r.midtstotter > 1 ? ' sets' : ' set')]);
     rader.push([t('Bein ', 'Legs ') + (r.bein ? r.bein.navn : t('(ingen passer)', '(none fits)')), r.beinAntall + (r.midtbein ? ' (' + r.midtbein + t(' midtbein)', r.midtbein > 1 ? ' centre legs)' : ' centre leg)') : '')]);
     rader.push([t('Duk', 'Screen surface'), r.duk.navn + ', ' + r.bilde[0] + ' × ' + r.bilde[1] + ' cm' + (r.skjoter ? ', ' + r.skjoter + t(' sveis', r.skjoter > 1 ? ' seams' : ' seam') : '')]);
     rader.push([t('Kant på duken', 'Black border on surface'), r.system.kant + t(' cm svart', ' cm')]);
@@ -157,8 +159,8 @@ ol.steg li { padding: 4px 0; }
       t('Sett sammen etter etikettene. Står det to tilpasningsdeler på samme side, kommer 110-elementene mellom dem.', 'Assemble according to the labels. If a side has two filler elements, the 110 elements go between them.')
     ];
     var midt = r.midt && r.midt.length ? r.midt.join(' + ') + ' + ' : '';
-    if (r.midtstotte) steg.push(t('Midtstøtte' + (r.midtstotter > 1 ? 'r (' + r.midtstotter + ')' : '') + ': toppstykke + ' + midt + 'bunnstykke, plassert ' + (r.midtstotter > 1 ? 'jevnt fordelt' : 'midt på') + ' (antatt som sidene, ikke bekreftet; sjekk mot utleiers deleliste).',
-      'Centre support' + (r.midtstotter > 1 ? 's (' + r.midtstotter + ')' : '') + ': top piece + ' + midt + 'bottom piece, ' + (r.midtstotter > 1 ? 'spaced evenly' : 'placed in the middle') + ' (assumed to match the sides, not confirmed; check against the rental company\'s parts list).'));
+    if (r.midtstotte) steg.push(t('Midtstøtte' + (r.midtstotter > 1 ? 'r (' + r.midtstotter + ')' : '') + ': toppstykke + ' + midt + 'bunnstykke, plassert ' + (r.midtstotter > 1 ? 'jevnt fordelt' : 'midt på') + ' (egne midtstøttedeler, ikke rammeelementer; lengdene er antatt som sidene, ikke bekreftet – sjekk mot utleiers deleliste).',
+      'Centre support' + (r.midtstotter > 1 ? 's (' + r.midtstotter + ')' : '') + ': top piece + ' + midt + 'bottom piece, ' + (r.midtstotter > 1 ? 'spaced evenly' : 'placed in the middle') + ' (separate centre-support parts, not frame elements; lengths assumed to match the sides, not confirmed – check against the rental company\'s parts list).'));
     steg.push(t('Fest duken med trykknappene: start i hjørnene, så midt på hver side, og fyll ut mellom.', 'Attach the surface with the snap fasteners: start at the corners, then the middle of each side, and fill in between.'));
     steg.push(r.bein ? t('Monter ' + r.beinAntall + ' × ' + r.bein.navn + '-bein' + (r.midtbein ? ' (inkl. midtbein)' : '') + ' og still underkanten til ' + (+$('uk').value || 0) + ' cm. Sett på stagene mot rammen.',
       'Fit ' + r.beinAntall + ' × ' + r.bein.navn + ' legs' + (r.midtbein ? ' (incl. centre legs)' : '') + ' and set the bottom edge to ' + (+$('uk').value || 0) + ' cm. Attach the braces to the frame.')

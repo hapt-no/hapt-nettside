@@ -443,14 +443,51 @@
      "vertikal_pct": 60,
      "horisontal_pct": 18
     },
-    "per_linse": null,
-    "merknad": "Per-linse-tabellen var ikke lesbar i spec-PDF-en; antas lik PU2200 (samme 1,0\"-panel og samme formler), ikke bekreftet."
+    "per_linse": [
+     {
+      "linser": [
+       "ELPLU03",
+       "ELPLU03S",
+       "ELPLW05",
+       "ELPLM08"
+      ],
+      "vertikal_maks_pct": 24,
+      "horisontal_pct": 18,
+      "vertikal_ved_maks_horisontal_pct": 0,
+      "merknad": "Vertikalt fra Epsons formel for bunnkant (spec s. 28): 0,35x–1,00x cm under linsesenteret (x = tommer) = ±24 %. Sideveis og vertikalt ved maks sideveis antatt lik PU2200."
+     },
+     {
+      "linser": [
+       "ELPLX02",
+       "ELPLX02S",
+       "ELPLX02W",
+       "ELPLX02WS"
+      ],
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 15,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
+     },
+     {
+      "linser": [
+       "ELPLR04"
+      ],
+      "vertikal_maks_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Linseforskyvning ikke støttet"
+     }
+    ],
+    "merknad": "Vertikalt per linse fra Epsons formler for linsesenter til bunnkant (spec s. 28, engelsk Rev.06 og japansk rev07): ELPLU03/U03S/W05/M08 ±24 %, standardlinsene ±60 %, ELPLX02-familien 45–70 % over linseaksen (også Epsons godkjenningstegninger). ELPLR04 har ikke linseforskyvning. Sideveis og vertikalt ved maks sideveis antatt lik PU2200, ikke bekreftet."
    },
    "vekt_kg": 16.8,
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
-    "EP_PU2010"
+    "EP_PU2010",
+    "EP_PU2010_JA",
+    "EP_PU2010B_GODKJ",
+    "EP_L17XX_EN"
    ],
    "merknad": null
   },
@@ -474,15 +511,39 @@
      "vertikal_pct": 67,
      "horisontal_pct": 30
     },
-    "per_linse": null,
-    "merknad": "Per-linse-grenser ikke funnet. Prosjektornivå ±67 % V / ±30 % H."
+    "per_linse": [
+     {
+      "linser": [
+       "ELPLX01",
+       "ELPLX01S",
+       "ELPLX01W",
+       "ELPLX01WS"
+      ],
+      "vertikal_maks_pct": 67,
+      "vertikal_min_pct": 50,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 50–67 % av bildehøyden over linseaksen (bunnkant 0 til 0,24x cm over linsesenteret, x = tommer), altså ca. 17 % opp fra grunnstillingen og ikke ned. Ca. 10 % sideveis; ved maks sideveis ingen flytting opp."
+     },
+     {
+      "linser": [
+       "ELPLR04"
+      ],
+      "vertikal_maks_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Linseforskyvning ikke støttet"
+     }
+    ],
+    "merknad": "ELPLX01-familien 50–67 % over linseaksen og ca. 10 % sideveis (Epson). ELPLR04 har ikke linseforskyvning. Øvrige linser ±67 % V / ±30 % H (bunnkant +0,24x / −1,58x cm)."
    },
    "vekt_kg": 16.3,
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
     "EP_PU2010",
-    "EP_PU2010_WEB"
+    "EP_PU2010_WEB",
+    "EP_PU2010_JA",
+    "EP_PU1008_GODKJ"
    ],
    "merknad": "Panelet er 0,76\" -> samme linse gir ca. 1,37x lengre kast enn på PU2010/PU2200 (egne formler)."
   },
@@ -506,15 +567,39 @@
      "vertikal_pct": 67,
      "horisontal_pct": 30
     },
-    "per_linse": null,
-    "merknad": "Per-linse-grenser ikke funnet. Prosjektornivå ±67 % V / ±30 % H."
+    "per_linse": [
+     {
+      "linser": [
+       "ELPLX01",
+       "ELPLX01S",
+       "ELPLX01W",
+       "ELPLX01WS"
+      ],
+      "vertikal_maks_pct": 67,
+      "vertikal_min_pct": 50,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 50–67 % av bildehøyden over linseaksen (bunnkant 0 til 0,24x cm over linsesenteret, x = tommer), altså ca. 17 % opp fra grunnstillingen og ikke ned. Ca. 10 % sideveis; ved maks sideveis ingen flytting opp."
+     },
+     {
+      "linser": [
+       "ELPLR04"
+      ],
+      "vertikal_maks_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Linseforskyvning ikke støttet"
+     }
+    ],
+    "merknad": "ELPLX01-familien 50–67 % over linseaksen og ca. 10 % sideveis (Epson). ELPLR04 har ikke linseforskyvning. Øvrige linser ±67 % V / ±30 % H (bunnkant +0,24x / −1,58x cm)."
    },
    "vekt_kg": 16.3,
    "vekt_merknad": "uten linse",
    "status": "bekreftet",
    "kilder": [
     "EP_PU2010",
-    "EP_PU2010_WEB"
+    "EP_PU2010_WEB",
+    "EP_PU2010_JA",
+    "EP_PU1007_GODKJ"
    ],
    "merknad": "Panelet er 0,76\" -> samme linse gir ca. 1,37x lengre kast enn på PU2010/PU2200 (egne formler)."
   },
@@ -571,16 +656,18 @@
        "ELPLX02",
        "ELPLX02W"
       ],
-      "vertikal_opp_pct": 20,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
       "horisontal_pct": 15,
-      "merknad": "Ingen oppover-flytting ved maks horisontal. Horisontal 'ca. 15 %' fra fotnote."
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      },
      {
       "linser": [
        "ELPLR04"
       ],
       "vertikal_maks_pct": 0,
+      "horisontal_pct": 0,
       "merknad": "Linseforskyvning ikke støttet"
      }
     ]
@@ -590,7 +677,8 @@
    "status": "bekreftet",
    "kilder": [
     "EP_L17XX",
-    "EP_L17XX_EN"
+    "EP_L17XX_EN",
+    "EP_ELPLX02_US"
    ],
    "merknad": "Japansk spec-ark. Projeksjonsformler identiske med PU2200-serien. EB-L1715S ikke dekket."
   },
@@ -647,16 +735,18 @@
        "ELPLX02",
        "ELPLX02W"
       ],
-      "vertikal_opp_pct": 20,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
       "horisontal_pct": 15,
-      "merknad": "Ingen oppover-flytting ved maks horisontal. Horisontal 'ca. 15 %' fra fotnote."
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      },
      {
       "linser": [
        "ELPLR04"
       ],
       "vertikal_maks_pct": 0,
+      "horisontal_pct": 0,
       "merknad": "Linseforskyvning ikke støttet"
      }
     ]
@@ -666,7 +756,8 @@
    "status": "bekreftet",
    "kilder": [
     "EP_L17XX",
-    "EP_L17XX_EN"
+    "EP_L17XX_EN",
+    "EP_ELPLX02_US"
    ],
    "merknad": "Japansk spec-ark. Projeksjonsformler identiske med PU2200-serien. EB-L1715S ikke dekket."
   },
@@ -723,16 +814,18 @@
        "ELPLX02",
        "ELPLX02W"
       ],
-      "vertikal_opp_pct": 20,
-      "vertikal_ned_pct": 5,
+      "vertikal_maks_pct": 70,
+      "vertikal_min_pct": 45,
       "horisontal_pct": 15,
-      "merknad": "Ingen oppover-flytting ved maks horisontal. Horisontal 'ca. 15 %' fra fotnote."
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %)."
      },
      {
       "linser": [
        "ELPLR04"
       ],
       "vertikal_maks_pct": 0,
+      "horisontal_pct": 0,
       "merknad": "Linseforskyvning ikke støttet"
      }
     ]
@@ -742,7 +835,8 @@
    "status": "bekreftet",
    "kilder": [
     "EP_L17XX",
-    "EP_L17XX_EN"
+    "EP_L17XX_EN",
+    "EP_ELPLX02_US"
    ],
    "merknad": "Japansk spec-ark. Projeksjonsformler identiske med PU2200-serien. EB-L1715S ikke dekket."
   },
@@ -1198,7 +1292,8 @@
     "PA_D3LET80",
     "PA_D3LES20",
     "PA_D3LEW50",
-    "PA_D3LET40"
+    "PA_D3LET40",
+    "PA_D3LES250"
    ],
    "merknad": "31 000 lm senter (HIGH)",
    "linsefremspring_L1_m_per_linse": {
@@ -1216,7 +1311,8 @@
     "ET-D3LEW10": 0.18,
     "ET-D3LET30": 0.15,
     "ET-D75LE95": -0.26,
-    "ET-D3LET40": 0.105
+    "ET-D3LET40": 0.105,
+    "ET-D3LES250": 0.096
    }
   },
   {
@@ -2569,6 +2665,178 @@
     "EP_PQ2220"
    ],
    "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-RQ45K",
+   "familie": "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 42000,
+   "lumen_merknad": "43 600 lm senter; 4K via Quad Pixel Drive",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 55,
+     "horisontal_pct": 20,
+     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600"
+      ],
+      "vertikal_pct": 44,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 48,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 44,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Linseforskyvning kan ikke brukes"
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_opp_pct": 5,
+      "vertikal_ned_pct": 5,
+      "horisontal_pct": 12,
+      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 55,
+      "horisontal_pct": 0,
+      "merknad": "Sideveis +25 % til én side og 0 % til den andre (Panasonic). Kalkulatoren regner sideveis likt begge veier og sjekker derfor mot 0 %."
+     }
+    ],
+    "merknad": "Et sekundærtall (b=0,12) i Panasonics diagrammer er sannsynligvis gjenværende vertikal når horisontal er på maks - ikke bekreftet."
+   },
+   "vekt_kg": 66.7,
+   "vekt_merknad": "uten linse",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_RQ45K_SPEC",
+    "PA_RQ45K_WEB",
+    "PA_RQ45K_KAT"
+   ],
+   "merknad": "4K (3840x2400) via Quad Pixel Drive på WUXGA-DMD. Panasonic oppgir bare ET-D3LE-linsene og ET-D75LE95 for RQ45K/RZ44K (katalog: «Some projection lenses are not supported»). ET-D75LE10/LE30/LE40/LE90 vises derfor ikke. ET-D75LE6/LE8/LE20/LE50 står for D3-ekvivalentene D3LEW60/D3LET80/D3LES20/D3LEW50, som er oppført. Av W200/W201 og U100/U101 er bare W201 og U101 oppført."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-RZ44K",
+   "familie": "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 42000,
+   "lumen_merknad": "43 600 lm senter",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 55,
+     "horisontal_pct": 20,
+     "merknad": "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)"
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600"
+      ],
+      "vertikal_pct": 44,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 48,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 44,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Linseforskyvning kan ikke brukes"
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_opp_pct": 5,
+      "vertikal_ned_pct": 5,
+      "horisontal_pct": 12,
+      "merknad": "Fra LE95-spec (2026). Andre kilder viser '+78/+68 %' - annen referanse (bildet ligger helt over aksen)."
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 55,
+      "horisontal_pct": 0,
+      "merknad": "Sideveis +25 % til én side og 0 % til den andre (Panasonic). Kalkulatoren regner sideveis likt begge veier og sjekker derfor mot 0 %."
+     }
+    ],
+    "merknad": "Et sekundærtall (b=0,12) i Panasonics diagrammer er sannsynligvis gjenværende vertikal når horisontal er på maks - ikke bekreftet."
+   },
+   "vekt_kg": 66.5,
+   "vekt_merknad": "uten linse",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_RZ44K_SPEC",
+    "PA_RZ44K_WEB",
+    "PA_RQ45K_KAT"
+   ],
+   "merknad": "Panasonic oppgir bare ET-D3LE-linsene og ET-D75LE95 for RQ45K/RZ44K (katalog: «Some projection lenses are not supported»). ET-D75LE10/LE30/LE40/LE90 vises derfor ikke. ET-D75LE6/LE8/LE20/LE50 står for D3-ekvivalentene D3LEW60/D3LET80/D3LES20/D3LEW50, som er oppført. Av W200/W201 og U100/U101 er bare W201 og U101 oppført."
   }
  ],
  "linser": [
@@ -4195,7 +4463,10 @@
       "PA_RZ31K",
       "PA_RZ21K"
      ],
-     "merknad": "Formel fra PT-RZ31K spec-fil (16:10), samme tall som i PT-RZ21K-spec. PT-RQ35K/RZ34K/RZ21K har samme DMD og deles med RZ31K i Panasonics linse-specs."
+     "merknad": "Formel fra PT-RZ31K spec-fil (16:10), samme tall som i PT-RZ21K-spec. PT-RQ35K/RZ34K/RZ21K har samme DMD og deles med RZ31K i Panasonics linse-specs.",
+     "ikke_for_familie": [
+      "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)"
+     ]
     },
     {
      "projektorfamilie": "Panasonic PT-RQ32K/RQ22K (WQXGA)",
@@ -4522,6 +4793,123 @@
    "linsefremspring_L1_m": 0.121
   },
   {
+   "navn": "ET-D3LES250",
+   "delenummer": "ET-D3LES250",
+   "merke": "Panasonic",
+   "type": "zoom 1.67-2.41",
+   "fokallengde_mm": [
+    35.0,
+    50.9
+   ],
+   "vekt_kg": 5.2,
+   "linsefremspring_L1_m": 0.126,
+   "kompatibilitet": [
+    {
+     "projektorfamilie": "Panasonic PT-RQ35K/RZ34K/RZ31K/RZ21K (0,96\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "1.67-2.41",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 1.6969,
+      "b_min_m": -0.0941,
+      "a_maks": 2.4515,
+      "b_maks_m": -0.1187,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        1.439,
+        -0.0941
+       ],
+       "maks": [
+        2.0789,
+        -0.1187
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      1.6969,
+      2.4515
+     ],
+     "kilde": [
+      "PA_D3LES250",
+      "PA_RQ45K_SPEC"
+     ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ32K/RQ22K (WQXGA)",
+     "kastforhold_oppgitt": "1.79-2.59",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 1.81,
+      "b_min_m": -0.0941,
+      "a_maks": 2.6344,
+      "b_maks_m": -0.1187,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        1.5349,
+        -0.0941
+       ],
+       "maks": [
+        2.234,
+        -0.1187
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      1.81,
+      2.6344
+     ],
+     "kilde": [
+      "PA_D3LES250",
+      "PA_LINSEGUIDE"
+     ]
+    },
+    {
+     "projektorfamilie": "Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8\" WUXGA, 16:10)",
+     "kastforhold_oppgitt": "2.00-2.90",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 2.0288,
+      "b_min_m": -0.0941,
+      "a_maks": 2.9428,
+      "b_maks_m": -0.1187,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        1.7204,
+        -0.0941
+       ],
+       "maks": [
+        2.4955,
+        -0.1187
+       ]
+      }
+     },
+     "kastforhold_effektivt": [
+      2.0288,
+      2.9428
+     ],
+     "kilde": [
+      "PA_D3LES250",
+      "PA_D3LES250_WEB",
+      "PA_LINSEGUIDE"
+     ]
+    }
+   ],
+   "avstand_maales_fra": "Panasonic (PT-RQ35K manual): 'Projection distance (distance from the front end of the projection lens to the screen)' -> fra linsefront. Avstand fra kabinettfront = L + L1 (linsens fremspring).",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_D3LES250",
+    "PA_D3LES250_WEB",
+    "PA_RQ45K_SPEC",
+    "PA_LINSEGUIDE"
+   ],
+   "merknad": "Egen optikk, nesten samme kastforhold som ET-D75LE20/ET-D3LES20 (200\": 7,22/10,44 m mot 7,19/10,45 m). L1 0,126 m ifølge linse-spec og RQ45K-spec (0,127 på RQ25K-gruppen); 0,096 m på PT-RZ31K."
+  },
+  {
    "navn": "ET-D75LE30",
    "delenummer": "ET-D75LE30",
    "merke": "Panasonic",
@@ -4559,7 +4947,10 @@
       "PA_RZ31K",
       "PA_RZ21K"
      ],
-     "merknad": "Formel fra PT-RZ31K spec-fil (16:10), samme tall som i PT-RZ21K-spec. PT-RQ35K/RZ34K/RZ21K har samme DMD og deles med RZ31K i Panasonics linse-specs."
+     "merknad": "Formel fra PT-RZ31K spec-fil (16:10), samme tall som i PT-RZ21K-spec. PT-RQ35K/RZ34K/RZ21K har samme DMD og deles med RZ31K i Panasonics linse-specs.",
+     "ikke_for_familie": [
+      "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)"
+     ]
     },
     {
      "projektorfamilie": "Panasonic PT-RQ32K/RQ22K (WQXGA)",
@@ -4799,7 +5190,10 @@
       "PA_RZ31K",
       "PA_RZ21K"
      ],
-     "merknad": "Formel fra PT-RZ31K spec-fil (16:10), samme tall som i PT-RZ21K-spec. PT-RQ35K/RZ34K/RZ21K har samme DMD og deles med RZ31K i Panasonics linse-specs."
+     "merknad": "Formel fra PT-RZ31K spec-fil (16:10), samme tall som i PT-RZ21K-spec. PT-RQ35K/RZ34K/RZ21K har samme DMD og deles med RZ31K i Panasonics linse-specs.",
+     "ikke_for_familie": [
+      "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)"
+     ]
     },
     {
      "projektorfamilie": "Panasonic PT-RQ32K/RQ22K (WQXGA)",
@@ -5365,7 +5759,10 @@
      "kilde": [
       "PA_RZ21K"
      ],
-     "merknad": "Shift (RZ21K-spec): H ±6 %, V 0,05/0,73 (tolkning usikker)"
+     "merknad": "Shift (RZ21K-spec): H ±6 %, V 0,05/0,73 (tolkning usikker)",
+     "ikke_for_familie": [
+      "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)"
+     ]
     }
    ],
    "avstand_maales_fra": null,
@@ -8280,6 +8677,50 @@
   {
    "id": "BA_G100_MAN_SHIFT",
    "url": "https://www.manualslib.com/manual/2075469/Barco-G100.html?page=35"
+  },
+  {
+   "id": "PA_RQ45K_WEB",
+   "url": "https://eu.connect.panasonic.com/gb/en/projectors/pt-rq45k"
+  },
+  {
+   "id": "PA_RQ45K_KAT",
+   "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT-RQ45K_Series_ctlg_en.pdf"
+  },
+  {
+   "id": "PA_RZ44K_SPEC",
+   "url": "https://eu.connect.panasonic.com/sites/default/files/media/2025-12/PT-RZ44KG_spec_en.pdf"
+  },
+  {
+   "id": "PA_RZ44K_WEB",
+   "url": "https://eu.connect.panasonic.com/dk/en/projectors/pt-rz44k"
+  },
+  {
+   "id": "PA_D3LES250",
+   "url": "https://eu.connect.panasonic.com/sites/default/files/media/document/2026-01/ET-D3LES250G_spec_en.pdf"
+  },
+  {
+   "id": "PA_D3LES250_WEB",
+   "url": "https://eu.connect.panasonic.com/hu/en/projectors/et-d3les250"
+  },
+  {
+   "id": "PA_LINSEGUIDE",
+   "url": "https://docs.connect.panasonic.com/projector/optional_lens_guide"
+  },
+  {
+   "id": "EP_PU2010B_GODKJ",
+   "url": "https://www2.epson.jp/support/manual/data/elp/setup/eb-pu2010b_syoninzu_rev.a.pdf"
+  },
+  {
+   "id": "EP_PU1008_GODKJ",
+   "url": "https://www2.epson.jp/support/manual/data/elp/setup/eb-pu1008w_syoninzu_rev.a.pdf"
+  },
+  {
+   "id": "EP_PU1007_GODKJ",
+   "url": "https://www2.epson.jp/support/manual/data/elp/setup/eb-pu1007w_syoninzu_rev.a.pdf"
+  },
+  {
+   "id": "EP_ELPLX02_US",
+   "url": "https://epson.com/Accessories/Projector-Accessories/ELPLX02-Ultra-Short-throw-Lens/p/V12H004X02"
   }
  ]
 }

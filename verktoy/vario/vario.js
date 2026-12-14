@@ -4,8 +4,8 @@
 // En side = 105 + elementer + 105 (f.eks. 320 = 105 + 110 + 105, 280 × 160 = hjørnesett 210 × 160 + 70 på topp og bunn).
 // Vario 32 har også hjørnesett 210 × 180 og 210 × 160 (kortere loddrette ben) og 78 × 78; Vario 64 bare 210 × 210.
 // Utleiesett (Graeske) går opp med denne modellen. Det hjørnesettet som gir færrest elementer velges, ved likt antall 210 × 210.
-// 16:10-breddene 282, 378, 426 (Vario 32) og 372, 484, 708 (Vario 64) er ikke hele 5 cm, så de trenger tilpasningselementer
-// som ikke står i elementlista. For dem brukes Stumpfls mål og vekt, tilpasningselementet regnes ut av rammemålet og merkes som ikke bekreftet.
+// 16:10-breddene 282, 378 (Vario 32) og 372, 484, 708 (Vario 64) er ikke hele 5 cm, så de trenger tilpasningselementer
+// som ikke står i elementlista (426 går opp med 110 + 106). For dem brukes Stumpfls mål og vekt, tilpasningselementet regnes ut av rammemålet og merkes som ikke bekreftet.
 (function (root) {
   'use strict';
 
@@ -22,7 +22,8 @@
     32: {
       navn: 'Vario 32', profil: '32 × 32 mm', kant: 5,
       // 35 cm: Graeske utleiesett 320 × 245 (2 × 35 på grunnramme 210 × 210) og etha.de (BVS-X035)
-      deler: [110, 100, 90, 85, 80, 70, 65, 60, 45, 35, 30],
+      // 106 cm: etha.de (BVS-X106) og Graeske utleiesett 184 × 141 (2 × 106 på hjørnesett 78 × 78); fyller 426 × 270 (110 + 106)
+      deler: [110, 106, 100, 90, 85, 80, 70, 65, 60, 45, 35, 30],
       sikker: true,
       maks: [450, 335],
       midtstotte: 500, midtbein: 600,
@@ -213,12 +214,13 @@
     res.midtbein = ob >= s.midtbein ? res.midtstotter : 0;
     res.midtstotte = res.midtstotter > 0;
     if (res.midtstotte) {
-      // Midtstøtta består av topp- og bunnstykke og elementer som på sidene
+      // Midtstøtta er egne deler (Stumpfl-manualen nr. 7–10: topp, bunn, normalelement og tilpasningsdel; etha: egne artikkelnr., uten trykknapper).
+      // Lengdene er antatt som sidene, ikke bekreftet. De telles ikke med rammeelementene.
       res.midt = side.slice();
     }
     var teller = {};
     var legg = function (liste, gang) { liste.forEach(function (d) { teller[d] = (teller[d] || 0) + gang; }); };
-    legg(bunn, 2); legg(side, 2); if (res.midt) legg(res.midt, res.midtstotter);
+    legg(bunn, 2); legg(side, 2);
     res.deler = Object.keys(teller).map(Number).sort(function (a, b) { return b - a; }).map(function (d) { return { lengde: d, antall: teller[d] }; });
     res.antallElementer = res.deler.reduce(function (a, d) { return a + d.antall; }, 0);
     

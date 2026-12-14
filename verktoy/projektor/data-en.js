@@ -11,7 +11,6 @@ window.HaptProjektorEN = {
   "Normal, med standardlinse ELPLM08": "Normal, with standard lens ELPLM08",
   "Normal; 10500 lm Quiet. Med ELPLM15.": "Normal; 10,500 lm Quiet. With ELPLM15.",
   "Maks V og H ikke samtidig": "Max V and H not at the same time",
-  "Ingen oppover-flytting ved maks horisontal. Horisontal 'ca. 15 %' fra fotnote.": "No upward shift at max horizontal. Horizontal 'approx. 15%' from a footnote.",
   "ELPLU03S med 16:9 sentrert: 32 %. Horisontalt ca. 10 % (fotnote 8 i Epsons japanske og engelske L17xx-spec).": "ELPLU03S with 16:9 centred: 32%. Horizontal approx. 10% (footnote 8 in Epson's Japanese and English L17xx specs).",
   "Linseforskyvning ikke støttet": "Lens shift not supported",
   "Normal; 8400 lm Quiet. Med ELPLM15.": "Normal; 8,400 lm Quiet. With ELPLM15.",
@@ -132,5 +131,11 @@ window.HaptProjektorEN = {
   "zoom 1.26-1.72": "zoom 1.26-1.72",
   "Formel fra linse-spec (2022 og 2026); kastforhold 4,94-7,94 også i RQ22K-spec.": "Formula from the lens spec (2022 and 2026); throw ratio 4.94-7.94 also in the RQ22K spec.",
   "Utledet fra Panasonics avstandstabell (RZ17K- og RZ24K-spec 02/2025, 70-1000\"); treffer alle rader innen avrunding.": "Derived from Panasonic's distance table (RZ17K and RZ24K spec 02/2025, 70-1000\"); matches every row within rounding.",
-  "Audio General: ±35 % V, ±20 % H; Barco-% antatt og delt på 2 forhandlerdata": "Audio General: ±35% V, ±20% H; assumed to be Barco % and divided by 2 dealer data"
+  "Audio General: ±35 % V, ±20 % H; Barco-% antatt og delt på 2 forhandlerdata": "Audio General: ±35% V, ±20% H; assumed to be Barco % and divided by 2 dealer data",
+  "UST: bildesenteret ligger 45–70 % av bildehøyden over linseaksen (Epson: 20 % opp / 5 % ned fra grunnstillingen, der bildets underkant er i høyde med linsesenteret). Ca. 15 % sideveis; ved maks sideveis ingen flytting opp fra grunnstillingen (maks 50 %).": "UST: the image centre sits 45–70% of the image height above the lens axis (Epson: 20% up / 5% down from the home position, where the bottom of the image is level with the lens centre). Approx. 15% sideways; at max sideways no upward shift from the home position (max 50%).",
+  "Vertikalt fra Epsons formel for bunnkant (spec s. 28): 0,35x–1,00x cm under linsesenteret (x = tommer) = ±24 %. Sideveis og vertikalt ved maks sideveis antatt lik PU2200.": "Vertical from Epson's bottom-edge formula (spec p. 28): 0.35x–1.00x cm below the lens centre (x = inches) = ±24%. Sideways, and vertical at max sideways, assumed to be the same as PU2200.",
+  "UST: bildesenteret ligger 50–67 % av bildehøyden over linseaksen (bunnkant 0 til 0,24x cm over linsesenteret, x = tommer), altså ca. 17 % opp fra grunnstillingen og ikke ned. Ca. 10 % sideveis; ved maks sideveis ingen flytting opp.": "UST: the image centre sits 50–67% of the image height above the lens axis (bottom edge 0 to 0.24x cm above the lens centre, x = inches), i.e. approx. 17% up from the home position and not down. Approx. 10% sideways; at max sideways no upward shift.",
+  "43 600 lm senter": "43,600 lm centre",
+  "43 600 lm senter; 4K via Quad Pixel Drive": "43,600 lm centre; 4K via Quad Pixel Drive",
+  "zoom 1.67-2.41": "zoom 1.67-2.41"
 };

@@ -10,6 +10,7 @@ GR={
  'Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,96" WUXGA':'Panasonic PT-RQ35K/RZ34K/RZ31K/RZ21K (0,96" WUXGA, 16:10)',
  'Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), WQXGA':'Panasonic PT-RQ32K/RQ22K (WQXGA)',
  'Panasonic 3-chip DLP (ET-D75LE/ET-D3LE), 0,8" WUXGA':'Panasonic PT-RQ25K/RZ24K/RQ18K/RZ17K (0,8" WUXGA, 16:10)',
+ 'Panasonic PT-RQ45K/RZ44K (0,96" WUXGA, 16:10)':'Panasonic PT-RQ35K/RZ34K/RZ31K/RZ21K (0,96" WUXGA, 16:10)',   # egen gruppe: ET-D75LE10/30/40/90 ikke støttet
  'Barco G62 (G-linser)':'Barco G62 / G60 / G50 (WUXGA)',
  'Barco G100 (GC-linser)':'Barco G100 (WUXGA 0,96")',
  'Barco F80 (GLD/FLD/FLDX)':'Barco F80 (0,67" WQXGA+)',
