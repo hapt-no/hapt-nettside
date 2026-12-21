@@ -1,5 +1,5 @@
 // Byggeoppskrift for AV Stumpfl Vario-lerret. Kan testes med node (module.exports nederst).
-// Kilder: avstumpfl.com (Vario specs, manual, frame/surface-sidene), forhandlerlister (BVS-X-deler), Theatrixx/Audio General produktguide.
+// Kilder: avstumpfl.com (Vario specs, manual, frame/surface-sidene), forhandlerlister (BVS-X-deler: etha.de, Huss Licht & Ton, Show and Stage), Graeskes utleiesett, Theatrixx/Audio General produktguide.
 // Hjørnene (Stumpfls manual: «Basic frame (4 corners)»): 4 hjørner er en grunnramme på 210 × 210 cm, altså 105 cm ben.
 // En side = 105 + elementer + 105 (f.eks. 320 = 105 + 110 + 105, 280 × 160 = hjørnesett 210 × 160 + 70 på topp og bunn).
 // Vario 32 har også hjørnesett 210 × 180 og 210 × 160 (kortere loddrette ben) og 78 × 78; Vario 64 bare 210 × 210.
@@ -181,6 +181,8 @@
     }
     var s = system[p];
     var r = tilRamme(p);
+    // Urimelig store mål (skrivefeil): elementtabellen vokser med lengden og ville fryst siden
+    if (r[0] > 5000 || r[1] > 5000) { res.feil = t('Klarer ikke å bygge den størrelsen.', 'Cannot build that size.'); return res; }
     var naerStd = nermesteStandard(r, p);
     // Nærmeste ramme av kjente elementer, for hvert hjørnesett. Nærmest vinner; ved lik avstand færrest elementer, så 210 × 210.
     var kand = hjorneKandidater(r, p);

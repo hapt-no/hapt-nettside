@@ -1733,12 +1733,12 @@
    "vekt_merknad": null,
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_UDX4K40_SPEC",
     "BA_UDX4K40_MAN",
     "BA_UDX_MAN_SHIFT",
     "BA_G100_MAN_SHIFT"
    ],
-   "merknad": null
+   "merknad": "Erstattet av QDX-4K45 (Barco)."
   },
   {
    "merke": "Barco",
@@ -1772,7 +1772,7 @@
     "BA_UDX_MAN_SHIFT",
     "BA_G100_MAN_SHIFT"
    ],
-   "merknad": null
+   "merknad": "Erstattet av QDX-4K35 (Barco)."
   },
   {
    "merke": "Barco",
@@ -2653,8 +2653,9 @@
    "linseforskyvning": {
     "definisjon": "% av bildehoyde (V)",
     "generelt": {
-     "vertikal_pct": 58,
-     "horisontal_pct": 16
+     "vertikal_pct": 64,
+     "horisontal_pct": 16,
+     "merknad": "±64 % V / ±16 % H fra fastvare 1.60 (eldre fastvare ±58 % V)."
     },
     "per_linse": [
      {
@@ -2668,9 +2669,10 @@
        "ELPLM11",
        "ELPLL08"
       ],
-      "vertikal_maks_pct": 58,
+      "vertikal_maks_pct": 64,
       "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 33
+      "vertikal_ved_maks_horisontal_pct": 33,
+      "merknad": "±64 % V fra fastvare 1.60 (Epsons spec Rev.05, Epson Europa); eldre fastvare ±58 %."
      },
      {
       "linser": [
@@ -2679,17 +2681,20 @@
        "ELPLW05",
        "ELPLM08"
       ],
-      "vertikal_maks_pct": 18,
+      "vertikal_maks_pct": 25,
       "horisontal_pct": 6,
       "vertikal_ved_maks_horisontal_pct": 0,
-      "merknad": "Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
+      "merknad": "±25 % V fra fastvare 1.60 (eldre: ±18 %). Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
        "ELPLX02-familien"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "kun figur"
+      "vertikal_maks_pct": 75,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–75 % av bildehøyden over linseaksen fra fastvare 1.60 (Epson: bunnkant +0,31x / −0,06x cm fra linsesenteret, x = tommer 16:9; eldre fastvare 45–68 %). Sideveis ±10 % (Epson US); Epson Europa oppgir ±13 %. Ved maks sideveis antatt ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -2701,9 +2706,12 @@
     "EP_PQ2010_EU",
     "EP_QL3000",
     "EP_PQ2220",
-    "EP_ELPLU03S_US"
+    "EP_ELPLU03S_US",
+    "EP_PQ2010_SPEC",
+    "EP_PQ2010_FW",
+    "EP_ELPLX02_US"
    ],
-   "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
+   "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±64 % V fra fastvare 1.60 (Epsons spec Rev.05 og Epson Europa; Epson AU og eldre spec ±58 %). Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
   },
   {
    "merke": "Epson",
@@ -2722,8 +2730,9 @@
    "linseforskyvning": {
     "definisjon": "% av bildehoyde (V)",
     "generelt": {
-     "vertikal_pct": 58,
-     "horisontal_pct": 16
+     "vertikal_pct": 64,
+     "horisontal_pct": 16,
+     "merknad": "±64 % V / ±16 % H fra fastvare 1.60 (eldre fastvare ±58 % V)."
     },
     "per_linse": [
      {
@@ -2737,9 +2746,10 @@
        "ELPLM11",
        "ELPLL08"
       ],
-      "vertikal_maks_pct": 58,
+      "vertikal_maks_pct": 64,
       "horisontal_pct": 16,
-      "vertikal_ved_maks_horisontal_pct": 33
+      "vertikal_ved_maks_horisontal_pct": 33,
+      "merknad": "±64 % V fra fastvare 1.60 (Epsons spec Rev.05, Epson Europa); eldre fastvare ±58 %."
      },
      {
       "linser": [
@@ -2748,17 +2758,20 @@
        "ELPLW05",
        "ELPLM08"
       ],
-      "vertikal_maks_pct": 18,
+      "vertikal_maks_pct": 25,
       "horisontal_pct": 6,
       "vertikal_ved_maks_horisontal_pct": 0,
-      "merknad": "Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
+      "merknad": "±25 % V fra fastvare 1.60 (eldre: ±18 %). Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %."
      },
      {
       "linser": [
        "ELPLX02-familien"
       ],
-      "vertikal_maks_pct": null,
-      "merknad": "kun figur"
+      "vertikal_maks_pct": 75,
+      "vertikal_min_pct": 45,
+      "horisontal_pct": 10,
+      "vertikal_ved_maks_horisontal_pct": 50,
+      "merknad": "UST: bildesenteret ligger 45–75 % av bildehøyden over linseaksen fra fastvare 1.60 (Epson: bunnkant +0,31x / −0,06x cm fra linsesenteret, x = tommer 16:9; eldre fastvare 45–68 %). Sideveis ±10 % (Epson US); Epson Europa oppgir ±13 %. Ved maks sideveis antatt ingen flytting opp fra grunnstillingen (maks 50 %)."
      }
     ]
    },
@@ -2770,9 +2783,13 @@
     "EP_PQ2010_EU",
     "EP_QL3000",
     "EP_PQ2220",
-    "EP_ELPLU03S_US"
+    "EP_ELPLU03S_US",
+    "EP_PQ2010_SPEC",
+    "EP_PQ2010_FW",
+    "EP_ELPLX02_US",
+    "EP_PQ2008_EU"
    ],
-   "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±58 % V (Epson AU/SG); Epson Europa oppgir ±64 %. Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
+   "merknad": "Kabinett 545 x 164 x 436 mm (som PU2010). Formler som PQ2200 (samme 1,04\" 16:9-panel, bekreftet i Epsons EH-QL3000-spec). Forskyvning ±64 % V fra fastvare 1.60 (Epsons spec Rev.05 og Epson Europa; Epson AU og eldre spec ±58 %). Fremspring fra PU2010-tabellen (samme kabinett, utledet)."
   },
   {
    "merke": "Panasonic",
@@ -2983,6 +3000,237 @@
     "BA_G100_MAN_SHIFT"
    ],
    "merknad": "Etterfølger for UDX-4K40 FLEX (Barco). 0,96\" WUXGA-DMD med pikselskift til 3840 × 2400, derfor linsegruppen for UDX-W/HDX."
+  },
+  {
+   "merke": "Panasonic",
+   "modell": "PT-HTQ20",
+   "familie": "Panasonic PT-RQ45K/RZ44K (0,96\" WUXGA, 16:10)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 20000,
+   "lumen_merknad": "Målt med ET-D3LES250; 21 000 lm senter. 4K (3840 × 2400) via Quad Pixel Drive.",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "1-chip DLP RGB-laser",
+   "linsefatning": "Panasonic ET-D75LE / ET-D3LE (3-chip DLP)",
+   "linseforskyvning": {
+    "definisjon": "andel av bildehoyde V / bildebredde H fra standardposisjon (linseakse i bildesenter)",
+    "generelt": {
+     "vertikal_pct": 55,
+     "horisontal_pct": 20
+    },
+    "per_linse": [
+     {
+      "linser": [
+       "ET-D75LE6",
+       "ET-D3LEW60",
+       "ET-D3LEW600"
+      ],
+      "vertikal_pct": 44,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D3LEW200",
+       "ET-D3LEW201"
+      ],
+      "vertikal_pct": 48,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D3LEW300"
+      ],
+      "vertikal_pct": 44,
+      "horisontal_pct": 15
+     },
+     {
+      "linser": [
+       "ET-D75LE50",
+       "ET-D3LEW50"
+      ],
+      "vertikal_pct": 0,
+      "horisontal_pct": 0,
+      "merknad": "Linseforskyvning kan ikke brukes"
+     },
+     {
+      "linser": [
+       "ET-D75LE95"
+      ],
+      "vertikal_maks_pct": 78,
+      "vertikal_min_pct": 68,
+      "horisontal_pct": 12,
+      "merknad": "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis."
+     },
+     {
+      "linser": [
+       "ET-D3LEU100",
+       "ET-D3LEU101"
+      ],
+      "vertikal_pct": 55,
+      "horisontal_pct": 0,
+      "merknad": "Sideveis +25 % til én side og 0 % til den andre (Panasonic). Kalkulatoren regner sideveis likt begge veier og sjekker derfor mot 0 %."
+     }
+    ]
+   },
+   "vekt_kg": 38.7,
+   "vekt_merknad": "uten linse (Panasonics spec-tabell og B&H; Panasonics sammendrag sier 38,0 kg)",
+   "status": "bekreftet",
+   "linsefremspring_ukjent": true,
+   "kilder": [
+    "PA_HTQ20_SPEC",
+    "PA_HTQ20_WEB",
+    "PA_D3LET30",
+    "PA_LE95"
+   ],
+   "merknad": "1-chip DLP med RGB-laser, levering fra 4. kvartal 2026 (Panasonic Europa). Samme kastforhold som RQ45K/RZ44K (Panasonics ET-D3LET30-spec 03/2026), og Panasonic oppgir de nye D3-linsene og ET-D75LE95. Linsefremspring (L1) er ikke publisert for HTQ20, så avstanden regnes fra linsefronten (speilflaten for ET-D75LE95), også med «Kabinettfront»."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-N4K45 RGB",
+   "familie": "Barco QDX-N4K RGB (TLD+)",
+   "opplosning_px": [
+    4096,
+    2176
+   ],
+   "aspekt": "1.88:1",
+   "lumen": 34000,
+   "lumen_merknad": "ANSI; 36 500 senter, 38 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.",
+   "panel_diagonal_tommer": 0.98,
+   "teknologi": "3-chip DLP RGB-laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 76,
+   "vekt_merknad": "Barcos produktside 76 kg; Barco-manualen og ProjectorCentral 74 kg (høyeste brukt)",
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXN4K45RGB",
+    "BA_QDXN4K45RGB_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Barcos QDX-linseliste: TLD+ 6.93-10.3 kan ikke brukes på RGB-modellene (lasersikkerhet), og de faste TLD+ 0.73 og 1.2 står ikke i lista. N4K-manualens spec-side nevner 0,73:1 og 1,2:1, men det finnes ingen kastforhold for dem på 0,98\" her, så de er ikke med. QDX-manualen oppgir litt andre kastforhold for 0,98\" enn Barcos linsesider (f.eks. 0,36 mot 0,38 for UST-linsen); linsesidenes tall er brukt."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-4K35",
+   "familie": "Barco QDX (TLD+)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 31000,
+   "lumen_merknad": "ANSI; 33 000 senter, 35 000 ISO. 4K UHD (3840 × 2400) via pikselskift.",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 77.5,
+   "vekt_merknad": null,
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDX4K35",
+    "BA_QDX4K35_MAN",
+    "BA_QDX4K35_SPEC",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Etterfølger for UDX-4K32 (Barco). 0,96\" WUXGA-DMD med pikselskift til 3840 × 2400, derfor linsegruppen for UDX-W/HDX. Barcos eldre spec-ark (27.11.2025) oppga +130 % opp; manualen, produktsiden og nytt spec-ark (12/2026) oppgir +160 %."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-W45",
+   "familie": "Barco QDX (TLD+)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 41000,
+   "lumen_merknad": "ANSI; 43 000 senter, 45 000 ISO.",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 77.5,
+   "vekt_merknad": null,
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXW45",
+    "BA_QDXW45_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Samme kabinett og linser som QDX-4K45, uten pikselskift."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-W35",
+   "familie": "Barco QDX (TLD+)",
+   "opplosning_px": [
+    1920,
+    1200
+   ],
+   "aspekt": "16:10",
+   "lumen": 31000,
+   "lumen_merknad": "ANSI; 33 000 senter, 35 000 ISO.",
+   "panel_diagonal_tommer": 0.96,
+   "teknologi": "3-chip DLP laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 77.5,
+   "vekt_merknad": null,
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXW35",
+    "BA_QDXW35_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Samme kabinett og linser som QDX-4K35, uten pikselskift."
   }
  ],
  "linser": [
@@ -6845,7 +7093,8 @@
       0.39
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_040",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -6864,7 +7113,7 @@
       0.42
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_040"
      ]
     },
     {
@@ -6883,7 +7132,7 @@
       0.38
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_040",
       "BA_QDX_LENSES"
      ]
     }
@@ -6891,7 +7140,7 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_040",
     "BA_QDX_LENSES"
    ],
    "merknad": "QDX-manual oppgir 0,36 for N4K 0,98\" og 0,39 for W/4K-UHD 0,96\"",
@@ -6921,7 +7170,8 @@
       0.88
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_068",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -6940,7 +7190,7 @@
       0.93
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_068"
      ]
     },
     {
@@ -6959,7 +7209,7 @@
       0.82
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_068",
       "BA_QDX_LENSES"
      ]
     }
@@ -6967,7 +7217,7 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_068",
     "BA_QDX_LENSES"
    ],
    "merknad": "QDX-manual: 0,63-0,83 (0,98\")",
@@ -6997,7 +7247,8 @@
       1.25
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_U085",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7016,7 +7267,7 @@
       1.33
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_U085"
      ]
     },
     {
@@ -7035,7 +7286,7 @@
       1.16
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_U085",
       "BA_QDX_LENSES"
      ]
     }
@@ -7043,7 +7294,7 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_U085",
     "BA_QDX_LENSES"
    ],
    "merknad": null,
@@ -7073,7 +7324,8 @@
       1.5
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_U116",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7092,7 +7344,7 @@
       1.6
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_U116"
      ]
     },
     {
@@ -7111,7 +7363,7 @@
       1.4
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_U116",
       "BA_QDX_LENSES"
      ]
     }
@@ -7119,10 +7371,10 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_U116",
     "BA_QDX_LENSES"
    ],
-   "merknad": "Forhandlere: 1,16-1,49 WU / 1,24-1,56 WQ. Barco viser også en 'TLD+ Ultra 1.16-1.49' (annet delenr. ukjent).",
+   "merknad": "Forhandlere: 1,16-1,49 WU / 1,24-1,56 WQ. Barcos linseside kaller den nå «TLD+ Ultra» (samme delenr. R9862005).",
    "linseforskyvning": "Ikke publisert per linse. Prosjektor: UDX -100/+130 % V, ±40 % H 'avhengig av linse'. HDX: -30/+120 % V, ±40 % H for zoomlinser."
   },
   {
@@ -7149,7 +7401,8 @@
       1.89
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_139",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7168,7 +7421,7 @@
       2.03
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_139"
      ]
     },
     {
@@ -7187,7 +7440,7 @@
       1.75
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_139",
       "BA_QDX_LENSES"
      ]
     }
@@ -7195,7 +7448,7 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_139",
     "BA_QDX_LENSES"
    ],
    "merknad": "Forhandler: 1,48-2,0 WQ",
@@ -7225,7 +7478,8 @@
       2.55
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_187",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7244,7 +7498,7 @@
       2.73
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_187"
      ]
     },
     {
@@ -7263,7 +7517,7 @@
       2.4
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_187",
       "BA_QDX_LENSES"
      ]
     }
@@ -7271,10 +7525,10 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_187",
     "BA_QDX_LENSES"
    ],
-   "merknad": "Barcos UDX-4K40-produktside oppgir både 1,89-2,55 og 1,87-2,56 (WU)",
+   "merknad": "Barcos linseside oppgir både 1,89-2,55 (tittel, brukt her) og 1,87-2,56 (WU)",
    "linseforskyvning": "Ikke publisert per linse. Prosjektor: UDX -100/+130 % V, ±40 % H 'avhengig av linse'. HDX: -30/+120 % V, ±40 % H for zoomlinser."
   },
   {
@@ -7301,7 +7555,8 @@
       4.13
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_256",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7320,7 +7575,7 @@
       4.43
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_256"
      ]
     },
     {
@@ -7339,7 +7594,7 @@
       3.91
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_256",
       "BA_QDX_LENSES"
      ]
     }
@@ -7347,7 +7602,7 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_256",
     "BA_QDX_LENSES"
    ],
    "merknad": "Forhandler: 2,56-4,17 WU / 2,73-4,43 WQ",
@@ -7377,7 +7632,8 @@
       6.97
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_417",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7396,7 +7652,7 @@
       7.46
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_417"
      ]
     },
     {
@@ -7415,7 +7671,7 @@
       6.52
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_417",
       "BA_QDX_LENSES"
      ]
     }
@@ -7423,7 +7679,7 @@
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_417",
     "BA_QDX_LENSES"
    ],
    "merknad": null,
@@ -7453,7 +7709,8 @@
       10.21
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_693",
+      "BA_QDX_LENSES"
      ]
     },
     {
@@ -7472,7 +7729,7 @@
       11.03
      ],
      "kilde": [
-      "BA_UDX4K40"
+      "BA_TLDP_693"
      ]
     },
     {
@@ -7491,15 +7748,18 @@
       9.66
      ],
      "kilde": [
-      "BA_UDX4K40",
+      "BA_TLDP_693",
       "BA_QDX_LENSES"
+     ],
+     "ikke_for_familie": [
+      "Barco QDX-N4K RGB (TLD+)"
      ]
     }
    ],
    "avstand_maales_fra": "Ikke oppgitt i Barcos nåværende dokumentasjon; Barco henviser til lens calculator (±5 % toleranse). Eldre Barco TLD-formeldokument (2006) målte PD fra kabinettfront/ringen rundt linsen (SLM). UDX laseravstandsmåler måler fra prosjektorens front. Barco publiserer ikke offset b - behandles som b=0 (ren kastforhold x bredde).",
    "status": "bekreftet",
    "kilder": [
-    "BA_UDX4K40",
+    "BA_TLDP_693",
     "BA_QDX_LENSES"
    ],
    "merknad": "Ikke for QDX N4K RGB (lasersikkerhet). Forhandler: 7,39-10,8 WQ",
@@ -8521,8 +8781,8 @@
    "url": "https://ap.pnd.panasonic.com/th/en/download-specifications/139"
   },
   {
-   "id": "BA_UDX4K40",
-   "url": "https://www.barco.com/en/product/udx-4k40"
+   "id": "BA_UDX4K40_SPEC",
+   "url": "https://assets.barco.com/asset/419afe41-6df9-4e12-8bf2-facb0e498367/UDX-4K40-FLEX-en-Spec-sheet.pdf"
   },
   {
    "id": "BA_UDX4K40_MAN",
@@ -8643,6 +8903,42 @@
   {
    "id": "BA_TLD067",
    "url": "https://www.barco.com/nl/support/tld-067"
+  },
+  {
+   "id": "BA_TLDP_040",
+   "url": "https://www.barco.com/en/product/tld-plus-040"
+  },
+  {
+   "id": "BA_TLDP_068",
+   "url": "https://www.barco.com/en/product/tld-plus-068---087"
+  },
+  {
+   "id": "BA_TLDP_U085",
+   "url": "https://www.barco.com/en/product/tld-plus-ultra-085-124"
+  },
+  {
+   "id": "BA_TLDP_U116",
+   "url": "https://www.barco.com/en/product/tld-ultra-116-149"
+  },
+  {
+   "id": "BA_TLDP_139",
+   "url": "https://www.barco.com/en/product/tld-plus-139---187"
+  },
+  {
+   "id": "BA_TLDP_187",
+   "url": "https://www.barco.com/en/product/tld-plus-187---256"
+  },
+  {
+   "id": "BA_TLDP_256",
+   "url": "https://www.barco.com/en/product/tld-plus-256---417"
+  },
+  {
+   "id": "BA_TLDP_417",
+   "url": "https://www.barco.com/en/product/tld-417---695"
+  },
+  {
+   "id": "BA_TLDP_693",
+   "url": "https://www.barco.com/en/product/tld-693---103"
   },
   {
    "id": "PA_RQ22K_SPEC",
@@ -8813,6 +9109,18 @@
    "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=40780&cc=XE&lc=en"
   },
   {
+   "id": "EP_PQ2010_SPEC",
+   "url": "https://download3.ebz.epson.net/dsc/f/03/00/17/79/05/27c87f55a0e8ede25a29989a161e88ed538d8fb4/Specifications_EBPQ2010BW_EBPQ2008BW_EN_Rev05.pdf"
+  },
+  {
+   "id": "EP_PQ2010_FW",
+   "url": "https://updater.projector.epson.biz/v1/firmware/history?lg2=EN&hc=XCNQ"
+  },
+  {
+   "id": "EP_PQ2008_EU",
+   "url": "https://neon.epson-europe.com/content/open/datasheet.php?id=40786&cc=XE&lc=en"
+  },
+  {
    "id": "EP_QL3000",
    "url": "https://download3.ebz.epson.net/dsc/f/03/00/16/09/83/8905646ca3f52458bbed9a76e24b23a2c04b7b65/Specifications_EHQL3000B_EN_Rev00.pdf"
   },
@@ -8831,6 +9139,14 @@
   {
    "id": "PA_RQ45K_KAT",
    "url": "https://docs.connect.panasonic.com/projector/download/catalog/pdf/PT-RQ45K_Series_ctlg_en.pdf"
+  },
+  {
+   "id": "PA_HTQ20_SPEC",
+   "url": "https://ap.pnd.panasonic.com/sg/en/download-specifications/35"
+  },
+  {
+   "id": "PA_HTQ20_WEB",
+   "url": "https://docs.connect.panasonic.com/projector/products/htq20/"
   },
   {
    "id": "PA_RZ44K_SPEC",
@@ -8911,6 +9227,42 @@
   {
    "id": "BA_QDX4K45_MAN",
    "url": "https://www.barco.com/manuals/R5917033/vplnd3ze99kz.html"
+  },
+  {
+   "id": "BA_QDXN4K45RGB",
+   "url": "https://www.barco.com/en/product/qdx-n4k45-rgb"
+  },
+  {
+   "id": "BA_QDXN4K45RGB_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/z54zsi4enfoq.html"
+  },
+  {
+   "id": "BA_QDX4K35",
+   "url": "https://www.barco.com/en/product/qdx-4k35"
+  },
+  {
+   "id": "BA_QDX4K35_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/rhb3ll7796o3.html"
+  },
+  {
+   "id": "BA_QDX4K35_SPEC",
+   "url": "https://assets.barco.com/asset/257fa790-f8be-47b1-b570-32fafc7bf6c0/QDX-4K35-en-Spec-sheet.pdf"
+  },
+  {
+   "id": "BA_QDXW45",
+   "url": "https://www.barco.com/en/product/qdx-w45"
+  },
+  {
+   "id": "BA_QDXW45_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/ae6qr1lx6pwo.html"
+  },
+  {
+   "id": "BA_QDXW35",
+   "url": "https://www.barco.com/en/product/qdx-w35"
+  },
+  {
+   "id": "BA_QDXW35_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/k6icd092b0tm.html"
   }
  ]
 }

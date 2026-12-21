@@ -15,6 +15,7 @@ GR={
  'Barco G100 (GC-linser)':'Barco G100 (WUXGA 0,96")',
  'Barco F80 (GLD/FLD/FLDX)':'Barco F80 (0,67" WQXGA+)',
  'Barco QDX (TLD+)':'Barco UDX-W / HDX (WUXGA 0,96")',   # egen gruppe: de faste TLD+-linsene passer ikke på QDX
+ 'Barco QDX-N4K RGB (TLD+)':'Barco 0,98" DMD (QDX-N4K, 2K/4K)',   # egen gruppe: TLD+ 6.93-10.3 er ikke tillatt på RGB-modellene
 }
 alle=set(c['projektorfamilie'] for l in d['linser'] for c in l['kompatibilitet'])
 # Projektorfamilier som deler formler med en gruppe, men der enkelte linser ikke passer (kompatibilitet[].ikke_for_familie,
@@ -77,6 +78,7 @@ for p in d['projektorer']:
     P.append({'m':p['merke'],'n':p['modell'],'g':g,'res':p['opplosning_px'],'asp':p['aspekt'],'lm':p['lumen'],'lmNote':p.get('lumen_merknad'),
       'panel':p.get('panel_diagonal_tommer'),'kg':p.get('vekt_kg'),'kgNote':p.get('vekt_merknad'),'shift':shift(p['linseforskyvning'].get('generelt') or {}),'ls':ps,
       'frem':frem(p),'L1':p.get('linsefremspring_L1_m_per_linse'),'st':p.get('status'),'note':p.get('merknad'),'k':p.get('kilder') or []})
+    if p.get('linsefremspring_ukjent'): P[-1]['L1ukjent']=True   # linsefremspring ikke publisert for kabinettet (f.eks. PT-HTQ20)
 for p in P:
     n=sum(1 for l in L if p['g'] in l['f'])
     print(p['n'],'linser:',n,'shift-linser:',len(p['ls']))

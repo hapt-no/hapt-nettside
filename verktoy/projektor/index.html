@@ -221,6 +221,7 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; }
   var mmTekst = function (m) { return tall(m * 1000, Math.abs(m) < 0.001 ? 1 : 0); };
   // Linsens fremspring fra kabinettfronten (m). Negativt for speillinser: avstanden gjelder speilflaten, og kabinettfronten står nærmere lerretet.
   function fremspring(p, l) {
+    if (p.L1ukjent) return null;                        // ikke publisert for dette kabinettet (PT-HTQ20)
     if (p.L1 && p.L1[l.n] != null) return p.L1[l.n];   // egen tabell for prosjektoren (PT-RZ31K)
     if (l.L1 != null) return l.L1;
     if (l.frem && p.frem && l.frem[p.frem] != null) return l.frem[p.frem] / 1000;
@@ -270,7 +271,7 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; }
       res.push([T('Bredde ved denne avstanden', 'Width at this distance'), m2(Math.min(bv, bt)) + ' – ' + m2(Math.max(bv, bt)) + T(' (hele feltet)', ' (full area)')]);
     }
     $('linseNote').textContent = [l.type ? T('Type: ', 'Type: ') + dt(l.type) + '.' : '', l.ref ? T('Avstand måles fra: ', 'Distance measured from: ') + dt(l.ref) : '', dt(l.f[p.g].note) || ''].filter(Boolean).join(' ');
-    $('refTekst').textContent = !kab ? '' : fr == null ? T('Fremspring er ikke oppgitt for denne linsen, så avstanden gjelder linsefronten.', 'Protrusion is not stated for this lens, so the distance is from the lens front.') :
+    $('refTekst').textContent = !kab ? '' : fr == null ? (p.L1ukjent ? (speil(l.L1) ? T('Fremspring er ikke oppgitt for denne prosjektoren, så avstanden gjelder speilflaten (se «Avstand måles fra»).', 'Protrusion is not stated for this projector, so the distance is from the mirror surface (see “Distance measured from”).') : T('Fremspring er ikke oppgitt for denne prosjektoren, så avstanden gjelder linsefronten.', 'Protrusion is not stated for this projector, so the distance is from the lens front.')) : T('Fremspring er ikke oppgitt for denne linsen, så avstanden gjelder linsefronten.', 'Protrusion is not stated for this lens, so the distance is from the lens front.')) :
       speil(fr) ? T('Speillinse: kabinettfronten står ', 'Mirror lens: the chassis front is ') + mmTekst(-fr) + T(' mm nærmere lerretet enn speilflaten (datablad; mål gjerne selv).', ' mm closer to the screen than the mirror surface (data sheet; worth measuring yourself).') :
       fr < 0 ? T('Linsen ligger ', 'The lens sits ') + mmTekst(-fr) + T(' mm innenfor kabinettfronten (datablad; mål gjerne selv).', ' mm behind the chassis front (data sheet; worth measuring yourself).') :
       T('Linsen stikker ', 'The lens protrudes ') + mmTekst(fr) + T(' mm ut fra kabinettet (datablad; mål gjerne selv).', ' mm from the chassis (data sheet; worth measuring yourself).');
@@ -316,7 +317,7 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     var dL = Lz;
     if (modus === 'avstand') res.push([T('Faktisk kastforhold', 'Actual throw ratio'), erFast || Math.abs(Lmax - Lmin) < 0.005 ? tall((Lz - tillegg) / fe.b, 3) : tall((Lz - tillegg) / fe.b, 3) + T(' ved valgt zoom (vid ', ' at chosen zoom (wide ') + tall((Lmin - tillegg) / fe.b, 3) + ', tele ' + tall((Lmax - tillegg) / fe.b, 3) + T(') ved denne bredden', ') at this width')]);
     else res.push([T('Faktisk kastforhold', 'Actual throw ratio'), tall((dL - tillegg) / fe.b, 3) + T(' (avstand / bredde på feltet)', ' (distance / width of the area)')]);
-    if (kab) res.push([T('Linsefremspring', 'Lens protrusion'), fr == null ? T('ukjent for denne linsen, ikke lagt til', 'unknown for this lens, not added') : fr < 0 ? mmTekst(-fr) + T(' mm trukket fra', ' mm subtracted') + (speil(fr) ? T(' (speillinse)', ' (mirror lens)') : '') : mmTekst(fr) + T(' mm lagt til', ' mm added')]);
+    if (kab) res.push([T('Linsefremspring', 'Lens protrusion'), fr == null ? (p.L1ukjent ? T('ukjent for denne prosjektoren, ikke lagt til', 'unknown for this projector, not added') : T('ukjent for denne linsen, ikke lagt til', 'unknown for this lens, not added')) : fr < 0 ? mmTekst(-fr) + T(' mm trukket fra', ' mm subtracted') + (speil(fr) ? T(' (speillinse)', ' (mirror lens)') : '') : mmTekst(fr) + T(' mm lagt til', ' mm added')]);
     res.push([T('Piksel på duken', 'Pixel on screen'), tall(fe.b * 1000 / p.res[0], 1) + ' mm (' + p.res[0] + ' × ' + p.res[1] + ')']);
 
     // Linseforskyvning: hvor mye bildesenteret ligger over/under og til siden for linsesenteret, i % av bildehøyde/-bredde
@@ -375,8 +376,10 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; }
     // Steg som gir ca. 12 rader fra halv til dobbel avstand
     var steg = [0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20], s = steg[0], fra = dNa * 0.5, til = dNa * 2;
     steg.forEach(function (x) { if (Math.abs((til - fra) / x - 12) < Math.abs((til - fra) / s - 12)) s = x; });
+    // Urimelig store mål (skrivefeil): større steg, så tabellen ikke får millioner av rader og fryser siden
+    if ((til - fra) / s > 10000) s = Math.pow(10, Math.ceil(Math.log10((til - fra) / 100)));
     var rader = [];
-    for (var d = Math.max(s, Math.ceil(fra / s - 1e-9) * s); d <= til + 1e-9; d += s) {
+    if (isFinite(til) && isFinite(s)) for (var d = Math.max(s, Math.ceil(fra / s - 1e-9) * s); d <= til + 1e-9; d += s) {
       d = Math.round(d * 1000) / 1000;
       var wv = bredde(d, F.a0, F.b0), wt = bredde(d, F.a1, F.b1), wz = bredde(d, Z.a, Z.b);
       if (wv == null && wt == null) continue;   // linsen når ikke fokus så nær

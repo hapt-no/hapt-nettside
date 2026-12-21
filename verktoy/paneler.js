@@ -36,11 +36,13 @@
     { id: 'univ-urpro39-ute', navn: 'Uniview UR Pro 3.9 ute', fam: 'urpro39-ute', b: 500, h: 500, px: 128, py: 128, kg: 9, maks: 175, snitt: 58.75, pitch: 3.906 },
 
     // Absen Polaris (absen.com / usabsen.com). PL2.5 Pro V10: 8,8 kg i siste datablad (V20221215), eldre 8,6 kg.
-    // PL V2-håndboka (avsnitt 4.2, to kopier): maks 14 PL2.5 Pro V2 og 14 PL2.9 Pro V2 50 × 50 per strømkabel 3 × 2,5 mm² ved 220 V (maksKjede).
+    // PL V2-håndboka (avsnitt 4.2, to kopier): maks 14 PL2.5 Pro V2, 14 PL2.9 Pro V2 50 × 50 og 7 PL2.9 Pro V2 50 × 100 per strømkabel 3 × 2,5 mm² ved 220 V (maksKjede).
+    // PL2.9 Pro V2 50 × 100: 13 kg og 610/204 W/m² i databladet (V20240914); håndboka sier 12,5 kg og 720/240 W/m².
     { id: 'absen-pl25pro-v2', navn: 'Absen PL2.5 Pro V2', b: 500, h: 500, px: 200, py: 200, kg: 7.8, maks: 170, snitt: 57.5, pitch: 2.5, maksKjede: 14 },
     { id: 'absen-pl25pro-v10', navn: 'Absen PL2.5 Pro V10', b: 500, h: 500, px: 200, py: 200, kg: 8.8, maks: 170, snitt: 57.5, pitch: 2.5 },
     { id: 'absen-pl29-v10', navn: 'Absen PL2.9 V10', b: 500, h: 500, px: 168, py: 168, kg: 8, maks: 135, snitt: 45, pitch: 2.976 },
-    { id: 'absen-pl29pro-v2', navn: 'Absen PL2.9 Pro V2', b: 500, h: 500, px: 168, py: 168, kg: 8, maks: 152.5, snitt: 51, pitch: 2.976, maksKjede: 14 },
+    { id: 'absen-pl29pro-v2-2h', navn: 'Absen PL2.9 Pro V2', fam: 'pl29pro-v2', b: 500, h: 1000, px: 168, py: 336, kg: 13, maks: 305, snitt: 102, pitch: 2.976, maksKjede: 7 },
+    { id: 'absen-pl29pro-v2', navn: 'Absen PL2.9 Pro V2', fam: 'pl29pro-v2', b: 500, h: 500, px: 168, py: 168, kg: 8, maks: 152.5, snitt: 51, pitch: 2.976, maksKjede: 14 },
     // PL3.9 Pro: inne og ute. V3 kom i desember 2025; databladet sier 11,5 kg for 50 × 100, produktsiden 12 kg (brukt her).
     // Pro V2 fra Absens datablad V20240517. Noen utleieark sier 16 kg for 50 × 100 (trolig 2 × 8 kg ved en feil).
     // PL V2-håndboka (avsnitt 4.2, to kopier): maks 7 PL3.9 Pro V2 50 × 100 og 14 50 × 50 per strømkabel ved 220 V (maksKjede).

@@ -15,7 +15,6 @@ window.HaptProjektorEN = {
   "Normal; 8400 lm Quiet. Med ELPLM15.": "Normal; 8,400 lm Quiet. With ELPLM15.",
   "Normal; 6300 lm Quiet. Med ELPLM15.": "Normal; 6,300 lm Quiet. With ELPLM15.",
   "Normal; 14000 lm Quiet. Spec-arket oppgir 1920x1080 per panel (4K via pikselskift).": "Normal; 14,000 lm Quiet. The spec sheet lists 1920x1080 per panel (4K via pixel shift).",
-  "kun figur": "figure only",
   "Normal; 11200 lm Quiet. Spec-arket oppgir 1920x1080 per panel (4K via pikselskift).": "Normal; 11,200 lm Quiet. The spec sheet lists 1920x1080 per panel (4K via pixel shift).",
   "Normal; 9100 lm Quiet. Spec-arket oppgir 1920x1080 per panel (4K via pikselskift).": "Normal; 9,100 lm Quiet. The spec sheet lists 1920x1080 per panel (4K via pixel shift).",
   "Med ET-D75LE8/LE10/LE20/LE30/LE40 (og D3-ekvivalenter)": "With ET-D75LE8/LE10/LE20/LE30/LE40 (and D3 equivalents)",
@@ -133,6 +132,7 @@ window.HaptProjektorEN = {
   "UST: bildesenteret ligger 50–67 % av bildehøyden over linseaksen (bunnkant 0 til 0,24x cm over linsesenteret, x = tommer), altså ca. 17 % opp fra grunnstillingen og ikke ned. Ca. 10 % sideveis; ved maks sideveis ingen flytting opp.": "UST: the image centre sits 50–67% of the image height above the lens axis (bottom edge 0 to 0.24x cm above the lens centre, x = inches), i.e. approx. 17% up from the home position and not down. Approx. 10% sideways; at max sideways no upward shift.",
   "43 600 lm senter": "43,600 lm centre",
   "43 600 lm senter; 4K via Quad Pixel Drive": "43,600 lm centre; 4K via Quad Pixel Drive",
+  "Målt med ET-D3LES250; 21 000 lm senter. 4K (3840 × 2400) via Quad Pixel Drive.": "Measured with ET-D3LES250; 21,000 lm centre. 4K (3840 × 2400) via Quad Pixel Drive.",
   "zoom 1.67-2.41": "zoom 1.67-2.41",
   "Speillinse (UST): bildesenteret ligger 68–78 % av bildehøyden over linseaksen (Panasonic: +68 % til +78 %; LE95-spec: ±5 % fra grunnstillingen). Ca. ±12 % sideveis.": "Mirror lens (UST): the image centre sits 68–78% of the image height above the lens axis (Panasonic: +68% to +78%; LE95 spec: ±5% from the home position). Approx. ±12% sideways.",
   "Speillinse (UST): bildesenteret ligger 69–84 % av bildehøyden over linseaksen (Panasonic: +69 % til +84 %; LE95-spec: 10 % opp / 5 % ned fra grunnstillingen). Ca. ±21 % sideveis.": "Mirror lens (UST): the image centre sits 69–84% of the image height above the lens axis (Panasonic: +69% to +84%; LE95 spec: 10% up / 5% down from the home position). Approx. ±21% sideways.",
@@ -144,6 +144,10 @@ window.HaptProjektorEN = {
   "UST: bildesenteret ligger 45–75 % av bildehøyden over linseaksen fra fastvare 1.60 (Epson: bunnkant +0,31x / −0,06x cm fra linsesenteret, x = tommer 16:9; eldre fastvare 45–68 %). Sideveis ±10 % (Epson US); Epson Europa oppgir ±13 %. Ved maks sideveis antatt ingen flytting opp fra grunnstillingen (maks 50 %).": "UST: the image centre is 45–75% of the image height above the lens axis from firmware 1.60 (Epson: bottom edge +0.31x / −0.06x cm from the lens centre, x = inches 16:9; older firmware 45–68%). Sideways ±10% (Epson US); Epson Europe states ±13%. At maximum sideways shift assumed no upward shift from the home position (max 50%).",
   "±25 % V fra fastvare 1.60 (eldre: ±18 %). Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %.": "±25% V from firmware 1.60 (older: ±18%). Sideways ±6% (Epson US ELPLU03S, EB-PQ); Epson Europe states ±8%.",
   "±64 % V fra fastvare 1.60 (Epsons oppdateringsinfo, japansk spec Rev.04, Epson Europa); eldre fastvare ±58 %.": "±64% V from firmware 1.60 (Epson's update information, Japanese spec Rev.04, Epson Europe); older firmware ±58%.",
-  "Sideveis ±6 % (Epson US ELPLU03S, EB-PQ); Epson Europa oppgir ±8 %.": "Sideways ±6% (Epson US ELPLU03S, EB-PQ); Epson Europe states ±8%.",
-  "ANSI; 43 000 senter, 45 000 ISO. 4K UHD (3840 × 2400) via pikselskift.": "ANSI; 43,000 centre, 45,000 ISO. 4K UHD (3840 × 2400) via pixel shift."
+  "±64 % V fra fastvare 1.60 (Epsons spec Rev.05, Epson Europa); eldre fastvare ±58 %.": "±64% V from firmware 1.60 (Epson's spec Rev.05, Epson Europe); older firmware ±58%.",
+  "ANSI; 43 000 senter, 45 000 ISO. 4K UHD (3840 × 2400) via pikselskift.": "ANSI; 43,000 centre, 45,000 ISO. 4K UHD (3840 × 2400) via pixel shift.",
+  "ANSI; 36 500 senter, 38 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 36,500 centre, 38,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
+  "ANSI; 33 000 senter, 35 000 ISO. 4K UHD (3840 × 2400) via pikselskift.": "ANSI; 33,000 centre, 35,000 ISO. 4K UHD (3840 × 2400) via pixel shift.",
+  "ANSI; 43 000 senter, 45 000 ISO.": "ANSI; 43,000 centre, 45,000 ISO.",
+  "ANSI; 33 000 senter, 35 000 ISO.": "ANSI; 33,000 centre, 35,000 ISO."
 };
