@@ -149,5 +149,11 @@ window.HaptProjektorEN = {
   "ANSI; 36 500 senter, 38 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 36,500 centre, 38,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
   "ANSI; 33 000 senter, 35 000 ISO. 4K UHD (3840 × 2400) via pikselskift.": "ANSI; 33,000 centre, 35,000 ISO. 4K UHD (3840 × 2400) via pixel shift.",
   "ANSI; 43 000 senter, 45 000 ISO.": "ANSI; 43,000 centre, 45,000 ISO.",
-  "ANSI; 33 000 senter, 35 000 ISO.": "ANSI; 33,000 centre, 35,000 ISO."
+  "ANSI; 33 000 senter, 35 000 ISO.": "ANSI; 33,000 centre, 35,000 ISO.",
+  "ANSI; 32 000 senter, 34 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 32,000 centre, 34,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
+  "ANSI; 24 000 senter, 25 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 24,000 centre, 25,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
+  "ANSI; 38 500 senter, 40 000 ISO (manualen: 35 000 ANSI, 37 500 senter). Native DC 4K (4096 × 2176) med laserfosfor.": "ANSI; 38,500 centre, 40,000 ISO (the manual: 35,000 ANSI, 37,500 centre). Native DC 4K (4096 × 2176) with laser phosphor.",
+  "ANSI; 33 000 senter, 35 000 ISO. Native DC 4K (4096 × 2176) med laserfosfor.": "ANSI; 33,000 centre, 35,000 ISO. Native DC 4K (4096 × 2176) with laser phosphor.",
+  "ANSI; 24 000 senter, 25 000 ISO (manualen: 21 000 ANSI, 23 000 senter). Native DC 4K (4096 × 2176) med laserfosfor.": "ANSI; 24,000 centre, 25,000 ISO (the manual: 21,000 ANSI, 23,000 centre). Native DC 4K (4096 × 2176) with laser phosphor.",
+  "UST fast, 0.308": "UST fixed, 0.308"
 };

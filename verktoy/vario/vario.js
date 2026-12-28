@@ -5,7 +5,8 @@
 // Vario 32 har også hjørnesett 210 × 180 og 210 × 160 (kortere loddrette ben) og 78 × 78; Vario 64 bare 210 × 210.
 // Utleiesett (Graeske) går opp med denne modellen. Det hjørnesettet som gir færrest elementer velges, ved likt antall 210 × 210.
 // 16:10-breddene 282, 378 (Vario 32) og 372, 484, 708 (Vario 64) er ikke hele 5 cm, så de trenger tilpasningselementer
-// som ikke står i elementlista (426 går opp med 110 + 106). For dem brukes Stumpfls mål og vekt, tilpasningselementet regnes ut av rammemålet og merkes som ikke bekreftet.
+// som ikke står i elementlista (426 går opp med 110 + 106). For dem brukes Stumpfls mål og vekt, tilpasningselementet regnes ut av rammemålet
+// og merkes som ikke bekreftet, unntatt når lengden står i bareStandard (378 = 105 + 110 + 58 + 105).
 (function (root) {
   'use strict';
 
@@ -24,6 +25,8 @@
       // 35 cm: Graeske utleiesett 320 × 245 (2 × 35 på grunnramme 210 × 210) og etha.de (BVS-X035)
       // 106 cm: etha.de (BVS-X106) og Graeske utleiesett 184 × 141 (2 × 106 på hjørnesett 78 × 78); fyller 426 × 270 (110 + 106)
       deler: [110, 106, 100, 90, 85, 80, 70, 65, 60, 45, 35, 30],
+      // 58 cm: etha.de (BVS-X058) og Huss (BVT-X058). Bekreftet, men brukes bare i 16:10-størrelsen 378 × 240, ikke i avrundingen.
+      bareStandard: [58],
       sikker: true,
       maks: [450, 335],
       midtstotte: 500, midtbein: 600,
@@ -33,7 +36,8 @@
     64: {
       navn: 'Vario 64', profil: '64 × 32 mm', kant: 10,
       // 50 cm: Graeske utleiesett 650 × 370 (4 × 110 + 2 × 50 på grunnramme 210 × 210) og etha.de (BVV-X050)
-      deler: [110, 100, 90, 85, 80, 70, 65, 60, 50, 45, 30],
+      // 40 cm: etha.de (BVW-X040) og Huss Licht & Ton (BVV-X040). Brukes der den gir færre elementer eller flere 110-elementer (se RESERVE).
+      deler: [110, 100, 90, 85, 80, 70, 65, 60, 50, 45, 40, 30],
       sikker: false,
       maks: [1200, 600],
       midtstotte: 700, midtbein: 700,
@@ -62,23 +66,29 @@
     { navn: 'AT32', hoyde: 320, min: 6, maks: 113, profil: [32] },
     { navn: 'AT32/64', hoyde: 430, min: 9, maks: 146, profil: [32, 64] },
     { navn: 'AT48', hoyde: 415, min: 9, maks: 161, profil: [64] },
-    { navn: 'AT64', hoyde: 550, min: 9, maks: 176, profil: [64] }
+    { navn: 'AT64', hoyde: 550, min: 9, maks: 176, profil: [64] },
+    // SHIFT-bein (Stumpfls manual og datablad, avweibel.ch): står sist, så de bare velges der de vanlige ikke rekker
+    { navn: 'T32-SHIFT', hoyde: 283, min: 5, maks: 125, profil: [32, 64] },
+    { navn: 'AT64-SHIFT', hoyde: 550, min: 9, maks: 194, profil: [64] }
   ];
 
   // Finn færrest mulig elementer som fyller lengden nøyaktig (i cm). Ved likt antall: flest 110-elementer.
-  // Tabellen (antall, antall 110, siste element per lengde) huskes per elementliste, så store mål ikke låser siden.
+  // Er det fortsatt likt, velges oppskriften med færrest RESERVE-elementer (Vario 64-elementet på 40 cm, lagt inn 28.12.2026),
+  // så oppskriftene fra før bare endres der 40 cm gir færre elementer, flere 110-elementer eller et mål som ellers ikke går opp.
+  // Tabellen (antall, antall 110, antall reserve, siste element per lengde) huskes per elementliste, så store mål ikke låser siden.
+  var RESERVE = [40];
   var fyllTabell = {};
   function fyll(lengde, deler) {
     if (lengde === 0) return [];
     if (!(lengde > 0) || lengde % 1) return null;
-    var key = deler.join(','), T = fyllTabell[key] || (fyllTabell[key] = { n: [0], n110: [0], sist: [0] });
+    var key = deler.join(','), T = fyllTabell[key] || (fyllTabell[key] = { n: [0], n110: [0], nr: [0], sist: [0] });
     for (var l = T.n.length; l <= lengde; l++) {
-      T.n[l] = Infinity; T.n110[l] = 0; T.sist[l] = 0;
+      T.n[l] = Infinity; T.n110[l] = 0; T.nr[l] = 0; T.sist[l] = 0;
       for (var i = 0; i < deler.length; i++) {
         var d = deler[i];
         if (d > l || T.n[l - d] === Infinity) continue;
-        var kn = T.n[l - d] + 1, k110 = T.n110[l - d] + (d === 110 ? 1 : 0);
-        if (kn < T.n[l] || (kn === T.n[l] && k110 > T.n110[l])) { T.n[l] = kn; T.n110[l] = k110; T.sist[l] = d; }
+        var kn = T.n[l - d] + 1, k110 = T.n110[l - d] + (d === 110 ? 1 : 0), kr = T.nr[l - d] + (RESERVE.indexOf(d) >= 0 ? 1 : 0);
+        if (kn < T.n[l] || (kn === T.n[l] && (k110 > T.n110[l] || (k110 === T.n110[l] && kr < T.nr[l])))) { T.n[l] = kn; T.n110[l] = k110; T.nr[l] = kr; T.sist[l] = d; }
       }
     }
     if (T.n[lengde] === Infinity) return null;
@@ -227,7 +237,7 @@
 
     if (!bunn || !side) { res.feil = t('Klarer ikke å bygge den størrelsen.', 'Cannot build that size.'); return res; }
     // Tilpasningselementer som ikke står i elementlista (16:10-standardene): lengden er regnet ut, ikke bekreftet
-    res.ubekreftet = bunn.concat(side).filter(function (d, i, a) { return s.deler.indexOf(d) < 0 && a.indexOf(d) === i; });
+    res.ubekreftet = bunn.concat(side).filter(function (d, i, a) { return s.deler.indexOf(d) < 0 && (s.bareStandard || []).indexOf(d) < 0 && a.indexOf(d) === i; });
     if (res.ubekreftet.length) {
       var flere = res.ubekreftet.length > 1;
       res.advarsler.push(t('Denne størrelsen går ikke opp i hele 5 cm med de kjente elementlengdene. ' + (flere ? 'Tilpasningselementene på ' : 'Tilpasningselementet på ') + res.ubekreftet.join(' og ') + ' cm (merket ? på tegningen) er regnet ut av rammemålet, ikke bekreftet. Sjekk etikettene på delene.',
@@ -272,7 +282,7 @@
     var passer = bein.filter(function (b) { return b.profil.indexOf(p) >= 0 && uk >= b.min && uk <= b.maks; });
     res.bein = passer[0] || null;
     res.beinAntall = 2 + res.midtbein;
-    if (!res.bein) res.advarsler.push(t('Ingen standardbein gir ' + uk + ' cm til underkant. Høyeste er ' + (p === 32 ? 'AT32/64 (146 cm)' : 'AT64 (176 cm)') + '. Heng lerretet eller bygg det opp.', 'No standard leg gives ' + uk + ' cm to the bottom edge. The tallest is ' + (p === 32 ? 'AT32/64 (146 cm)' : 'AT64 (176 cm)') + '. Fly the screen or raise it on a riser.'));
+    if (!res.bein) res.advarsler.push(t('Ingen standardbein gir ' + uk + ' cm til underkant. Høyeste er ' + (p === 32 ? 'AT32/64 (146 cm)' : 'AT64-SHIFT (194 cm)') + '. Heng lerretet eller bygg det opp.', 'No standard leg gives ' + uk + ' cm to the bottom edge. The tallest is ' + (p === 32 ? 'AT32/64 (146 cm)' : 'AT64-SHIFT (194 cm)') + '. Fly the screen or raise it on a riser.'));
     res.overkant = uk + oh;
     return res;
   }

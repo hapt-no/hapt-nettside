@@ -80,6 +80,9 @@
     // Topaz: tallene fra de første databladene (TP2.6 juni 2023, TP1.9 mars 2024), som utleiefirmaer som kjøpte tidlig kan ha.
     // Nåværende datablad (februar 2026) sier mindre: TP2.6 8,0 kg og 140/70 W, TP1.9 8,3 kg og 140/70 W.
     { id: 'roe-tp19', navn: 'ROE Topaz TP1.9', b: 500, h: 500, px: 256, py: 256, kg: 8.3, maks: 160, snitt: 80, pitch: 1.953 },
+    // Topaz-C (buet): 8,5 kg hos ROE og CT. 160/80 W fra CTs utstyrsbrosjyre (07.2026); ROEs nåværende produktside sier 140/70 W.
+    { id: 'roe-tpc19', navn: 'ROE Topaz-C TP-C1.9', b: 500, h: 500, px: 256, py: 256, kg: 8.5, maks: 160, snitt: 80, pitch: 1.953,
+      merk: 'Topaz-C er den buede utgaven av Topaz (108 mm dyp, fra -20 til +20 grader).', merkEn: 'Topaz-C is the curved version of Topaz (108 mm deep, from -20 to +20 degrees).' },
     { id: 'roe-tp26', navn: 'ROE Topaz TP2.6', b: 500, h: 500, px: 192, py: 192, kg: 8.4, maks: 190, snitt: 95, pitch: 2.604 },
     // Vanish: gjennomsiktige. V8T er turnéutgaven (100 × 100 og 100 × 50).
     { id: 'roe-v8', navn: 'ROE Vanish V8', b: 1000, h: 500, px: 112, py: 56, kg: 6.5, maks: 320, snitt: 160, pitch: 8.93 },

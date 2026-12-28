@@ -1619,7 +1619,8 @@
      {
       "linser": [
        "ET-C1W300",
-       "ET-C1U100"
+       "ET-C1U100",
+       "ET-C1U090"
       ],
       "vertikal_pct": 50,
       "horisontal_pct": 23
@@ -1679,7 +1680,8 @@
      {
       "linser": [
        "ET-C1W300",
-       "ET-C1U100"
+       "ET-C1U100",
+       "ET-C1U090"
       ],
       "vertikal_pct": 50,
       "horisontal_pct": 23
@@ -2195,7 +2197,8 @@
      {
       "linser": [
        "ET-C1W300",
-       "ET-C1U100"
+       "ET-C1U100",
+       "ET-C1U090"
       ],
       "vertikal_pct": 50,
       "horisontal_pct": 23
@@ -2257,7 +2260,8 @@
      {
       "linser": [
        "ET-C1W300",
-       "ET-C1U100"
+       "ET-C1U100",
+       "ET-C1U090"
       ],
       "vertikal_pct": 50,
       "horisontal_pct": 23
@@ -3078,14 +3082,30 @@
    "vekt_kg": 38.7,
    "vekt_merknad": "uten linse (Panasonics spec-tabell og B&H; Panasonics sammendrag sier 38,0 kg)",
    "status": "bekreftet",
-   "linsefremspring_ukjent": true,
+   "linsefremspring_L1_m_per_linse": {
+    "ET-D75LE6": 0.216,
+    "ET-D3LEW10": 0.213,
+    "ET-D75LE20": 0.124,
+    "ET-D3LES250": 0.129,
+    "ET-D3LET30": 0.181,
+    "ET-D3LET40": 0.138,
+    "ET-D75LE8": 0.265,
+    "ET-D75LE50": 0.206,
+    "ET-D75LE95": -0.295,
+    "ET-D75LE100 / ET-D3LEU100 / ET-D3LEU101": 0.288,
+    "ET-D3LEW200 / ET-D3LEW201": 0.354,
+    "ET-D3LEW300": 0.27,
+    "ET-D3LEW600": 0.235
+   },
    "kilder": [
     "PA_HTQ20_SPEC",
     "PA_HTQ20_WEB",
     "PA_D3LET30",
-    "PA_LE95"
+    "PA_LE95",
+    "PA_HTQ20_SPECFILE",
+    "PA_HTQ20_OI"
    ],
-   "merknad": "1-chip DLP med RGB-laser, levering fra 4. kvartal 2026 (Panasonic Europa). Samme kastforhold som RQ45K/RZ44K (Panasonics ET-D3LET30-spec 03/2026), og Panasonic oppgir de nye D3-linsene og ET-D75LE95. Linsefremspring (L1) er ikke publisert for HTQ20, så avstanden regnes fra linsefronten (speilflaten for ET-D75LE95), også med «Kabinettfront»."
+   "merknad": "1-chip DLP med RGB-laser, levering fra 4. kvartal 2026 (Panasonic Europa). Samme kastforhold som RQ45K/RZ44K (Panasonics ET-D3LET30-spec 03/2026), og Panasonic oppgir de nye D3-linsene og ET-D75LE95. Linsefremspring (L1) per linse fra Panasonics HTQ20-spec (august 2026) og bruksanvisningen; Panasonic oppgir dem med D3-navnene (ET-D3LEW60, D3LES20, D3LET80, D3LEW50 for LE6, LE20, LE8, LE50). For ET-D75LE95 ligger kabinettfronten 0,295 m nærmere lerretet enn speilflaten."
   },
   {
    "merke": "Barco",
@@ -3231,6 +3251,191 @@
     "BA_G100_MAN_SHIFT"
    ],
    "merknad": "Samme kabinett og linser som QDX-4K35, uten pikselskift."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-N4K35 RGB",
+   "familie": "Barco QDX-N4K RGB (TLD+)",
+   "opplosning_px": [
+    4096,
+    2176
+   ],
+   "aspekt": "1.88:1",
+   "lumen": 30000,
+   "lumen_merknad": "ANSI; 32 000 senter, 34 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.",
+   "panel_diagonal_tommer": 0.98,
+   "teknologi": "3-chip DLP RGB-laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 76,
+   "vekt_merknad": "Barcos produktside og spec-ark 76 kg; Barco-manualen 74 kg (høyeste brukt)",
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXN4K35RGB",
+    "BA_QDXN4K35RGB_SPEC",
+    "BA_QDXN4K35RGB_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Barcos QDX-linseliste: TLD+ 6.93-10.3 kan ikke brukes på RGB-modellene (lasersikkerhet), og de faste TLD+ 0.73 og 1.2 står ikke i lista. N4K-manualens spec-side nevner 0,73:1 og 1,2:1, men det finnes ingen kastforhold for dem på 0,98\" her, så de er ikke med. QDX-manualen oppgir litt andre kastforhold for 0,98\" enn Barcos linsesider (f.eks. 0,36 mot 0,38 for UST-linsen); linsesidenes tall er brukt."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-N4K25 RGB",
+   "familie": "Barco QDX-N4K RGB (TLD+)",
+   "opplosning_px": [
+    4096,
+    2176
+   ],
+   "aspekt": "1.88:1",
+   "lumen": 23000,
+   "lumen_merknad": "ANSI; 24 000 senter, 25 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.",
+   "panel_diagonal_tommer": 0.98,
+   "teknologi": "3-chip DLP RGB-laser",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 76,
+   "vekt_merknad": "Barcos produktside og spec-ark 76 kg; Barco-manualen 74 kg (høyeste brukt)",
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXN4K25RGB",
+    "BA_QDXN4K25RGB_SPEC",
+    "BA_QDXN4K25RGB_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Barcos QDX-linseliste: TLD+ 6.93-10.3 kan ikke brukes på RGB-modellene (lasersikkerhet), og de faste TLD+ 0.73 og 1.2 står ikke i lista. N4K-manualens spec-side nevner 0,73:1 og 1,2:1, men det finnes ingen kastforhold for dem på 0,98\" her, så de er ikke med. QDX-manualen oppgir litt andre kastforhold for 0,98\" enn Barcos linsesider (f.eks. 0,36 mot 0,38 for UST-linsen); linsesidenes tall er brukt."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-N4K45",
+   "familie": "Barco QDX-N4K (TLD+)",
+   "opplosning_px": [
+    4096,
+    2176
+   ],
+   "aspekt": "1.88:1",
+   "lumen": 36000,
+   "lumen_merknad": "ANSI; 38 500 senter, 40 000 ISO (manualen: 35 000 ANSI, 37 500 senter). Native DC 4K (4096 × 2176) med laserfosfor.",
+   "panel_diagonal_tommer": 0.98,
+   "teknologi": "3-chip DLP laserfosfor",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 79,
+   "vekt_merknad": "Barcos produktside, spec-ark og manual",
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXN4K45",
+    "BA_QDXN4K45_SPEC",
+    "BA_QDXN4K45_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Laserfosfor-utgaven. Alle ni 0,98\"-linsene passer, også TLD+ 6.93-10.3 (Barcos installasjonsmanual sperrer den bare på RGB-modellene). QDX-manualen oppgir litt andre kastforhold for 0,98\" enn Barcos linsesider (f.eks. 0,36 mot 0,38 for UST-linsen); linsesidenes tall er brukt."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-N4K35",
+   "familie": "Barco QDX-N4K (TLD+)",
+   "opplosning_px": [
+    4096,
+    2176
+   ],
+   "aspekt": "1.88:1",
+   "lumen": 31000,
+   "lumen_merknad": "ANSI; 33 000 senter, 35 000 ISO. Native DC 4K (4096 × 2176) med laserfosfor.",
+   "panel_diagonal_tommer": 0.98,
+   "teknologi": "3-chip DLP laserfosfor",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 79,
+   "vekt_merknad": "Barcos produktside, spec-ark og manual",
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXN4K35",
+    "BA_QDXN4K35_SPEC",
+    "BA_QDXN4K35_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Laserfosfor-utgaven. Alle ni 0,98\"-linsene passer, også TLD+ 6.93-10.3 (Barcos installasjonsmanual sperrer den bare på RGB-modellene). QDX-manualen oppgir litt andre kastforhold for 0,98\" enn Barcos linsesider (f.eks. 0,36 mot 0,38 for UST-linsen); linsesidenes tall er brukt."
+  },
+  {
+   "merke": "Barco",
+   "modell": "QDX-N4K25",
+   "familie": "Barco QDX-N4K (TLD+)",
+   "opplosning_px": [
+    4096,
+    2176
+   ],
+   "aspekt": "1.88:1",
+   "lumen": 23000,
+   "lumen_merknad": "ANSI; 24 000 senter, 25 000 ISO (manualen: 21 000 ANSI, 23 000 senter). Native DC 4K (4096 × 2176) med laserfosfor.",
+   "panel_diagonal_tommer": 0.98,
+   "teknologi": "3-chip DLP laserfosfor",
+   "linsefatning": "Barco TLD+",
+   "linseforskyvning": {
+    "definisjon": "% av bildehøyde/-bredde; Barco-tall delt på 2 (Barco: 100 % = bildesenteret flyttet en halv bildehøyde/-bredde)",
+    "generelt": {
+     "vertikal_opp_pct": 80,
+     "vertikal_ned_pct": 75,
+     "horisontal_pct": 25,
+     "merknad": "avhengig av linse; Barco oppgir +160/-150 % V, ±50 % H"
+    },
+    "per_linse": null
+   },
+   "vekt_kg": 79,
+   "vekt_merknad": "Barcos produktside, spec-ark og manual",
+   "status": "bekreftet",
+   "kilder": [
+    "BA_QDXN4K25",
+    "BA_QDXN4K25_SPEC",
+    "BA_QDXN4K25_MAN",
+    "BA_QDX_LENSES",
+    "BA_UDX_MAN_SHIFT",
+    "BA_G100_MAN_SHIFT"
+   ],
+   "merknad": "Laserfosfor-utgaven. Alle ni 0,98\"-linsene passer, også TLD+ 6.93-10.3 (Barcos installasjonsmanual sperrer den bare på RGB-modellene). QDX-manualen oppgir litt andre kastforhold for 0,98\" enn Barcos linsesider (f.eks. 0,36 mot 0,38 for UST-linsen); linsesidenes tall er brukt."
   }
  ],
  "linser": [
@@ -6495,7 +6700,7 @@
      "kilde": [
       "PA_RQ25K_SPEC",
       "PA_RZ24K_SPEC",
-      "PA_D3LEW300_08"
+      "PA_D3LEW300"
      ]
     }
    ],
@@ -6505,8 +6710,7 @@
     "PA_D3LEW300",
     "PA_RQ35K2_SPEC",
     "PA_RQ25K_SPEC",
-    "PA_RZ24K_SPEC",
-    "PA_D3LEW300_08"
+    "PA_RZ24K_SPEC"
    ],
    "merknad": null
   },
@@ -6675,6 +6879,55 @@
     "PA_C1U100_J"
    ],
    "merknad": null
+  },
+  {
+   "navn": "ET-C1U090",
+   "delenummer": "ET-C1U090",
+   "merke": "Panasonic",
+   "type": "UST fast, 0.308",
+   "fokallengde_mm": [
+    5.4
+   ],
+   "vekt_kg": 5.1,
+   "linsefremspring_L1_m": null,
+   "kompatibilitet": [
+    {
+     "projektorfamilie": "Panasonic PT-REQ/REZ (REQ12/REQ10/REQ80, REZ12/REZ10/REZ80, 16:10)",
+     "kastforhold_oppgitt": "0.308",
+     "formel": {
+      "form": "L_m = a * bildebredde_m + b",
+      "a_min": 0.3184,
+      "b_min_m": -0.0348,
+      "a_maks": 0.3184,
+      "b_maks_m": -0.0348,
+      "original": {
+       "enhet": "m_per_m_diag",
+       "aspekt": "16:10",
+       "min": [
+        0.27,
+        -0.0348
+       ],
+       "maks": null
+      }
+     },
+     "kastforhold_effektivt": [
+      0.3184,
+      0.3184
+     ],
+     "kilde": [
+      "PA_C1U090",
+      "PA_C1U090_OI"
+     ]
+    }
+   ],
+   "avstand_maales_fra": "Panasonic: 'distance from the front end of the projection lens to the screen' -> fra linsefront (bekreftet i linse-spec).",
+   "status": "bekreftet",
+   "kilder": [
+    "PA_C1U090",
+    "PA_C1U090_OI",
+    "PA_C1_WEB"
+   ],
+   "merknad": "Fast UST-linse, samme formel som vidvinkelenden på ET-C1U100 (Panasonic: L = 0,2700 × diagonal − 0,0348 m, 16:10). Linsen kan dreies 90° eller 180° for å endre projeksjonsretningen, og Panasonic oppgir L1 0,162 m, L2 0,097 m (optisk akse fra fronten) og L3 0,037 m (fra siden). Bildet går trolig ut til siden (foldet 90°-linse), så avstand fra kabinettfronten regnes ikke."
   },
   {
    "navn": "ET-C1W300",
@@ -9097,10 +9350,6 @@
    "url": "https://docs.connect.panasonic.com/projector/products/rq25k/spec/"
   },
   {
-   "id": "PA_D3LEW300_08",
-   "url": "https://bizpartner.panasonic.net/public/ppr/file_view/212139"
-  },
-  {
    "id": "EP_PQ2010",
    "url": "https://files.support.epson.com/docid/cpd6/cpd64101/source/specifications/reference/ebpq2008b_2010w/spex_general_ebpq2008b_2010w.html"
   },
@@ -9263,6 +9512,86 @@
   {
    "id": "BA_QDXW35_MAN",
    "url": "https://www.barco.com/manuals/R5917033/k6icd092b0tm.html"
+  },
+  {
+   "id": "PA_HTQ20_SPECFILE",
+   "url": "https://pim-api.connect.panasonic.com/mediaStream/181381"
+  },
+  {
+   "id": "PA_HTQ20_OI",
+   "url": "https://pim-api.connect.panasonic.com/mediaStream/190046"
+  },
+  {
+   "id": "PA_C1U090",
+   "url": "https://pim-api.connect.panasonic.com/mediaStream/188205"
+  },
+  {
+   "id": "PA_C1U090_OI",
+   "url": "https://pim-api.connect.panasonic.com/mediaStream/192238"
+  },
+  {
+   "id": "PA_C1_WEB",
+   "url": "https://docs.connect.panasonic.com/projector/products/c1/spec/"
+  },
+  {
+   "id": "BA_QDXN4K35RGB",
+   "url": "https://www.barco.com/en/product/qdx-n4k35-rgb"
+  },
+  {
+   "id": "BA_QDXN4K35RGB_SPEC",
+   "url": "https://assets.barco.com/asset/ca1ab494-ebdd-420c-b151-12a6be2d71c3/QDX-N4K35-RGB-en-Spec-sheet.pdf"
+  },
+  {
+   "id": "BA_QDXN4K35RGB_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/dytth2enbkqu.html"
+  },
+  {
+   "id": "BA_QDXN4K25RGB",
+   "url": "https://www.barco.com/en/product/qdx-n4k25-rgb"
+  },
+  {
+   "id": "BA_QDXN4K25RGB_SPEC",
+   "url": "https://assets.barco.com/asset/3dc3d029-4231-41ca-936a-dde9934d29a4/QDX-N4K25-RGB-en-Spec-sheet.pdf"
+  },
+  {
+   "id": "BA_QDXN4K25RGB_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/qkteqfgn6gjx.html"
+  },
+  {
+   "id": "BA_QDXN4K45",
+   "url": "https://www.barco.com/en/product/qdx-n4k45"
+  },
+  {
+   "id": "BA_QDXN4K45_SPEC",
+   "url": "https://assets.barco.com/asset/9474879a-51b5-463b-9b15-4642a64d822c/QDX-N4K45-en-Spec-sheet.pdf"
+  },
+  {
+   "id": "BA_QDXN4K45_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/uelrcgcx92zm.html"
+  },
+  {
+   "id": "BA_QDXN4K35",
+   "url": "https://www.barco.com/en/product/qdx-n4k35"
+  },
+  {
+   "id": "BA_QDXN4K35_SPEC",
+   "url": "https://assets.barco.com/m/27decd2e976d1000/original/QDX-N4K35-en-Spec-sheet.pdf"
+  },
+  {
+   "id": "BA_QDXN4K35_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/r8e525fioan1.html"
+  },
+  {
+   "id": "BA_QDXN4K25",
+   "url": "https://www.barco.com/en/product/qdx-n4k25"
+  },
+  {
+   "id": "BA_QDXN4K25_SPEC",
+   "url": "https://assets.barco.com/m/4d777d0505e66a47/original/QDX-N4K25-en-Spec-sheet.pdf"
+  },
+  {
+   "id": "BA_QDXN4K25_MAN",
+   "url": "https://www.barco.com/manuals/R5917033/cm2cpqqjq4ob.html"
   }
  ]
 }
