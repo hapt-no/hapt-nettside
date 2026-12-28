@@ -79,7 +79,7 @@ for p in d['projektorer']:
     P.append({'m':p['merke'],'n':p['modell'],'g':g,'res':p['opplosning_px'],'asp':p['aspekt'],'lm':p['lumen'],'lmNote':p.get('lumen_merknad'),
       'panel':p.get('panel_diagonal_tommer'),'kg':p.get('vekt_kg'),'kgNote':p.get('vekt_merknad'),'shift':shift(p['linseforskyvning'].get('generelt') or {}),'ls':ps,
       'frem':frem(p),'L1':p.get('linsefremspring_L1_m_per_linse'),'st':p.get('status'),'note':p.get('merknad'),'k':p.get('kilder') or []})
-    if p.get('linsefremspring_ukjent'): P[-1]['L1ukjent']=True   # linsefremspring ikke publisert for kabinettet (f.eks. PT-HTQ20)
+    if p.get('linsefremspring_ukjent'): P[-1]['L1ukjent']=True   # linsefremspring ikke publisert for kabinettet (ingen nå; PT-HTQ20 fram til 28.12.2026)
 for p in P:
     n=sum(1 for l in L if p['g'] in l['f'])
     print(p['n'],'linser:',n,'shift-linser:',len(p['ls']))

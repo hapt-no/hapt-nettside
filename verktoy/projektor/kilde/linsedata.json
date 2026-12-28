@@ -6330,7 +6330,7 @@
      ]
     }
    ],
-   "avstand_maales_fra": "L1 = fra speilets reflekterende flate til lerret. Panasonic oppgir: L2 (linsespiss) = L1 + 0,029 m; L3 (kabinettfront) = L1 - 0,292 m (PT-RZ31K: L1 - 0,26 m); L4 (kabinettbakkant) = L1 - 1,072 m.",
+   "avstand_maales_fra": "L1 = fra speilets reflekterende flate til lerret. Panasonic oppgir: L2 (linsespiss) = L1 + 0,029 m; L3 (kabinettfront) = L1 - 0,292 m (PT-RZ31K: L1 - 0,26 m; PT-HTQ20: L1 - 0,295 m); L4 (kabinettbakkant) = L1 - 1,072 m (PT-HTQ20: L1 - 0,895 m).",
    "status": "bekreftet",
    "kilder": [
     "PA_LE95",
@@ -6914,6 +6914,7 @@
       0.3184,
       0.3184
      ],
+     "merknad": "Panasonic oppgir L1 0,162 m, men linsen kan dreies 90° eller 180° og bildet går trolig ut til siden, så avstand fra kabinettfronten regnes ikke.",
      "kilde": [
       "PA_C1U090",
       "PA_C1U090_OI"
