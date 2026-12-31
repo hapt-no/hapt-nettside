@@ -65,7 +65,7 @@ window.HaptProjektorEN = {
   "zoom tele": "zoom tele",
   "fast vidvinkel": "fixed wide",
   "UST fast med speil, 0.36": "UST fixed with mirror, 0.36",
-  "L1 = fra speilets reflekterende flate til lerret. Panasonic oppgir: L2 (linsespiss) = L1 + 0,029 m; L3 (kabinettfront) = L1 - 0,292 m (PT-RZ31K: L1 - 0,26 m); L4 (kabinettbakkant) = L1 - 1,072 m.": "L1 = from the mirror's reflective surface to the screen. Panasonic states: L2 (lens tip) = L1 + 0.029 m; L3 (chassis front) = L1 - 0.292 m (PT-RZ31K: L1 - 0.26 m); L4 (chassis rear) = L1 - 1.072 m.",
+  "L1 = fra speilets reflekterende flate til lerret. Panasonic oppgir: L2 (linsespiss) = L1 + 0,029 m; L3 (kabinettfront) = L1 - 0,292 m (PT-RZ31K: L1 - 0,26 m; PT-HTQ20: L1 - 0,295 m); L4 (kabinettbakkant) = L1 - 1,072 m (PT-HTQ20: L1 - 0,895 m).": "L1 = from the mirror's reflective surface to the screen. Panasonic states: L2 (lens tip) = L1 + 0.029 m; L3 (chassis front) = L1 - 0.292 m (PT-RZ31K: L1 - 0.26 m; PT-HTQ20: L1 - 0.295 m); L4 (chassis rear) = L1 - 1.072 m (PT-HTQ20: L1 - 0.895 m).",
   "UST fast (eldre)": "UST fixed (older)",
   "Shift (RZ21K-spec): H ±6 %, V 0,05/0,73 (tolkning usikker)": "Shift (RZ21K spec): H ±6%, V 0.05/0.73 (reading uncertain)",
   "UST fast 0.37 (periskop)": "UST fixed 0.37 (periscope)",
@@ -149,5 +149,12 @@ window.HaptProjektorEN = {
   "ANSI; 36 500 senter, 38 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 36,500 centre, 38,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
   "ANSI; 33 000 senter, 35 000 ISO. 4K UHD (3840 × 2400) via pikselskift.": "ANSI; 33,000 centre, 35,000 ISO. 4K UHD (3840 × 2400) via pixel shift.",
   "ANSI; 43 000 senter, 45 000 ISO.": "ANSI; 43,000 centre, 45,000 ISO.",
-  "ANSI; 33 000 senter, 35 000 ISO.": "ANSI; 33,000 centre, 35,000 ISO."
+  "ANSI; 33 000 senter, 35 000 ISO.": "ANSI; 33,000 centre, 35,000 ISO.",
+  "ANSI; 32 000 senter, 34 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 32,000 centre, 34,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
+  "ANSI; 24 000 senter, 25 000 ISO. Native DC 4K (4096 × 2176) med RGB-laser.": "ANSI; 24,000 centre, 25,000 ISO. Native DC 4K (4096 × 2176) with RGB laser.",
+  "ANSI; 38 500 senter, 40 000 ISO (manualen: 35 000 ANSI, 37 500 senter). Native DC 4K (4096 × 2176) med laserfosfor.": "ANSI; 38,500 centre, 40,000 ISO (the manual: 35,000 ANSI, 37,500 centre). Native DC 4K (4096 × 2176) with laser phosphor.",
+  "ANSI; 33 000 senter, 35 000 ISO. Native DC 4K (4096 × 2176) med laserfosfor.": "ANSI; 33,000 centre, 35,000 ISO. Native DC 4K (4096 × 2176) with laser phosphor.",
+  "ANSI; 24 000 senter, 25 000 ISO (manualen: 21 000 ANSI, 23 000 senter). Native DC 4K (4096 × 2176) med laserfosfor.": "ANSI; 24,000 centre, 25,000 ISO (the manual: 21,000 ANSI, 23,000 centre). Native DC 4K (4096 × 2176) with laser phosphor.",
+  "UST fast, 0.308": "UST fixed, 0.308",
+  "Panasonic oppgir L1 0,162 m, men linsen kan dreies 90° eller 180° og bildet går trolig ut til siden, så avstand fra kabinettfronten regnes ikke.": "Panasonic states L1 0.162 m, but the lens can be rotated 90° or 180° and the image probably leaves it sideways, so the distance from the chassis front is not calculated."
 };
